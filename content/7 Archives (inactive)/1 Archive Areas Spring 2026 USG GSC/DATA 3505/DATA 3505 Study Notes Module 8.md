@@ -1,0 +1,166 @@
+- **Module 8 Introduction, Learning Objectives**
+	- Explain data **ethical principles** and data **privacy**.
+	- Recognize data **compliance** and **certification**.
+	- Formulate a **data management plan** and engage with data management **planning tools, support, and guidance**. 
+
+- **Video: Data protection and compliance (1:45)**
+	- (verbatim of text from Introduction...)
+
+- **Video: What is Data Protection? (2:40)**
+	- Data protection is the process of safeguarding important information, aiming to minimize data loss by guaranteeing data integrity and availability.
+		- Data backup
+		- Disaster recovery
+		- Business continuity techniques
+		- Cybersecurity management
+		- Ransomware prevention
+		- Regulations compliance
+	- Threats:
+		- Media failure, protections:
+			- Synchronous mirroring
+			- RAID protection
+			- Erasure coding
+			- Replication
+		- Data corruption, protections:
+			- Restoration from snapshots
+		- Storage system failure, protections:
+			- Replication, snapshots
+		- Data center failure, protections:
+			- Full disaster recovery plan
+			- Cloud services for replication, backup, recovery			- 
+
+- **1 INTRODUCTION TO DATA PROTECTION** *(READ BUT NOTES NOT TAKEN DUE TO TIME LIMITATIONS)*
+	- WHAT IS DATA PROTECTION?
+		- 
+	- DOES DATA PROTECTION MEANS PRIVACY?
+		- 
+		- What is privacy?
+		- Are there exceptions to the right to privacy?
+			- Privacy versus freedom of expression
+			- Privacy versus security and law enforcement
+			- Privacy versus public health
+		- 
+	- WHAT ELSE SHOULD BE PROTECTED?
+		- blah
+		- Protecting fundamental rights and freedoms (‘human rights’)
+		- Protecting the free movement of personal data (data flows, transfers and shares)
+			- 
+	- THE PROTECTED ACTIVITIES
+		- blah
+		- Protecting processing
+		- Protecting personal data undergoing processing
+		- Special category data (or ‘sensitive personal data’)
+	- THEMATIC PRIORITIES OF DATA PROTECTION, TRENDS AND HOT TOPICS – SUPPORTING A RISK-BASED APPROACH
+		- AdTech and cookies
+		- Advanced technology and data processing techniques
+		- Advanced surveillance
+		- Artificial intelligence
+		- Automated facial recognition
+		- Connected vehicles
+		- Children
+		- Cybersecurity
+		- Data subject rights – timetable breaches
+		- Democracy
+		- HR problems
+		- International transfers
+		- Privacy and electronic communications (‘ePrivacy’)
+		- Profiling
+		- Virtual voice assistants
+		- 
+	- CORE LAW
+		- The UK Data Protection Act and its relationship to the GDPR and other EU law
+		- The Data Protection Convention 1981
+		- Regulatory guidance and decisions
+		- Court judgments
+		- Related law
+		- 
+	- DATA PROTECTION PENALTIES AND LITIGATION
+		- The regulatory bear market
+		- 
+	- SUMMARY: In conclusion, this chapter gives readers a better understanding of:
+		- the breadth of data protection law and how it extends much further than the protection of privacy to cover all fundamental rights and freedoms (human rights) and how it aims to support the sharing of personal data between people, organizations and countries;
+		- the nature of the activities that the law regulates and protects, namely the processing of personal data relating to living individuals;
+		- the kinds of ‘hot topics’ that the law and regulation is concerned with and how these develop over time;
+		- the possible consequences of non-compliance with the law;
+		- where the core law is found and where to look for further research and understanding.
+
+- **Video: GDPR explained: How the new data protection act could change your life. (5:40)**
+	- General Data Protection Regulation (GDPR)
+	- More data is collected and traded, including PII
+	- Collectors must prove they have a lawful reason for holding that data, and that they're keeping it safe.
+	- Potential penalties are massive.
+	- Your rights:
+		- No tricks to get information you don't wish to share
+		- Must be informed of breaches within 3 days
+		- See own personal data, in some cases delete it
+		- Some exemptions, e.g., hospitals, government agencies, journalists
+		- EU and UK have adopted GDPR
+		- If company serves EU/UK customers, they must comply with GDPR
+	- Cambridge Analytica scandal
+	- Some criticism of GDPR
+	- Long-term impact is unknown
+
+- **2 INTRODUCTION TO THE GDPR** *(READ BUT NOTES NOT TAKEN DUE TO TIME LIMITATIONS)*
+	- BREXIT: THE IMPACTS FOR DATA PROTECTION AND THE IMPACTS FOR THIS BOOK
+		- The land mass in Europe to which the GDPR applies
+	- RECITALS AND ARTICLES OF THE GDPR
+		- 
+	- JURISDICTION OF THE GDPR
+		- Nationality and location of people
+		- A.3.1 – processing in the context of EU establishments
+			- Establishments
+			- Activities
+			- Location
+		- A.3.2 – targeting people in the EU
+			- Offering goods and services
+			- Monitoring of behaviour
+		- Article 3.3 – application of international law
+	- MATERIAL SCOPE OF THE GDPR
+		- 
+	- THE BUILDING BLOCKS OF THE GDPR
+	- THE ACTORS
+	- COMPLIANCE FRAMEWORK – THE STANDARDS OF PROTECTION
+		- Data protection principles
+		- Lawful bases of processing
+		- Necessity
+		- Consent for processing
+			- Parental consent
+			- Cookie consent
+	- COMPLIANCE FRAMEWORK – CONTROLS
+		- Appropriate technical and organisational measures
+		- Appropriate safeguards
+		- Prescribed controls
+		- Anonymization and pseudonymization
+		- Accountability
+		- Assessing appropriateness of controls
+	- CRITICAL OUTCOMES TO BE ACHIEVED
+		- Transparency
+			- Collection transparency (GDPR A.13 and 14)
+			- Rights transparency (A.15 etc.)
+			- Breach transparency (A.33 and 34)
+			- Accountability and regulatory cooperation
+		- Clarity of the lawful basis of processing
+		- Control
+		- 
+	- COMPENSATORY MECHANISMS TO REMEDY NON-COMPLIANCE
+		- Regulator’s enforcement powers
+		- Data subjects’ enforcement powers
+		- 
+	- WHERE THE GDPR DOES NOT APPLY – EXCEPTIONS AND RESTRICTIONS
+		- Domestic processing
+		- Restrictions and the UK DPA
+		- 
+	- BREXIT – THE UK, FROZEN AND EU GDPR
+		- 
+	- UK GDPR
+		- Frozen GDPR
+		- Brexit – international transfers of data
+			- Adequacy decisions – transfers of data from the UK to the EU and elsewhere
+	- SUMMARY: .In conclusion, this chapter gives readers a better understanding of:
+		- the geographical scope of the GDPR and core activities that it regulates, namely the processing of personal data wholly or partly by automated means and personal data that form part of non-automated filing systems;
+		- the main building blocks of the GDPR and the compliance objectives that it requires controllers and processors to achieve;
+		- the requirement for data processing to be conducted in accordance with the GDPR’s principles of data protection, which includes requirements for transparency and a clear lawful basis;
+		- the nature of the ‘controls’ framework required by the GDPR, which requires appropriate technical and organisational measures to be adopted and for controllers to be accountable for them;
+		- the mechanisms that can be used to enforce the GDPR and remediate non-compliance and any harms that result;
+		- the situations where the GDPR will not apply, due to exceptions and restrictions;
+		- the impacts of Brexit and how the UK’s version of the GDPR relates to the EU’s.
+

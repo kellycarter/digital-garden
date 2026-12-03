@@ -1,0 +1,204 @@
+- DATA 1501 Intro to Data Science
+	- 1.1 What is Data Science?
+		- Learning Outcomes
+			- 1.1.1 Describe the **goals of data science**.
+			- 1.1.2 Explain the **data science cycle** and **goals of each step in the cycle**.
+			- 1.1.3 Explain the **role of data management** in the data science process.
+		- How to **collect**, **manage**, and **analyze** data of all types in order to **retrieve meaningful information**.
+		- Convergence of **Domain Expertise**, **Computer Science**, and **Mathematics & Statistics** (see nice Venn diagram Figure 1.2).
+		- The Data Science Cycle: **problem definition**, **data collection**, **data preparation**, **data analysis**, **data reporting**.
+		- Problem Definition, Data Collection, and Data Preparation
+			- Data Collection: systematic process of gathering information on variables of interest. Often collected purposefully, but sometimes as a by-product of other activity.
+			- Data Preparation: data often not in optimal form for analysis.
+			- Data Analysis: often start simple, then get more advanced. Numerous tools, techniques, methods.
+			- Data Reporting: presentation of data in way that best conveys what was learned, suitable for the audience.
+		- Data Management
+			- Move from local storage to cloud storage, with some processing done in the cloud.
+			- Data Warehousing: store and manage large volumes of data from various sources in a central location, enabling efficient retrieval and analysis for business intelligence and decision-making. Examples: Amazon RedShift (which runs on the Amazon Web Services) or Google BigQuery (which runs on Google Cloud).
+	- Video: What is Data Science?
+		- Extracting knowledge and insights from noisy data and turning those insights into actions.
+		- (Familiar Venn diagram showing DS as intersection)
+		- Graph: complexity (Y) vs value (X)
+			- Bullets below increase in both Y and X.
+			- **Descriptive Analytics**: what's happening now?
+			- **Diagnostic Analytics**: why did it happen?
+			- **Predictive Analytics**: what is likely to happen next?
+			- **Prescriptive Analytics**: what should be done next to achieve a particular goal?
+		- Business Understanding > Data Mining > Data Cleaning > Exploration > Machine Learning > Visualization.
+		- Business analyst: biz understanding, viz
+		- Data engineers: mining, cleaning, explore
+		- Data scientists: explore, ML, viz
+		- Roles above: collaboration, overlap
+	- 1.2 Data Science in Practice 
+		- Learning Outcomes
+			- 1.2.1 Explain the **interdisciplinary nature of data science** in various fields.
+			- 1.2.2 Identify **examples of data science applications** in various fields.
+			- 1.2.3 Identify **current issues and challenges** in the field of data science
+		- Data Science in Business
+			- Walmart: used data to predict sales in path of hurricane to forecast product demand, increased shipments to stores in path, determined checkout staff needed at various times of day, determined where to place popular products in store. Additionally, used social media analytics to investigate hot keywords and made related products available.
+			- Amazon: used data to minimize cost and delivery times--divided US into 8 regions and arranged for warehousing and shipments from inside each region, used ML to predict demand for items in each region reducing delivery time.
+			- Finance: use data to detect and manage fraud using ML. IBM and AWS offer own fraud detection systems to clients.
+		- Data Science in Engineering and Science
+			- IoT: behaviors of objects ("things") triggered by data collected by another object in network.
+			- Weather forecasting: data from measures of weather; time-series analysis, AI, ML used in prediction; predict natural disasters, enable precision farming.
+		- Data Science in Public Policy
+			- Smart cities: energy optimization, garbage collection efficiency.
+		- Data Science in Education
+			- Personalized learning experiences: intelligent tutoring, adaptive learning.
+		- Data Science in Health Care and Medicine
+			- Predictive analytics: more accurate diagnosis and treatment; data collected through smartphones, watches, wristbands.
+			- Precision Medicine Initiative: NIH and others, understand how genetics, environment, lifestyle can be used to prevent or treat disease.
+			- Lowering cost of  health care services: chatbots and automated health care advice.
+		- Data Science in Sports and Entertainment
+			- Sports analytics: improves recruitment using player metrics.
+			- Recommendation systems: Netflix uses watch histories, ratings, searches.
+		- Trends and Issues in Data Science
+			- Data-driven decision-making.
+			- Ethics and privacy: who can collection and access, bias in training and decisions.
+	- 1.3 Data and Datasets
+		- Learning outcomes:
+			- 1.3.1 Define **data** and **dataset**.
+			- 1.3.2 Differentiate among the various **data types** used in data science.
+			- 1.3.3 **Identify the type of data** used in a dataset.
+			- 1.3.4 Discuss an item and **attribute** of a dataset.
+			- 1.3.5 Identify the different **data formats and structures** used in data science.
+		- 
+		- Data
+			- A single piece of information or a single point of reference in a dataset.
+			- Anything that we can analyze to compile information—high-level insights—is considered data.
+		- Types of Data
+			- **Quantitative**: quantities and amounts, usually analyzed using **statistical methods**.
+				- Numeric: indicate measurable quantities, maybe with units.
+					- Continuous: infinite possible values.
+					- Discrete: finite possible values, of specific precision.
+				- Categorical: words, symbols, and even numbers; chosen from a finite set of values; value does not necessarily indicate a measurable quantity.
+					- Nominal: values that have no notion of ordering.
+					- Ordinal: values that have a notion of ordering.
+			- **Qualitative**: non-numerical data that generally describe **subjective attributes or characteristics**, analyzed using methods such as **thematic analysis** or **content analysis**.
+		- Datasets
+			- Collection of observations or data entities organized for analysis and interpretation. Example: organized in rows and columns.
+			- Entities and attributes.
+			- Structured dataset: all entities have values for all attributes.
+			- Unstructured dataset: lacks a predefined or organized data model; lacks a fixed schema; often in the form of text, images, videos, audio recordings, or other content where the information doesn't fit neatly into rows and columns.
+			- Popular and reliable databases worth exploring:
+				- [Data.gov](https://openstax.org/r/datagov)
+				- [Bureau of Labor Statistics (BLS)](https://openstax.org/r/blsgov1)
+				- [National Oceanic and Atmospheric Administration (NOAA)](https://openstax.org/r/noaagov)[World Health Organization (WHO)](https://openstax.org/r/who)
+				- [Kaggle](https://openstax.org/r/kaggle1)
+				- [Statista](https://openstax.org/r/statista
+				- [Pew Research Center](https://openstax.org/r/pewresearch)
+		- Dataset Formats and Structures (CSV, JSON, XML)
+			- CSV: most intuitive way of encoding a tabular dataset.
+				- Lines of text, values separated by commas.
+				- Can be opened in text editor or spreadsheet program.
+			- JSON: most suitable for exchanging data between a user and a server.
+				- Uses the syntax of JavaScript.
+				- JSON format starts and ends with a pair of curly braces ({}). Inside, there are multiple pairs of two fields that are separated by a colon (:). These two fields that are placed on the left and right of the colon are called a key and value, respectively,—key : value.
+			- XML: most suitable for complex dataset due to its hierarchy-friendly nature.
+				- The XML format is like JSON, but it lists each item of the dataset using different symbols named tags. An XML tag is any block of text that consists of a pair of angle brackets (< >) with some text inside.
+			- All 3 formats above are in plain text format. Each has distinct advantages and disadvantages.
+			- XML and Image Data
+				- The XML format is commonly used as an attachment to some image data. It is used to note supplementary information about the image.
+			- JSON and XML Datset Descriptions
+				- Both JSON and XML files often include some description(s) of the dataset itself as well (known as metadata), and they are included as a separate entry in the file ({} or <>).
+	- Video: Data Basics: Observations, Variable, and Data Matrices
+		- Data Basics
+			- Observations, variables, and data matrices
+			- Types of variables
+			- Relationships between variables
+		- Example: *county* dataset (matrix)
+			- Columns (variables)
+				- name
+				- state
+				- pop2010
+				- fed_spend
+				- poverty
+				- smoking_ban
+			- Rows: cases (of counties)
+			- Different types of variables in dataset
+			- (Elaboration, including scatter plot discussion.)
+		- If two variables are not associated, they are *independent*.
+		- If two variables are related, they are called *associated*.
+	- Video: Designing Experiments
+		- Experiments
+			- Control groups and treatment groups
+			- Randomization and replication: reduce bias and uncertainty; randomizing accounts for variables that cannot be controlled. Replication is done by collecting a sufficiently large sample.
+			- Blocking: divide individuals into blocks, divide blocks into groups and randomize individuals; divide into control and treatment groups.
+			- Blinding and placebos: individuals that don't know which group they're in are said to be blind; fake treatments are called placebos; effective placebos make a study truly blind. Placebo effect when individuals given placebo experience treatment effect.
+		- (Elaboration on example experiment)
+	- Video: What is Sampling
+		- Sampling is the process used by researcher to choose sample.
+		- Process of sampling
+			- Identify the population of interest.
+			- Specify a sampling frame (group from which sample will be drawn)
+			- Specify a sample method. (Often random, but not if sampling frame is representative of the population of interest--non-random sampling might be necessary)
+			- Determine the sample size. (Must find balance between collecting good data and practical considerations.)
+			- Implement the plan.
+		- (Elaboration of example sampling.)
+	- Khan Academy, AP/College Statistics: Lesson 3: Random sampling and data collection
+		- Techniques for generating a simple random sample:
+			- (Example...with quiz)
+		- Techniques for random sampling and avoiding bias:
+			- (Example...with quiz)
+				- Random sampling
+					- Stratified sample: split sample group into "stratifications" that cover the desired categories, then randomly sample from those groups.
+					- Clustered sample: sample from "clusters" believed to be more representative (?).
+				- Nonrandom sampling
+					- Voluntary (risk of bias).
+					- Convenience (risk of bias).
+					- (Bias due to poor wording of questions).
+					- (Bias due to responses not truthful or correct).
+		- Systematic random sampling
+			- (Example...with quiz)
+			- Randomly choose first sample.
+			- Choose every Nth individual after the first (N chosen to yield the size of the total sample size desired from the available population).
+			- Must be wary of conditions that would introduce bias.
+		- Introduction to experiment design
+	- Video: What REALLY is Data Science? Told by a Data Scientist
+	- 1.4 Using Technology for Data Science
+		- Learning Outcomes
+			- 1.4.1 Explain **how statistical software can help with data analysis**.
+			- 1.4.2 Explain the uses of different **programs** and **programming languages** for **data manipulation, analysis, and visualizations.**
+			- 1.4.3 Explain the uses of various **data analysis tools** used in data science applications.
+		- Spreadsheet Programs
+			- (Excel, Sheets, ...)
+		- Programming Languages
+			- (Python, R, ...)
+		- Other Data Analysis/Visualization Tools
+			- (Tableau, PowerBI, ...)
+	- 1.5 Data Science with Python
+		- Learning Outcomes
+			- 1.5.1 **Load data** to Python.
+			- 1.5.2 Perform **basic data analysis** using Python.
+			- 1.5.3 Use visualization principles to **graphically plot data** using Python.
+		- Jupyter Notebook on Google Colaboratory
+			- (Installed Google Colaboratory in my personal Google Drive)
+			- (Created a new Jupyter Notebook in Colab)
+			- “**Run all**” runs all the cells in order from the top; “**Run before**” runs all the cells before the currently selected one. It is recommended to use “Run all” or “Run before” **after you make changes across multiple cells of code**. This way your **code is guaranteed to run sequentially from the top**.
+		- Python Pandas
+			- Load Data Using Python Pandas
+			- Summarize Data Using Python Pandas
+			- Select Data Using Python Pandas
+			- Search Data Using Python Pandas
+			- Pandas defines **two data types for tabular data**—DataFrame and Series. While DataFrame is used for **multi-column tabular data**, Series is used for **single-column data**.
+			- DataFrame.**iloc**\[ \] enables a more powerful selection—it lets a programmer **select by both column and row, using column and row indices**.
+			- To search for some data entries that fulfill specific criteria (i.e., filter), you can use DataFrame.**loc**\[ \] of Pandas.
+		- Visualize Data Using Python Matplotlib
+			- Matplotlib offers a method for each type of plot.
+			- plt.scatter(), plt.title(), plt.xlabel(), plt.ylabel(), plt.xlim() plt.ylim().
+	- Video: What is Python? Why Python is So Popular?
+		- Popularity, use by wide variety of specialists, including Data Scientists
+		- Task automation
+		- Web, mobile, desktop apps
+		- Faster development, concise code
+		- High-level, Cross-platform, Huge community, Large ecosystem
+	- Video: Python Variables and Assignment - Learn Python Programming
+		- Variable: value that can change
+		- Assignment operator =
+		- Example: *variable = value*
+	- Video: How to Install Google Colaboratory
+		- (Assumes, or maybe I missed it, that you start in Google Drive in your browser.)
+		- Colab isn't by default listed as an app you can install, so use New > More > Connect more apps > (in Google Workplace Marketplace, start typing: Colaboratory) > Colaboratory > (Colaboratory thumbnail) > Install > Choose account (one that can access Google Drive).
+		- NOW...you can go back to: New > Google Colaboratory > (you get a Jupyter Notebook, essentially).
+	- Video: How to Setup Google Colaboratory
+		- Start in Google Drive by using the Google waffle icon.

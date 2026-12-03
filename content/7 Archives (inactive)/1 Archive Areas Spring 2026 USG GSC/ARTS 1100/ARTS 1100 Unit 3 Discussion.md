@@ -1,0 +1,90 @@
+**Part 1 (Topic 2 chosen)**
+- **NOTE: Topic 1 must be studied, also, to complete Part 3!** **==DONE==**
+- Visit the Getty Museum and watch the video on making illuminated manuscripts. **==Initial viewing DONE.==** **Critical viewing NOT DONE YET.** Units 3.2 and 3.3  in the textbook. **==Units reading and note-taking DONE.==**
+- Pay close attention to the **time, materials and labor** put into the production of these books. Think about the range of materials used, from common materials like vegetable dyes to more valuable materials like gold leaf.
+- **Write a response** exploring the **process** and **materials**. Frame the response around **ideas of value** and **where you find value within the work**.  The statement should be approximately **250 - 300 words** in length. Be sure to include **screenshots** of references you include in your statement.
+
+**Part 2**
+- Share an artwork or **art-related object** with the class that you place great value in an/d or that **belongs to you or your family**. The value may be monetary, cultural, historical or personal.   Be sure to choose something that is **handmade**, for example or that that is meaningful in some way, even if it is sold in stores.
+- **Compose a statement** explaining **why the object has value to you**. You should also note **how the object was made**, **when** you got the object and **where** you got the object from.
+- This response can be written in approximately **100 words**, with **images** of the object (or a **Yuga response** featuring you and the object).
+
+**Part 3**
+- For the 3rd part of this discussion and once you have posted your original post, **respond to at least 2 classmates** (minimum of **75 words** each) that discussed a **different topic (NOTE: that would be Topic 1 in Part 1) than yours**.
+- When you reply you need to **find additional facts** about the artist/work mentioned or **find another artist/work** with similar concepts or issues. Include a **photo** of the work you are referring to in your reply, and explain **why** that example is relevant to the topic. Simply agreeing and congratulating in discussions does not indicate you have meaningfully engaged in the activity. 
+- Comments should be a minimum of **three to four sentences** in length and **reference** the post being commented on.
+
+**Discussion preparatory work...**
+- Reading of Part 1 Topic 1 for use in Part 3
+	- Interview: "Some/One" and the Korean Military by Do Ho Suh
+	- Suh had collected old army surplus stuff that was part of his inspiration for his work. Interaction with army surplus store owner was also part of his motivation.
+	- Store owner gave me lots of "reject" custom "dog tags." Allowed him to use the dog tag-making machine. Gave him a good deal on large supply of blank dog tags.
+	- Assignment for sculpture class that Suh "accidentally" took at Rhode Island School of Design. Changed his life, changed his career pursuit from painting to sculpture.
+	- Assignment was about using the form of clothing to address identity. Had moved from Korea to USA very shortly before assignment, there were Los Angeles riots with issues related to Korean-American communities occurring. Got Suh thinking about his own identity as Korean in the USA.
+	- Suh had mandatory experience in Korea serving in military after school.
+	- (discussion of Korea's mandatory military service, Suh's atypical experience there, the dehumanizing process during training,...)
+	- Sculpture *Metal Jacket*
+		- Resembles ancient Oriental armor
+		- First sculpture, *Metal Jacket*, was covered with 3,000 dog tags, arranged like fish scales, used U.S. military jacket liner.
+		- (apparently, *Some/One* was a later sculpture, much larger in scale)
+		- Idea behind military dog tag
+			- Form of identification
+			- Made of stainless steel
+			- Each soldier carries two dog tags
+			- When soldier is killed in combat...
+				- One dog tag is taken to report the death, to secure the identity of that soldier
+				- One dog tag is left on body (anecdote of jamming dog tag between teeth)
+			- *Some/One* evolved from *Metal Jacket*. Idea remained in thoughts, subconscious, dreams. Vivid dream: night, near football stadium, light, activity, clicking sounds like metal pieces touching together, like thousands of crickets, reflecting surface on ground inside stadium, surfaces were military dog tags, slightly vibrating causing the sound, central figure in center of stadium, "all one piece that gradually rose up and formed this one figure," kept him from being able to leave the stadium.
+			- After dream, made small drawing, then waited. Piece from his dream was impossible to create. "it was a kind of image and a kind of hope. That was the impact I wanted to somehow convey through that piece."
+			- Inside of piece are all these mirrors, which is surprising to the viewer.
+			- Piece is always installed that first view is of the back, so you don't see the interior till you go through the steps, walk on the piece, then walk around the piece. Finally, you face the front and are able to see inside. The experience is physical, stepping on the dog tags, but also seeing the reflection of yourself inside the piece. "Then, you truly become a part of the piece."
+			- Experience symbolizes each individual's identity: these many dog tags create this one, larger-than-life figure. It's ambiguous whether you're a part of it or not, whether you are the owner of this robe when you see your own image over there. So, that's why I had the mirror inside. And also, it's an ideal situation because it gives the inside a particular lighting. It's hard to create that kind of situation, but because of the illusion and the reflection, you feel like there is another dimension inside. It's just really hard to see the depth and where the surface stops. It's really hard to see that, and it becomes like another dimension.
+			- Suh wanted to allow for different "readings." Emperor's robe, Christ pose, armor of 15th century Korean general (and his battleship design). Managed to keep the work open so it could be read in different ways.
+- Research on how my family Bible might have been made
+	- Date of Bible ~1730, maybe 1738 (check Bible to get it right)
+	- Location where printed: (check Bible to determine if it's recorded). Assume England for now.
+	- [Perplexity AI Pro query/response on how to research Bible](https://www.perplexity.ai/search/i-have-a-family-bible-printed-n8s1gu04Su6oXZ2Tyc_Xfg)
+	- Completed extensive research using details found in actual Bible. Created an AI-assisted document to record research using Perplexity AI / Comet.
+- Research on "illuminated manuscripts": process (time, labor) and materials (common and valuable). Used Perplexity AI through Comet Browser.
+	- Overview of workflow: Parchment maker > Scribe > Illuminator > Binder.
+	- Preparing parchment and ruling: skins > pages > surfaces
+	- Writing: quills > inks > "bookhands" (style of handwriting)
+	- Gilding: gold or silver > adhesive > leaf > fine details
+	- Pigments, binders, painting: metal pigments > organic colorants > mixing and binding > designs
+	- Binding and finishing: sheets folded, sewn > wooden covers attached > final decoration
+- Research on Part 3--a similar artist to Part 1 Topic 1
+	- Justin Bateman
+	- [PebblePicassos on Instagram](https://www.instagram.com/pebblepicassos/)
+	- [Justin Bateman on Facebook](https://www.facebook.com/justin.bateman1)
+	- [Justin Bateman on the web](https://www.justinbateman.org/) and [Critical Theory](https://www.justinbateman.org/critical-theory.html)
+- Notes from Getty Museum video "Making Manuscripts"
+	- NOTE: Need to frame notes around ideas of **value**. 
+	- Middle Ages, parchment, skins of animals
+	- Process, slow and laborious
+	- Sheep, goats, calves
+	- Soaked in lime water 3-10 days, scraped away hair and any remaining flesh
+	- Soaked in fresh water to remove lime, stretched tightly on a frame
+	- Special rounded knife used to scrape the hide to desired thickness, done over several days, tension gradually tightened on stretching frame while the skin dried
+	- Result was parchment, smooth and durable, could last > 1000 years
+	- Preparation before writing: rubbed with pumice powder to roughen surface, dusted with sticky powder--these steps made surface receptive to inks and colors
+	- Finished skin was cut to size needed, for smaller sheets the parchment was cut into two or more pieces then folded and nested to make "gatherings" usually of 16 or 20 pages
+	- Vibrant illuminations often overshadow the words on the page, though the writing was equally important
+	- Tools of scribe: pens called quills made from feathers of a bird were soaked in water, dried, and hardened with heated sand. End was carved to a rough point, a slit was cut to draw ink down, then point trimmed to proper width, shape of point varied with style of lettering being copied.
+	- Ink was made from variety of materials. Gallnuts--growths found on oak trees--used to create a dark black ink. Ink also made by dissolving a common carbon substance, making "lampblack."
+	- Parchment was ruled using a straightedge.
+	- Regular, elegant scripts were prized. Mistakes were scratched out; resilience of parchment made this possible.
+	- Illuminator decorated pages using paint and precious metals. Began only after scribe had finished copying text.
+	- First, sketched design, then added details. Thin sheets of precious metals were always applied first. A base coat of either gesso or gum, after drying moisture from breath was enough to make metal sheets stick to the page. Excess was brushed away, then the metal was polished.
+	- Design was painted next, colors made vegetable dye or a mineral substance ground up and dissolved in a liquid. Paler shades first, then darker tones. Then black outlines, then delicate white highlights. Finished!
+	- Manuscript was bound using the gatherings were sewn together using strong linen thread onto flexible supports such as narrow leather thongs. End bands were attached to secure top and bottom ends of the pages in the spine of the book. Leather thongs were laced along the spine through channels and tunnels that had been carved into wood boards--the covers of the manuscripts. Thongs could be held in place by wood pegs or iron nails.
+	- Volume was then covered usually with leather. Claps or straps were added to the cover to keep the pages flat and compressed.
+	- Binding could be decorated with a variety of materials: leather, stamped or tooled with gold, covered with silks or velvets, even sculpted decoration made from precious metals.
+	- The materials of the binding depended on the wealth of the patron, the type of manuscript, and its intended use.
+	- NOTE, assignment requirements:
+		- Write response exploring the **process and materials**.
+		- Frame response around **ideas of value** and where **you find value** within the work.
+		- **250-300 words** in length.
+		- Include **screenshots of references** you include in your statement.
+- Part 1, Topic 2 Response:
+	- The Getty Museum video "Making Manuscripts" described the materials and process used during the Middle Ages to create manuscripts. Manuscripts consisted primarily of pages made of parchment; inks, paints, and precious metals for writing and decoration; and durable bindings and covers. The value of the manuscript depended on a combination of the cost of the materials used, the time and labor required to produce it, and the skill of the artisans involved.
+	- Briefly, the process comprised the steps of producing parchment pages, lettering and illuminating pages, binding the pages, and decorating the finished product. A "parchmenter" used skins from certain animals to clean, soak, stretch, scrap, dry, and cut into parchment pages. The selection of animal, animal age, degree of finishing, and size of parchment affected the value of the manuscript. A "scribe" ruled, then lettered the pages with bird feather quill pens using ink made from gallnuts or lampblack. An "illuminator" decorated the pages using thin sheets of silver or gold, paints made from vegetable dyes or dissolved mineral substances. A "bookbinder" sewed pages into "gatherings" with linen thread, laced together the gatherings to  leather thongs as a spine attached to wood board cover, added a clasp or strap to keep the pages flat and compressed, then covered the finished product with leather, stamped or tooled gold, silk or velvet fabric, and even sculpted decorations from precious metals. The skill of each artisan, the materials used, and the extent of decoration all contributed to the final perceived value of the manuscript. The type and intended purpose of the manuscript probably was factor in its worth, as well.

@@ -1,0 +1,177 @@
+- DATA 3505 Data Management
+	- Module 3 Introduction, Learning Objectives
+		- Recognize different types of data, and describe the importance of evaluating and using metadata.
+		- Describe the concepts of databases and the software used to manage them.
+		- Determine responsibilities for data management and apply the FAIR (findable accessible interoperable and reusable) principles.
+	- Video: Data modeling, data definition, and metadata (1:27)
+		- Corporate data models, generic data models, standardized data definitions, metadata, managing data at the corporate level
+	- CORPORATE DATA MODELLING
+		- WHY DEVELOP A CORPORATE DATA MODEL?
+			- Corporate data model is similar to project data model (e.g., entities, attributes, relationships), it just has a larger scope.
+			- The most common reason to develop a corporate data model is to **facilitate the sharing of data between applications or information systems**. 
+			- The **intended role** of the corporate data model must be **clearly understood across the whole enterprise**.
+			- "Corporate" means more than just "corporate headquarters", but the entire enterprise. Individual business areas might feel that their particular data is of interest and value only to themselves, but until the entire corporation's data needs is  understand, that might not be true.
+			- How is the corporate data model to be used?
+				- Is it a *business* model? Not as a basis for IS design, but perhaps to inform process reengineering.
+				- Is it a *database design* model? A common database design, or appropriate subsets of it, can  be used in **all future information systems design**. This will ensure that data is commonly and unambiguously defined in all information systems, **facilitating the sharing of data** across those systems. 
+				- Is it an *interface design* model? A standard with which all information systems must conform at their interfaces with other information systems. Enables translation of the data from the definitions used in the design of the database to the definitions specified by the corporate data model, and vice versa.
+		- THE NATURE OF A CORPORATE DATA MODEL
+			- The scope of a corporate data model must extend beyond a single information system or business area. The approach to developing a corporate data model must be different from that of developing a project-level data model.
+				- The corporate data model can be exceedingly large and exceedingly complex, understood only by those who were involved in its development.
+				- Physical database design and application development must be postponed until the development of the corporate data model is completed. If it is not, the organization will be continuously developing legacy systems as the development of the corporate data model overtakes the development of these new systems.
+			- A corporate data model, by definition, must cover many different business areas.
+			- It is necessary to develop a data model that is ever more generic or abstract in nature.
+				- Differences between departments concerning the meaning of the term ‘customer’.
+				- Overlapping roles (e.g., of suppliers, customers, employees).
+			- The database structures should be static over time, but capable of accommodating business change.
+			- Either a corporate data model can be extremely large, with very many entity types in the model, and very detailed and specific, or else the model can be relatively small, with very few entity types, and very abstract or generic. Each type of model has advantages and disadvantages in uses and ease of change.
+		- HOW TO DEVELOP A CORPORATE DATA MODEL
+			- Three possible approaches to develop a corporate data model:
+				- **Bottom-up**, or "*attribute trawling*".
+				- **Joining** of multiple project or area data models.
+				- **Top-down** approach to the development of a single model.
+			- Attribute trawling (bottom-up)
+				- **Studying** all the existing information systems, **collect the data definitions** from those systems and, once all the definitions are collected, **sort them out** so that **good, reusable definitions** are obtained.
+				- Problems with this approach:
+					- Not all areas/processes are currently supported by an IS, so analysis will have gaps.
+					- Not all IS meet the needs of users, so data definitions collected will be of dubious quality.
+					- The large quantity of data definitions may be impractical to analyze.
+				- This method is NOT recommended (by author).
+			- Joining project or area models
+				- Independent modeling of data by separate areas of the business.
+				- Resulting models are amalgamated into an enterprise-wide model.
+				- Commonly used, but has problems: even if models are developed to a common standard, there are often no easily identifiable common points where the models could join. What is needed is a common *theme*.
+				- This method is NOT recommended (by author).
+			- Building top-down
+				- Development of a single conceptual data model that, from its inception, is intended to cover the complete information and data requirements of the whole enterprise. This is the development of a ‘framework’ model, probably based on the core business of the enterprise.
+				- Author's opinion: The best approach is to **build the corporate data model top down**, **starting from a core or framework model** that represents the **major objects and concepts of the business**. It can then be **used as a skeleton and ‘fleshed out’** with the requirements of the individual project or business areas.
+		- CORPORATE DATA MODEL PRINCIPLES
+			- Six principles for the development of corporate data models:
+				- Develop the model **top down**
+					- See previous notes on how and why.
+				- Give primacy to the **core business**
+					- Based on requirements of entire enterprise, not just requirements of one or a few areas/departments.
+					- Appeals to senior management, adding weight and authority.
+					- Requires that core business be clearly defined.
+					- Risk of becoming too focused, making addition of new business areas difficult.
+				- Cover the **whole enterprise**
+					- Must support the information needs across the full breadth of the enterprise, ensuring that the model covers all business viewpoints and that no data requirements are missed.
+					- Scope of model may be vast. Modeler needs extensive knowledge of the enterprise. Determines who is on the team to develop the model.
+				- **Future-proof** the model
+					- Must represent the true underlying nature (not likely to change) of the information and data used in the business and not simply how that information or data is used at the time of the analysis.
+					- (Example from Army...)
+				- Develop **co-operatively**
+					- Data modelers must consult widely with subject-matter experts in the various business areas in the enterprise and with the technical people who are familiar with the existing information systems or who will be responsible for the development of future systems.
+					- Collaboration slows down the process, but ensures commitment and later use, and enhances ability to share data.
+				- Gain **consensus**, not perfection
+					- Model that is deemed to be ‘fit for role’ by all business areas, even if it is not perfect.
+					- Strong management of the development team is required to avoid time-consuming pursuit of perfection.
+		- SUMMARY: This chapter introduced the concept of a corporate data model by looking at the purpose of such a model. The way that the broad scope of a corporate data model affects its form and composition was then discussed. Three approaches to the development of a corporate data model – bottom-up attribute trawling, joining project or business area models, and taking a top-down approach – were discussed. We then established six principles of corporate data modelling: develop the model top down; give primacy to the core business; cover the whole enterprise; future-proof the model; develop co-operatively; and gain consensus, not perfection.
+
+	- DATA DEFINITION AND NAMING
+		- Developing data definitions that can be used as corporate standards is seen by many as the primary role of the data administrator.
+		- Data definitions should be developed using conventions or guidelines that specify what constitutes a data definition and how the names of data ‘objects’ are to be formed. 
+		- THE ELEMENTS OF A DATA DEFINITION
+			- Guidelines are essential to ensure that each data object is documented to a particular standard.
+			- This standard must provide the minimum acceptable level of descriptive information about data that is to be made available to all the potential users of that data.
+			- Guidelines probably need to be specific to the organisation.
+			- Most data definition frameworks or guidelines are based on what is loosely called a ‘data item’ – roughly equating to a **field** in a file record, to an **attribute** in a conceptual data model or to a **column** in an SQL schema. Could include:
+				- a name or label;
+				- any synonyms or aliases;
+				- a description or significance statement;
+				- formats;
+				- valid value lists or validation criteria;
+				- valid operations;
+				- ownership details;
+				- usage details;
+				- source;
+				- comments;
+				- configuration information.
+			- Fundamental to this standard is that each data item should have a name that **uniquely identifies the data item**.
+			- Where there is the possibility of more than one name being applicable, one name must be considered as the primary name and all the other names should be recorded as aliases or synonyms.
+			- Each data item should also have a comprehensive and accurate description of the item. It is preferable if the description is held in the form of a significance statement – a statement of why the data item is deemed to be significant to the business.
+			- Details of the format of the data may be included in the definition.
+			- Include lists of valid values or a statement of any validation criteria that may be applied to the data.
+			- The operations that it is valid to carry out on the data may also be recorded.
+			- Ownership details may be recorded. Ownership exists at two levels – ownership of the data definition and ownership of the data values.
+			- Where the data that is defined by this definition is used may also be recorded.
+			- The source of the data definition may be included in the definition.
+			- Only in exceptional cases should it be necessary to add extra comments; it should really be possible to include all the detail necessary under the other headings.
+			- Finally, the data definition should include information to enable versions of the definition to be controlled.
+			- The concepts behind these data definition elements can be adopted to provide the conventions for the definition of other data objects, such as entity types, relationships and tables.
+		- DATA NAMING CONVENTIONS
+			- A data naming convention should be developed to provide consistent, unique and meaningful names for all existing and new items within the enterprise’s common data resource. A consistent approach to data naming should be applied across the enterprise to help achieve unambiguous understanding of data. Data names need to be both unique and meaningful to the business: unique so that the data objects to which they refer can be unambiguously identified, and meaningful so that the terms used in the names are ones familiar to the business. Technical terms and abbreviations should be avoided wherever possible.
+			- (Examples of data definitions, and a typical naming convention...)
+			- Entity types should be named with a **singular noun (or noun phrase)** representing a single instance of the entity type. Domains should also be named with a singular noun (or noun phrase). Attributes should also be named with a singular noun (or noun phrase) representing the meaning of the value to be recorded. 
+			- The naming of relationships will depend on the data modelling notation used.
+			- There are basically two problems with data naming conventions: they can be over-prescriptive and they may not deliver what is expected.
+			- Some organizations have decided to adopt the ‘**prime-modifier-class**’ term approach to data naming but have then produced a very restricted list of acceptable class terms.
+			- Data modeling is largely a subjective activity.
+			- A data naming thesaurus contains a list of approved terms, their meanings, and their allowed uses as prime, modifier or class terms.
+		- SUMMARY: This chapter introduced the concepts of data definition and data naming, and examined why guidelines or conventions for these need to be in place. Suggestions were given for the detail needed for a data definition and examples were provided. The ‘prime-modifier-class’ term data naming convention for data items was described. The principles to be applied when developing a full data naming convention were described, some examples of conventions to be used in data naming were provided, and some problems associated with naming conventions were discussed.
+	- Video: Metadata Management & Data Catalog (Data Architecture | Data Governance) (8:11)
+		- Metadata example: field=due_amount, technical metadata = data type, column, table, schema, server; business metadata = data domain, line of business, business name, business definition; operational metadata = data quality checks.
+		- Metadata management: capturing, recording, maintaining metadata.
+		- Types of metadata:
+			- Business metadata: glossary, business definitions, business rules, data domain.
+			- Technical metadata: data models, schemas, data lineage, transformations.
+			- Operational metadata: data quality metrics, runtime data.
+		- Recording metadata & data cataloging:
+			- (Example...) (hierarchical relationships)(mapping technical metadata to business metadata)(critical or key data element) <= data cataloging (not clear to me!)
+			- Advantages of metadata management:
+				- Easy project implementations.
+				- Regulatory compliance.
+				- Knowledge repository.
+				- Requirements traceability and QA.
+			- What's next for metadata management?
+				- Active metadata. Intelligent metadata management.
+				- Enabling analytics. Faster insights.
+
+	- METADATA
+		- WHAT IS METADATA?
+			- Put very simply, metadata is ‘data about data’ or ‘data that describes other data’. 
+				- metadata for data management;
+				- metadata for content management;
+				- metadata for describing data values.
+		- METADATA FOR DATA MANAGEMENT
+			- Metadata in some way describes the types of data stored in a database.
+				- Table and column definitions of database schema.
+				- Constraint definitions
+				- Rules for access data.
+				- Conceptual data models and data definitions derived from them.
+				- Relationships in conceptual data models.
+				- Details of ownership and source of data definitions.
+				- Another other information that helps...
+			- Metadata may be paper or electronic.
+			- Metadata is used to support the management of the data held in individual systems. Or used to support data administration: data dictionaries or repositories.
+		- METADATA FOR CONTENT MANAGEMENT
+			- Might describe the information or data that describes the content of documents held in libraries and other archives, including the content of web pages. E.g., Dublin Core Metadata Element Set ("Dublin Core", named after Dublin, Ohio, not Dublin, Ireland!).
+			- The Dublin Core is a standard for describing information resources – video, sound, image, text and web pages – that may be used in many different contexts.
+				- title – a name by which the resource is known;
+				- creator – a person, an organisation or a service;
+				- subject;
+				- description – which may include an abstract table of contents, reference to a graphical representation of the content or a free-text account of the content;
+				- publisher;
+				- contributor;
+				- date;
+				- type – whether the resource is a moving image, a still image, sound, text, etc.;
+				- format;
+				- identifier – for example, a Uniform Resource Identifier (URI) or an international standard book number (ISBN);
+				- source;
+				- language;	relation – any related resources;
+				- coverage – spatial, temporal or jurisdiction;
+				- rights – for example, intellectual property rights, copyright and various property rights.
+			- Qualified Dublin Core
+				- Dublin Core + 
+					- audience
+					- provenance
+					- rightsHolder
+			- (Other standards for content management...)
+		- METADATA FOR DESCRIBING DATA VALUES
+			- Need for metadata to describe content of multimedia data.
+			- E.g., still images: JPEG, GIF, BMP, TIFF.
+			- BMP and TIFF formats embed metadata within the file. The purpose of the embedded metadata in these still image file formats is to describe how the images contained in the files should be processed and displayed.
+			- It is generally impossible to query a multimedia data file to find out about its content. That kind of metadata would need to be stored in additional columns of the database holding the multimedia file.
+		- SUMMARY: This chapter introduced the concept of metadata. It also described its importance in data management (where the metadata describes the types of data stored in a database and includes data definitions and information about them), in content management (where the metadata describes the content of documents held either on paper or electronically) and as additional information about multimedia data values (where the metadata may describe the content of the multimedia value, how the multimedia value is to be processed, or both).
+
+

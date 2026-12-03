@@ -1,0 +1,29 @@
+- Timeline to date:
+	- 2026-02-1?: Casual conversation with President Green (two-course sequence idea)
+	- 2026-02-17: Phone call from President Green (AI agents)
+	- 2026-02-26: Lunch meeting with Provost Ardovini and (later) President Green
+	- 2026-02-27: Email from Ardovini with attached blank and sample contract forms
+	- 2026-03-06: Executive Summary of my proposal for course sequence development emailed, see "C:\Users\kelly\OneDrive\Documents\Continuing Education and Consulting\Projects--Consulting\01 Project--GSC AI Course Development\AI Course Development EXECUTIVE SUMMARY 2026-03-06.docx"
+	- 2026-03-10: Met with Provost Ardovini at her office to discuss my proposal.
+	- 2026-03-17: Teams mtg planned for 11am between me, Dean Charles Smith, Provost Ardovini, and Johnathan Buice.
+
+- Notes from today's meeting
+	- Covered all the PPT slides in my printed "deck." Not much that was remarkable, but here are a few items, one of which is potentially big.
+		- As for course format, Ardovini stated that eventually the courses would have to be offered in both F2F and Fully Online formats to capture those students who prefer or require one or the other, but not flexible about mixing formats. However, we seemed to agree that the default format is F2F and we could worry about fully online format later.
+		- Potentially big: GSC--probably Dean Charles Smith--wants to have Johnathan Buice involved, the exact role of which Ardovini didn't know or wouldn't say. I replied that I'd love to have his input, and that maybe it would be a good idea for Johnathan to be prepared to TEACH the courses after I've taught the PILOT courses and possibly the follow-up FULL PRODUCTION courses. Later today, I replied to an email from Charles Smith agreeing to a Teams call with him, Ardovini, and Johnathan. My quick thoughts about this:
+			- I don't want to "share" in the course development, most certainly not if it means dividing the money.
+			- If there is a role for Johnathan that helps and doesn't hurt my interests, and if he gets paid separately, then I see no problem at the moment.
+			- ==Reason(s) I can give for not wanting to divide the work:==
+				- ==I have personal goals, apart from GSC's interests, that are important to me. I want to gain the maximum learning, experience, and "portfolio" from what I will gain on this project. Splitting the work (at least in certain ways) would diminish my benefit.==
+				- ==I am willing to collaborate with Johnathan to take advantage of his different perspective, background, knowledge, etc., but I would want the final decision on matters of significance.==
+				- ==I would be very willing to have Johnathon's involvement be primarily about preparing him to teach the course after my involvement comes to an end, or if/when the course load might call for both of us teaching.==
+				- ==I'd welcome Johnathan's ideas on the best role for him.==
+				- ~~***==I should email Johnathan myself before this meeting and see if we can't work things out between us to avoid any conflict in the presence of the Dean and Provost.~~*==**
+			- GOTCHAs to be prepared for:
+				- GSC proposes that we split the work and the pay, for example, I do one course and Johnathan does the other.
+					- "I don't need Jonathan to do my work for me, but I would gladly use Johnathan to assist me."
+					- "The President wanted me for this project; Dean Smith, what do YOU want from me?"
+					- "I've had a relationship with this college since before anyone in this meeting was born. No one can bring more passion to this project than I can."
+					- "Dean Smith, your own faculty member, Brett, had cybersecurity courses already developed. But you chose to spend money on a former colleague of yours to develop the courses. Why? What was the advantage? And what advantage is bringing in Johnathan?"
+		- I felt like the Cost Estimates slide went OK, as Ardovini didn't say "no" to the $15,000 option; she said that she might have to ask Natalie to figure out how and where to raise some money to cover any budget shortfall.
+

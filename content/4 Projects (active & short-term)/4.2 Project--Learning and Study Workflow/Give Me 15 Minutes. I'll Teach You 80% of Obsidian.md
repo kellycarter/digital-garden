@@ -1,0 +1,44 @@
+- From **YouTube video** of same title as this note, at https://www.youtube.com/watch?v=z4AbijUCoKU. Video includes a few QR codes from author-recommended **templates**.
+- Obsidian files (same as notes) are stored as **Markdown** (*filename*.md), which is simple text format encoded using Markdown syntax.
+- The IDE has very flexible panels for **multitasking between notes**.
+	- There's an icon on the Window ribbon to "**Open graph view**" as a panel.
+	- **Drag a note** name to the tab bar to display it in a panel. 
+	- Tabs can be **stacked** versus side-by-side using menu in window's top-right corner.
+- There is a vast number of **plugins** to add sophisticated capability and features.
+- Obsidian files can be used in a **graph** through linking.
+	- Creating a note **automatically adds a node** to your personal note graph.
+	- **Build a link** to a not-yet-developed note by typing the note name between **double brackets** (e.g., \[\[*Note Name*]]).
+	- To **create the note** for a new link, **CTRL/CMD-click the link text** between the square brackets. Or do **right-click > Create this file**.
+	- To create a new graph node as a new note, **select the text** for the note name and **type two left brackets**.
+	- Can easily find all "mentions" of a linked note using the icon for "**Backlinks for *note name***".
+- **Quick Pro Tips** (massive time savings, do these ASAP)
+	- Settings (gear icon) > Files and links > **Automatically update internal links** (enable)
+	- Settings (gear icon) > Files and links > **Default location for new attachments** (choose a folder other than the Vault)
+	- Settings (gear icon) > Appearances > Themes > Manage > **AnuPpuccin** > Install and use (recommended by video author as a base for the Soft Paper theme he recommends in a separate video titled "A Custom Obsidian Theme To Feel More Reflective")
+	- LEARN **HOT KEYS** AND **MARKDOWN SYNTAX**.
+	- **Avoid creating too many folders**, rather have only a very few, broad categories (e.g., People / Places / Things). **Let structure emerge naturally**. Author uses:
+		- **Atlas**: timeless ideas and knowledge
+		- **Calendar**: time-based notes, such as a journal (author recommends a daily note journal)
+		- **Efforts**: time-bound things, like projects and tasks
+		- Create **subfolders** under A - C - E as needed
+- **Navigating notes**
+	- **Quick Switcher, CTRL/CMD-O** or sidebar **icon**: open search dialog box
+	- **Sidebar**: expand/collapse folder structure (tip: create folders *minimally*)
+	- **Bookmarks**, **CTRL/CMD-P** or top bar **icon**
+	- **Tags**, # key: metadata (author recommends *maps* over tags)
+	- **Maps of Content (MoC)**: link notes by topic or theme
+- **Note formats**
+	- **Text**, Markdown format
+	- Can drag-and-drop into notes **images, audio, video, PDFs**, (more?)
+	- **Tables**
+	- Can add **properties** to notes
+	- **Canvas**: visualize as a virtual whiteboard	- 
+
+---
+**ASIDE**, from https://obsidian.rocks/maps-of-content-effortless-organization-for-notes/ ("Maps of Content: Effortless organization for notes"):
+-  (IT'S WORTH READING THE ENTIRE ARTICLE!)
+- **Maps of Content** are special notes that you can create to help organize your notes.
+- MOCs are the key to building a **digital garden**.
+- Folders are **binary**. A note is either in this folder or that folder. **A note can’t be in two folders at once**, nor can you add headers or other structure to folders. Folders lack flexibility. MOCs by contrast are infinitely flexible. **You can add one note to multiple maps, or to none of your maps.** You can convert any note into a map. You can link maps together, or embed maps.
+- How about **tags**? It’s true that tags are much more flexible than folders. The problem with tags is that they generally **require institutional knowledge**. For tags to work, you have to have a **system**, and know exactly how the system works.
+- MOCs don’t have these challenges. MOCs are infinitely flexible, they **encourage good repetition**, and they **don’t require institutional knowledge**. With folders and tags you might need a note explaining your file structure to a new initiate (or a future version of you). **With MOCs, the links speak for themselves.**

@@ -1,0 +1,202 @@
+- This module explores two essential aspects of effective data management - **Data Quality** and **Master Data Management (MDM)**.
+
+- Module 4 Introduction, Learning Objectives
+	- Determine **responsibilities** for data management and apply the **FAIR (findable accessible interoperable and reusable) principles**.
+	- Formulate a **data management plan** and engage with **data management planning tools, support, and guidance**. 
+	- Describe what is meant by **data integrity**, and explain its importance. 
+
+- **Video: Data integrity, quality, data accessibility, master data management (1:29)**
+	- Data quality: meeting requirements of intended use; completeness and correctness.
+	- Master data management: uniformity, accuracy, accountability of an org's shared master data assets.
+
+- **Video: Data quality explained (3:53)**
+	- **Accuracy**: current state of data versus reality.
+	- **Completeness**: fields in database--filled in or blank?
+	- **Consistency**: uniformity of dataset throughout different data sources.
+	- **Uniqueness**: duplicates in dataset?
+
+- **DATA QUALITY**
+	- WHAT IS DATA QUALITY?
+		- *"Data has quality if it **satisfies the requirements of its intended use**...It lacks quality to the extent that it does not satisfy the requirement. In other words, data quality depends as much on the intended use as it does on the data itself. To satisfy the intended use, the data must be **accurate, timely, relevant, complete, understood, and trusted**."*
+	- ISSUES ASSOCIATED WITH POOR DATA QUALITY
+		- Costs created and opportunities lost through poor data quality:
+			- transaction rework costs
+			- costs incurred in implementing new systems
+			- delays in delivering data to decision makers
+			- lost customers through poor service
+			- lost production through supply-chain problems
+		- Data that is of poor quality leads to information that is of poor quality. Poor data quality has a direct impact on an organization’s decision-making ability.
+	- THE CAUSES OF POOR DATA QUALITY
+		- Some causes of poor-quality data:
+			- databases having inappropriate schemas;
+			- errors being made on data entry;
+			- data decaying over time;
+			- data being corrupted when moved between systems;
+			- lack of understanding of the data when it is used.
+	- THE DIMENSIONS OF DATA QUALITY
+		- Three perspectives on data quality:
+			- syntactic: data conforms to correct format.
+			- semantic: consistent, common interpretation of data.
+			- pragmatic: data is useful to intended recipients.
+		- **Correctness** assesses whether the data accurately reflects the real-world situation it is supposed to represent.
+		- **Completeness** assesses the extent to which the data reflects the real-world situation.
+		- **Consistency** implies that when there are two or more queries of the data about a real-world situation, those queries should present identical answers. Absolute consistency is achieved by only storing each item of data in one place.
+		- **Validity** is about whether the data complies with the appropriate constraints and validation rules specified for the data.
+		- **Currency**, or timeliness, is where we ensure that data is up to date and available to users when it is needed.
+	- METADATA QUALITY
+		- Poor occurrence *data quality* is often caused by *poor metadata quality*.
+		- E.g., data items named corrected? necessary constraints specified correctly?
+		- Metadata quality starts from consideration of the quality of the *data model*.
+	- DATA MODEL QUALITY
+		- A conceptual data model must be both **complete** and **correct**.
+			- *Conceptual* completeness and correctness.
+			- *Syntactic* completeness and correctness.
+		- **Enterprise awareness**: any data model for a specific business area or set of business processes should be seen as *a subset of the enterprise or corporate data model*.
+	- APPROACHES TO IMPROVING DATA QUALITY
+		- An enterprise needs to implement a set of procedures and a culture that promotes and sustains good-quality data. 
+		- **Total Information Quality Management**
+			- Process P1: Assess data definition and information architecture quality.
+			- Process P2: Assess information quality.
+			- Process P3: Measure non-quality information costs.
+			- Process P4: Reengineer an cleanse data.
+			- Process P5: Improve information process quality.
+			- Process P6: Establish the information quality environment.
+		- **The Ten Steps approach**
+			1. Define business need and approach.
+			2. Analyze information environment.
+			3. Assess data quality.
+			4. Assess business impact.
+			5. Identify root causes.
+			6. Develop improvement plans.
+			7. Prevent future data errors.
+			8. Correct current data errors.
+			9. Implement controls.
+			10. Communicate actions and results.
+		- **The ISO 8000 Framework**
+			- Approach based on the ‘**plan, do, check, act**’ cycle.
+			- The **Data Quality Planning** set of processes (the ‘plan’ part of the cycle) is where the development and agreement of the overall requirements, objectives and plan for delivering the desired data quality management to the enterprise is carried out.
+			- The **Data Quality Control** set of processes (‘do’) covers the activities needed to specify and control the creation and updates to data to ensure that the enterprise’s data meets all the stated requirements.
+			- The **Data Quality Assurance** set of processes (‘check’) covers the activities needed to understand the effect the current control activities are having on the quality of the enterprise’s data.
+			- The **Data Quality Improvement** set of processes (‘act’) determines the actions that the enterprise should take to deliver sustainable improvements in overall data quality. Key here is the implementation of solutions to remove or reduce the root causes of poor data quality and to prevent ongoing occurrences of data and process nonconformities.
+			- (Much more detail in Figure 7.5: the ISO 8000-61 process model)
+	- IMPROVING DATA QUALITY IS A BUSINESS ISSUE
+		- Although much of the work to improve data quality is undertaken by *technical data management staff,* data quality is primarily a *business issue*.
+		- Much of the poor-quality data arises through **poor processes associated with the handling of information in the business**. Data quality is a **business problem**, not an **information technology problem**.
+		- Once data that is of poor quality has been cleaned, good data quality can only be maintained through a **concerted effort by all in the business who create and use data**.
+	- SUMMARY: This chapter defined data quality. It looked at possible causes of poor data quality and at how data quality can be improved. It identified the dimensions of data quality and looked at data quality from the perspectives of both metadata, including conceptual data models, and occurrence data.
+
+- **DATA ACCESSIBILITY**
+	- This chapter brings together three related topics: data **security**, data **integrity** and data **recovery**.
+	- DATA SECURITY
+		- Data security is about protecting the database against **unauthorized users**. This is to **maintain privacy**, to ensure that data is **not seen by those who are not entitled to see it**, and also to ensure that data is **not willfully corrupted**.
+		- Policy should specify the **degree of security protection** that is to be applied to the **different categories of data** in the enterprise, and **who should have access to what data**.
+		- Policy is  enforced through the use of the security mechanisms provided both by the **operating systems** and the **database management systems**.
+		- **Audit trails** may be put in place to **track who did what** in the event of a breach of security.
+		- Access controls
+			- Access controls rely on **authentication procedures** such as logins and associated passwords.
+			- **Groups of data access rights** are then granted to **individuals**, or to **groups** of individuals with the same or similar roles, based on their logins.
+			- The aim of access control is to ensure that database users can only **create, read, update or delete data *relevant to their role***. One of the **functions of the database management system** is to provide the facilities to enable this to be achieved.
+			- SQL provides for the **Data control language (DCL)** in addition to the **data definition language (DDL)**, the part of SQL that allows for the creation of tables and the various constraints, and the **data manipulation language (DML)**, which allows data to be read, inserted, updated or deleted. 
+			- Data control statements in SQL allow for the granting and revoking of these privileges, which fall into **three groups**:
+				- **table privileges;**
+				- **function and procedure privileges;**
+				- **database object privileges.**
+			- **Table privileges** allow the user to access specific base tables and views (the SQL name for virtual tables) and, perhaps, specific columns within those tables. The privileges may be to **select** (that is, read) data, to **insert** (that is, create) data, to **update** data or to **delete** data. There is an additional ‘privilege’, **all privileges**, that allows the user to **create, read, update and delete** data. The select, insert and update privileges can apply either to **whole tables** or to **specific columns**; the **delete** privilege can only apply to whole tables – that is, **only whole rows can be deleted**.
+			- **Function and procedure privileges** allow users to execute **stored SQL-invoked routines**.
+			- **Database object privileges** control which users can **create or alter database structures**. These privileges are not part of the SQL standard but are provided by some vendors of database management systems. These privileges are **normally reserved for database administrators**.
+			- All of these privileges may also be granted to all users by using the pseudo-authorization identifier **public**.
+			- Another way that access to data can be controlled is through the use of **virtual tables (or views)**.
+			- Another example of the use of views is to **restrict access to data for a particular user** – for example, so that an employee can see their own employee record but no others.
+		- Discretionary and mandatory access controls
+			- Access controls exist at two levels:
+				- **discretionary access control**, which is where the **users who are granted access rights are allowed to propagate those rights to other users**;
+				- **mandatory access control**, which is where **access rights cannot be changed by the users**.
+			- Under discretionary access control, privileges may be granted and revoked, and, once a user is given privileges and the authority to grant them onwards, there is no limit to their propagation among users. A user could accidentally or maliciously provide access to create, read, update or delete data to unauthorized users. Consequently, **discretionary access control provides a very low level of data security**, yet the use of views and the granting and revoking of privileges are the most common data security mechanisms in use.
+			- **Mandatory access control needs to be applied where an environment with trusted security is required**. In discretionary access control, the user (which may be the database administrator) who created an object can grant access rights to other users. **In mandatory access control, the access rights are set by the security administrator and are not under the control of the users**.
+			- A popular model used in mandatory access control is the **Bell–LaPadula Model**, developed by David Bell and Len LaPadula for the US Department of Defense. Example, three security levels: **secret**, **confidential** and **public**, so that secret is the most sensitive and public is the least sensitive; that is, secret is more sensitive than confidential and confidential is more sensitive than public. **Objects in the database are given a security label** – one of the specified security levels, secret, confidential or public. The model then imposes two restrictions on access to data, as follows:
+				- A subject with a clearance at a given level of classification **cannot *read* a database object or data labeled at a higher classification level**; that is, there is ‘**no read-up**’.
+				- A subject with a clearance at a given level of classification **cannot *write* to any database object labeled at a lower classification level**; that is, there is ‘**no write-down**’.
+				- With this model, therefore, **users can only view data at or below their own security level**. Users **can't accidentally or maliciously write highly classified data to a table that is of a lower**.
+		- Multilevel security
+			- Applying security to the **whole database** is often known as **‘system high’ security**. A far greater degree of security can be achieved by using what is known as **‘multilevel security’** within the database. This is achieved by **applying security labels to database objects, tables, columns, etc.**
+			- One of the implications of the application of multilevel security to database objects and data is that **two users (or one user with two different roles, each having a different clearance) may get different answers to the same query applied to the same set of data**.
+			- Problems can arise when **only some of the data in a secret or confidential row should be labelled at that higher level**, and **most of the data in the row should really be labeled as public**.
+			- The design of a database where multilevel security is to be implemented **requires considerably more care than a ‘system high’ or unclassified database**.
+		- Encryption
+			- It is possible to use the **operating and file management systems** to **directly access the data files**, thus **bypassing the database management system and its security controls**.
+			- To prevent \[...certain vulnerabilities...\], the database could be **encrypted**. Either the **whole database** could be encrypted, or the encryption could be **applied to just some of the data**. The encryption of the whole database is the **simplest** option, but it affects the overall database **performance**; the database needs to be unencrypted every time some data needs to be read and re-encrypted every time some data is updated. The alternative is to **only encrypt data in columns that need encrypting**, such as columns holding credit card details. 
+		- Audit trails
+			- Most database management systems include facilities to **maintain audit trails of database operations**, recording what database objects were accessed by whom and when. Some even allow the audit trail to record what data was changed. Audit trails do not prevent unauthorised access, but they do provide information that allows security breaches to be detected. 
+	- DATA INTEGRITY
+		- **Data integrity is about protecting the database against authorized users**. One of the roles of a database management system is to **allow constraints on data to be defined and to enforce those constraints**. It is these constraints that **ensure that the data remains consistent and complies with the business rules**.
+		- Integrity constraints fall into two categories: those that are **inherent in the underlying model of the database management system** and those that are **encoded into the logical schema**. The inherent constraint rules for all relational databases are, for example:
+			- **All candidate keys are unique**; that is, **no duplication is allowed**.
+			- **No component of the primary key is allowed to be null**; this is known as **‘entity integrity’**.
+			- **Foreign key values must not be unmatched**; this is known as **‘referential integrity’**.
+		- It is possible to write **more general constraints**, some of which can be **extremely complex**. E.g., restricted set of allowed values in a column; restricted numerical values in one or more columns.
+		- Data integrity controls are **necessary** to ensure that data is of high quality, but data integrity controls are **not, of themselves, sufficient** to maintain the quality of the data.
+	- DATA RECOVERY
+		- Data recovery is about **restoring the database to a state that is known to be correct** after a failure.
+		- Causes of failure
+			- The **types of failure** that need to be considered can be classified as:
+				- **transaction failures**;
+				- **system crashes**;
+				- **media failures**.
+			- A **transaction** is a **logical unit of work**; **all or none** of the operations within the transaction **must be completed to ensure that the database remains in a consistent state**. **Partial completion** leaves the database in an **inconsistent state**. Thus, there are f**our properties of transactions, known as the ACID properties**, that most database management systems are required to maintain. These are:
+				- **Atomicity** – either all operations of the transaction are reflected properly in the database or none are.
+				- **Consistency** – execution of a transaction in isolation preserves the consistency of the database.
+				- **Isolation** – each transaction is unaware of other transactions executing concurrently in the system.
+				- **Durability** – after a transaction completes successfully, the changes it has made to the database persist even if there is a system failure.
+			- **Transaction failures** can be further classified into those that are **the result of logical errors** and those that are the **result of system errors**. **Logical errors** occur where there is an **error in the data input** or the transaction will violate some constraint.
+			- **System errors** are where **the system has entered a state where it cannot complete the transaction**. In the case of logical errors, it is necessary for the user to **resubmit the transaction with data that is acceptable**. In the case of system errors, however, the **system itself should attempt to re-execute the complete transaction** on behalf of the user.
+			- **Media failures** typically occur when a block on a disk loses its data because of some **malfunction** during a read-from-disk operation or a write-to-disk operation.
+		- Recovery mechanisms
+			- The commonest form of **physical redundancy** that allows for recovery after transaction failures is the **database log (or audit trail)**. The log **records all the changes** to the data held in the database, **usually recording both the old and new values of the data**. The log record of a change to the data is **created before the database itself is modified**. When it is necessary to return the database to the last known consistent state that existed before the failure, **the log is consulted to discover those operations that must be undone and those operations that must be redone**.
+			- The main technique used to recover after system or media failures is to **restore a backup of the database**. A backup is where the contents of the database and its log are **copied onto another, external, storage medium**, usually using a utility provided as part of the database management system software. Such backups may be **full backups** or **incremental backups**.
+			- There are **alternative** approaches to using backups. These alternatives could be used instead of backups altogether or could be used to augment a backup strategy. One alternative is to have a **standby database**, a ‘near-identical’ copy of the operational database, on a remote server.
+			- Another alternative technique is to employ **disk mirroring**. This is where **another copy of the data is held on another storage device**. Disk mirroring is **only really useful to recover from a media failure**. Disk mirroring should only be used to **augment** a backup strategy and should not be used **instead** of backups.
+			- Yet another alternative is to employ **data replication**, where **data is held in more than one operational database**.
+	- SUMMARY: This chapter discussed mechanisms for the application of data security, data integrity and data recovery. While database administrators maintain these mechanisms, data administration is responsible for the development of the relevant security, integrity and recovery policies.
+
+- **What is Master Data Management** (4:01)
+	- MDM
+	- Helps determine a **single view of a person, place, or thing**.
+	- Helps with **personalization** and **compliance with data regulations**.
+	- (various data systems integrate data for consistent view) Example: same person has accounts on different systems, with slightly different versions of name (e.g., K. Carter, Kelly Carter, Kelly D. Carter), with current but sometimes an obsolete home address, etc. Integrated systems that should work together must "connect the dots" to share the right data for the right customer.
+
+- **Master data management**
+	- WHAT IS MASTER DATA?
+		- **Master data management (MDM)** is ‘**the authoritative, reliable foundation for data used across many applications and constituencies with the goal to provide a single version of the truth**’.
+		- Or, MDM is ‘**a discipline used by business and information technology to ensure uniformity, accuracy, stewardship and accountability of the organisation’s shared master data assets**’.
+		- **Master data** is ‘**a consistent, official set of identifiers, attributes and hierarchies for core entities**’.
+		- At its most basic, master data management seeks to ensure that an enterprise **uses only one version of its ‘master data’ for all of its operations**.
+		- The data within any enterprise can be viewed at **six different levels, or layers**:
+			- **Metadata**: (in the ‘*metadata for data management*’ sense) the types of data stored in a database, such as the table and column definitions for a database schema and the associated constraint definitions.
+			- **Reference data**: the codes, and their associated descriptions, that are used to categorize other data found in a database or, perhaps, to relate data in a database to information found outside the enterprise. The tables that hold this data may be called ‘lookup tables’. The values in these tables can be equated to the valid values for an enumerated domain.
+			- **Transaction structure data**: the direct participants in a transaction, such as suppliers, customers and products. Information about a transaction cannot be recorded unless the details of these participants already exist in the database.
+			- **Enterprise structure data**: describes the structure of the enterprise – for example, the organizational structure or the financial structure.
+			- **Transaction activity data**: data that is seen by many people as the prime focus of IT: the recording of the transactions or operations that are carried out by the enterprise.
+			- **Transaction audit data**: data that keeps track of each transaction. This often involves the use of logs.
+		- As we move up this ‘stack’, having data of good quality becomes ever more important. There will, however, be **less data higher in the stack than lower in the stack**. Furthermore, **the lower we are in the stack, the later in the operational life cycle the data is created and the shorter the useful life span of the data**.
+		- ***It is the combination of reference data, transaction structure data, and enterprise structure data that is normally seen as comprising the master data of the enterprise.***
+		- (figures that provide more detail about MDM...) ***(Figure 9.4 is very helpful in understanding what Master Data is!)***
+	- HOW DO PROBLEMS WITH MASTER DATA OCCUR?
+		- Problems with what should be considered as master data occur because of **two interrelated issues**: the **‘silo’ mentality** that exists in many enterprises and the **independent development of systems to support different silos**. The silo mentality is common in many enterprises where **groups of employees concentrate on their own function within the enterprise to the exclusion of other functions**. **Employees in one part of the enterprise often do not know, and do not even care, what employees elsewhere are doing**. In large enterprises this effect is magnified.
+		- Generally, it is not until there is some problem that causes the enterprise either to **lose substantial sums of money or to face considerable embarrassment** that there is **any attempt to manage the master data**. The situation is **exacerbated by mergers and acquisitions**, which bring together data from two or more enterprises that then needs to be seen as a single set of data.
+		- With master data management we are concentrating the efforts of data management on **the data with the highest value to the enterprise**.
+	- HOW DO WE MANAGE MASTER DATA?
+		- There are many **products** on the market that claim to manage master data, but **technology alone is not enough**. The **people** involved and the **processes** – such as the identification of sources, the collection and transformation of data, error detection and correction, and the consolidation of data – **are also important**.
+		- The main technological tool that can be used for the management of master data is the **master data management (MDM) hub**, a **database** and piece of **software** with **two roles**: to **manage the master data that is stored in the database** and to **keep it synchronized with the transactional systems that use the master data**.
+		- One approach to implementing an MDM hub is where **the complete collection of master data for an enterprise is stored in a single database**. The data model for this database **must include all the attributes required by all the systems that use the master data**. **The systems that use the master data all need to be modified to use the master data in the hub**.
+		- Taking this approach has some **advantages**, such as:
+			- **All systems use the same master data; there is no duplication**.
+			- **Duplicate information is easily detected since there is only one place where the master information is held**.
+		- However, there are **disadvantages**, such as:
+			- **It may not be possible to change the existing systems to use the new master data**.
+			- The data model for the MDM hub may be **very large and complex**.
+			- **Not all the systems that use the master data will need all the attributes that have been included in the MDM hub**.
+		- An **alternative** approach is where **the master data is maintained in the current systems and the MDM hub contains information that can be used to find all the related records for a particular item of master data**. This approach has the **advantage** that **no changes to the existing systems are required**. Against this, the main **disadvantage** of this approach is that **every query against master data results in a distributed query across all the existing systems that contain the master data**.
+		- Another **disadvantage** of this approach is **the need to know about all the existing systems before implementing the MDM hub**. **This can be overcome by developing the hub with a more generic structure, but queries will then be more complex**.
+		- When designing an MDM hub it is important to consider **versioning and hierarchies**.  (examples...)
+		- **Populating an MDM hub** involves **extracting the data from the source systems**, **transforming the data to the data structure for the hub**, **checking for duplicates**, **loading the data into the MDM hub database** and then **updating the source systems**. This may all take **considerable time**.
+	- SUMMARY: This chapter defined and explained master data, and discussed why some of the problems with master data arise. MDM hubs and some of the approaches to their implementation were introduced.

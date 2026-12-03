@@ -1,0 +1,27 @@
+- Discussion assignment requirements:
+	- Read lessons, view videos, etc., DONE
+	- Choose Case Study Analysis, DONE
+		- **Amazon Recommendation Engine**: *Evaluate* how Amazon’s use of data analytics for product recommendations *enhances customer experience and drives sales*. *Consider* the role of *machine learning* in *personalizing the shopping experience*.
+	- Instructions:
+		- Include the following discussion points:
+			- **Benefits of DDDM** (Data-Driven Decision Making): Reflect on the benefits of data-driven decision-making as mentioned in the text. Discuss how DDDM can lead to more confident decisions, proactive strategies, and cost savings.
+			- **Challenges and Limitations**: While the benefits of DDDM are clear, consider and discuss any potential challenges or limitations that organizations might face when implementing a data-driven approach. This may include data quality issues, interpretation errors, or the risk of over-reliance on data.
+			- **Personal Perspective**: Based on what you have learned, how do you see data-driven decision-making impacting your future career or industry of interest? Provide reasons and examples to support your view.
+		- Concluding Thoughts
+			- **Summarize your key takeaways** from the case study analysis. **Reflect** on the importance of being data-savvy in today's business world and how it might influence your problem-solving and decision-making approach.
+		- Submission Guidelines
+			- Your discussion should be between **300 to 400 words in length**.
+			- Use clear and concise language, and structure your discussion logically.
+			- **Cite any additional sources** you refer to beyond the provided material.
+- My thoughts on benefits of DDDM
+	- (recorded in Notepad++ for xfer to GoView discussion post)
+- My thoughts on challenges and limitations of DDDM
+	- (recorded in Notepad++ for xfer to GoView discussion post)
+- My personal perspective on my future use of DDDM
+	- (recorded in Notepad++ for xfer to GoView discussion post)
+- Review of reading material on Amazon Recommendation Engine
+	- Driving Sales at Amazon: Amazon uses data to decide which products they should recommend to customers based on their prior purchases and patterns in search behavior. Rather than blindly suggesting a product, Amazon uses data analytics and machine learning to drive its recommendation engine. McKinsey estimated that, in 2017, 35 percent of Amazon’s consumer purchases could be tied back to the company’s recommendation system.
+	- Additional research
+		- How Amazon uses data to decide which products to recommend
+		- How Amazon uses machine learning to drive its recommendation engine
+

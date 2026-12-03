@@ -1,0 +1,212 @@
+- Learning Objectives
+	- Obtain **fluency in Python syntax and control structures** as they apply to data analysis tasks.
+	- Demonstrate the ability to **manipulate data using Python’s standard libraries like NumPy and pandas**, performing **operations such as sorting, filtering, and aggregating data**.
+
+- Introduction Summary
+	- In this module, we'll learn about the different "flavors" of data—categorical, ordinal, interval, and ratio—and what makes each unique.
+
+- MO3: 4 Types of Data Analytics to Improve Decision Making (Article)
+	- Businesses report benefits of data analytics:
+		- Improved **efficiency** and **productivity** (64 percent)
+		- Better **financial performance** (51 percent)
+		- Identification and creation of **new product and service revenue** (46 percent)
+		- Improved **customer acquisition and retention** (46 percent)
+		- Improved **customer experiences** (44 percent)
+		- **Competitive advantage** (43 percent)
+	- What Is Data Analytics in Business?
+		- Data analytics is the practice of **examining data to answer questions, identify trends, and extract insights**. When data analytics is used in business, it’s often called **business analytics**.
+	- Who Needs Data Analytics?
+		- Any business professional who makes decisions needs foundational data analytics knowledge.
+		- Professionals who can benefit from data analytics skills include:
+			- **Marketers**, who utilize customer data, industry trends, and performance data from past campaigns to plan marketing strategies
+			- **Product managers**, who analyze market, industry, and user data to improve their companies’ products
+			- **Finance professionals**, who use historical performance data and industry trends to forecast their companies’ financial trajectories
+			- **Human resources and diversity, equity, and inclusion professionals**, who gain insights into employees’ opinions, motivations, and behaviors and pair it with industry trend data to make meaningful changes within their organizations
+	- 4 Key Types of Data Analytics
+		- Descriptive Analytics
+			- Answers: **What happened?**
+			- Data visualization helps **communicate** this!
+		- Diagnostic Analytics
+			- Answers: **Why did this happen?**
+			- Comparing **coexisting trends or movement**.
+			- Uncovering **correlations between variables**.
+			- Determining **causal relationships**.
+			- Diagnostic analytics is useful for getting at the root of an organizational issue.
+		- Predictive Analytics
+			- Answers: **What might happen in the future?**
+			- By analyzing **historical data** in tandem with **industry trends**, you can make informed predictions about what the future could hold for your company.
+		- Prescriptive Analytics
+			- Answers: **What should we do next?**
+			- Prescriptive analytics takes into account all possible factors in a scenario and **suggests actionable takeaways**. This type of analytics can be especially useful when making **data-driven decisions**.
+			- **Machine-learning algorithms** are often employed to help parse through large volumes of data to recommend the optimal next step.
+	- Using Data to Drive Decision-Making
+		- **The four types of data analysis should be used in tandem to create a full picture of the story data tells and make informed decisions.**
+	- **Summary**: To understand your company’s current situation, use **descriptive analytics**. To figure out how your company got there, leverage **diagnostic analytics**. **Predictive analytics** is useful for determining the trajectory of a situation—will current trends continue? Finally, **prescriptive analytics** can help you consider all aspects of current and future scenarios and plan actionable strategies.
+
+- Chapter 5. Calculations (Textbook)
+	- Mathematical operations
+		- +    -    *    /    **    ()    +=   -=
+		- (Examples and elaboration...)
+	- String operations
+		- Concatenation two strings: +
+		- Below are "methods"...
+		- Remove leading white space: .lstrip()
+		- Remove trailing white space: .rstripo()
+		- Remove leading and trailing white space: .strip()
+		- Convert to uppercase: .upper()
+		- Convert to lowercase: .lower()
+		- Convert to "title case": .title()
+		- Some of these can be used for simple **data cleansing**.
+	- Return values
+		- Methods return a value, so can be used as right-hand side of an assignment statement.
+		- Example:
+			- diva = "Ariana Grande"
+			- print( "I just love {}!".format(diva.upper() )
+
+- Chapter 6. Scales of Measure (Textbook)
+	- Syntax (*rules* for *combining various symbols* in a language) vs semantics (*meaning* of symbols).
+	- The four scales of measure (nature of information contained by a variable):
+		- Categorical/nominal: set of predefined choices with **no order**, where no choice is "higher" or "lower" than another. Example: values, or names, of colors.
+			- Legal operations:
+				- Compare for equality.
+				- Mode (measure of central tendency).
+		- Ordinal: values do have meaningful **order**, but without meaning about the *spacing* between them.
+			- Legal operations:
+				- Comparison for order (> or <).
+				- Median (measure of central tendency).
+		- Interval: values have meaningful *order* AND meaning about the *differences* (spacing) between values. Always numeric.
+			- Legal operations:
+				- (numerous...)
+				- Arithmetic Mean (measure of central tendency).
+			- Has no meaningful *zero point*.
+		- Ratio: 
+			- Legal operations:
+				- (numerous...)
+				- Arithmetic Mean (measure of central tendency).
+			- Has a meaningful *zero point*.
+	- FROM AN EXTERNAL SOURCE, TO CLARIFY:
+		- Here's a breakdown of each level:
+			- Nominal: Categories without order or ranking. Example: Types of fruit (Apple, Banana, Orange). Key: Categories only; no math.
+			- Ordinal: Categories that can be ranked or ordered, but intervals aren't equal. Example: Satisfaction ratings (Low, Medium, High) or race results (1st, 2nd, 3rd). Key: Order matters, but differences are unknown.
+			- Interval: Ordered data with equal spacing between values, but no true zero point. Example: Temperature in Celsius or Fahrenheit (0°C doesn't mean no temperature). Key: Differences are meaningful, but ratios aren't (e.g., 80°C isn't twice as hot as 40°C).
+			- Ratio: Includes all properties of interval scales plus a true, meaningful zero point, allowing for valid ratios. Example: Height, weight, age (0 cm means no height, 20 cm is twice 10 cm). Key: True zero exists; all math (addition, subtraction, multiplication, division) is valid.
+	- Final word: Python will *not* prevent you from doing stupid things with variables.
+
+- Chapter 7. Three Kinds of Aggregate Data (Textbook)
+	- Aggregate data types (ways in which pieces of data can be arranged): 
+		- Arrays
+			- A **sequence** of items, all in a row.
+			- Items are called "**elements**".
+			- **Homogenous** array: all elements are the **same type**.
+			- **Heterogenous** array: elements are **not necessarily the same type**.
+			- **Index, indexes, indices**: refer to individual elements; **begin at zero (0)**.
+			- Often called lists, vectors, or sequences.
+		- Associative arrays
+			- Do NOT use indexes, but **key-value pairs**. Keys are *mapped* to values.
+			- When retrieving or processing key-value pairs, the order is **undefined**.
+			- Almost always (in this textbook, always) *homogenous*.
+			- Keys must be **unique**. Not true of values.
+		- Tables
+			- Ubiquitous in data science.
+			- Two-dimensional: **rows** and **columns**.
+			- Row elements can be heterogeneous. Values in columns must be homogenous.
+			- Querying tables: "getting at" individual values in a table by using a set of criteria to match. NOTE: OK to refer to querying arrays, also.
+	- Aggregate data and memory pictures
+		- **Pointer/reference**: Can think of the variable on the left "pointing to" aggregate day on the right.
+
+- MO3 Video: Data Management for Business (10:07)
+	- Data management is the process of ingesting, storing, organizing, and maintaining the data created and collected by organizations.
+	- Accurate, available, accessible.
+	- Business users can participate in some parts of the data mgt. process.
+	- Importance of data management
+	- Many parts make up the whole
+		- Data architecture design
+		- Database administration
+		- Data modeling
+		- Data integration
+		- Data governance
+		- Data quality management
+		- Master data management
+	- Data management tools and techniques
+		- DBMS
+		- Data warehouses and data lakes
+		- Data lakehouse
+		- Data integration methods
+		- Data quality techniques
+	- Data management tasks and roles
+		- DBAs
+		- Data architects
+		- Data modelers
+		- DB devlopers
+		- Data administrators
+		- Data quality analysts and engineers
+		- ETL (Extract, Transform, Load) developers
+	- Data management's history and evolution
+		- Hierarchical
+		- Relational
+		- Data warehouses
+		- Hodoop & other
+		- Data observability
+		- Data fabric
+		- Data mesh
+	- Benefits of sound data management
+		- Potential competitive advantages
+		- More agile
+		- Stronger data security
+		- Improved business strategy and processes
+	- Data management risks and challenges
+		- Siloed systems
+		- Data catalogs
+		- Cost of cloud systems and managed services
+	- Practicing good data management
+		- Data governance and data quality--top priority
+		- Be smart deploying platforms
+		- Be sure to meet current and future business needs
+	- The unsung hero: Data Management
+
+- MO3 Video: Quantitative Data Collection (6:35)
+	- Quantitative vs Qualitative
+	- Qualitative Data: focuses on info and context, seeks to provide **insight**.
+	- Quantitative Data: numerical data that can be measured, often collected through multiple-choice or close-ended questions.
+		- Surveys: MC or Y/N (or similar) questions
+		- Interviews: structured set of close-ended questions, much like a survey.
+		- Observation: observing or counting.
+		- Document review: public or personal records
+		- Secondary data: government, website, journals, etc.
+		- Integrated approach
+	- Qualitative methods povide the "**why**".
+	- Quantitative methods **confirm hypothesis or theory**, **answer close-ended questions**, **measure trends**, **collect data to analyze**, gain more info from more respondents in less time.
+	- (Jotform sales pitch...)
+
+- MO3 Video: Data Collections: Method Types and Tools (5:15)
+	- Data collection is the process of **gathering and capturing information or data** from various **sources**, such as individuals, instruments, sensors, or documents, for the purpose of **analysis, research, decision-making, or record-keeping**.
+	- Data collection methods:
+		- Surveys and questionnaires
+		- Interviews
+		- Observations
+		- Post-script: **Document reviews** (added after homework assignment revealed this as apparently a missing method.)
+	- Data collection tools
+		- Online survey tools
+		- Mobile data collection apps
+		- Data analytics software
+	- Accurate and appropriate data collection
+		- **Reliable** results
+		- **Credibility**
+		- **Effective** decisions
+	- Issues in maintaining data collection integrity
+		- **Sampling bias**
+		- **Selection bias**
+		- **Measurement error**
+	- Common challenges in data collection
+		- Data **quality**
+		- Data **security**
+		- Data **verification**
+	- Key steps in data collection
+		- **Define** objectives
+		- **Design** data collection instruments
+		- Data **collection**
+	- Considerations and best practices
+		- **Clearly define objectives**
+		- **Ethical considerations**
+		- **Selection appropriate data sources**
+		- **Data collection tools and technologies**

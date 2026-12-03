@@ -1,0 +1,124 @@
+- Module 2 Introduction, Learning Objectives
+	- Describe the concepts of **databases** and the software used to manage them.
+	- Formulate a **data management plan** and engage with **data management planning tools, support, and guidance**.
+
+- Video: Relational database analysis (1:36)
+
+- Video: The Purpose of a Database (6:52)
+	- **Store** data.
+	- Provide organizational **structure** for data.
+	- Provide mechanism for **querying, creating, modifying, and deleting** data.
+	- Information and relationships **more complicated than simple list**.
+
+- Video: Introduction to Relational Databases (19:51)
+	- Address information complexity in business.
+	- Stores information in tables (rows and columns)
+	- Breaks up a list into several parts.
+		- One part for each "theme".
+	- Tables often need to be joined
+	- Joining is done with matched pairs of data values.
+	- (Table diagrams and database examples)
+
+- Video: An Overview of Database Systems (11:42)
+	- Four components of a database SYSTEM
+		- Users
+		- Database applications
+		- Database Management System (DBMS)
+		- Databases
+	- (Database system diagrams and elaboration)
+		- Flow between components
+		- Layered security between components
+
+- Chapter 2 DATABASES AND THEIR DEVELOPMENT (56 pages)
+	- Looking ahead to discussion, while reading be on lookout for these topics:
+		- Advantages of databases versus file-based data for managing data
+			- data independence
+			- integration and sharing of data
+			- consistency
+			- minimal data redundancy
+			- ease of application development
+			- REAL WORLD EXAMPLES
+		- The role of a data model in understanding information requirements and supporting the design of a database system
+			- in documenting and analyzing  information
+			- considerations when developing a data model to ensure it accurately represents the information requirements
+			- the relationship between a conceptual data model and the physical database design
+			- when and why might the design of the physical database differ from the conceptual data model
+			- REAL WORLD EXAMPLES
+	- ==(Due to length of chapter, time constraints for deadlines, and previous background in DBMS, content will be skimmed, with notes taken on new or otherwise significant items.) (Gradually, notes are being expanded to fix this...)==
+	- THE DATABASE ARCHITECTURE OF AN INFORMATION SYSTEM
+		- **File systems**
+			- Many ways of organizing data records
+			- Many ways of accessing records
+			- Applications must be written for each type of organization and access
+			- Apps are dependent on logical and physical structure of file data; changes to app or data probably requires changes in both
+		- The **database** approach
+			- Data managed as a shared resource
+			- Provides both logical and physical data independence
+			- Uses a **DBMS**
+				- Datastores, physical, in files
+					- **Database** itself
+					- **Data definitions, or schema**
+						- Specification of the **b** of all the data in the associated database
+						- **Independent** of DBMS or user apps
+						- Expressed in easily understood **conceptual constructs**
+			- Advantages:
+				- **Data independence**: insulates users from changes in how data is physically stored.
+				- **Integration and sharing of data**: users from different areas can access same data.
+				- **Consistency of data**: data isn't duplicated in separate files.
+				- **Minimal data redundancy**: duplication only used when requirements dictate, else eliminated.
+				- **Uniform security and integrity controls**: controls applied by DBMS uniformly to all users.
+				- **Data accessibility and responsiveness**: provides many ways to access any required set of data, even ad hoc versus pre-planned queries.
+				- **Ease of application development and reduced program maintenance**: users need only understand conceptual constructs used in the schema.
+			- Common functions provided by all DBMSs:
+				- **data definition** – the ability to use easily understood conceptual constructs to define the schema, which is the way that the data is to be organized and structured within the database;
+				- **constraint definition and enforcement** – the ability to define semantic constraints on the data (for example, restrictions that are to be applied to data values) and then to enforce those constraints universally;
+				- **access control** – the ability to define the rights of users to access all or some of the data and to prevent access by users without the appropriate rights;
+				- **data manipulation** – the ability to retrieve and update data as well as the ability to perform calculations on the data and structure the data for presentation purposes;
+				- **restructuring and reorganization** – the ability to change a database in some way, either to logically restructure it (that is, to change, add or delete some element of the schema) or to physically reorganize how it is stored (for example, to add an index);
+				- **transaction support** – the ability to ensure that a database remains consistent over the process of completing a transaction;
+				- **concurrency support** – the ability to allow many user processes – and, therefore, many users – to access a database at the same time without conflict or interference;
+				- **recovery** – the ability to return the database to a usable state after a hardware or software failure, including to return the database to a consistent state if a transaction fails to complete.
+		- The **three-level schema architecture**
+			- **Logical** (conceptual): central, main component of architecture; defines properties of all data; includes data definitions and constraints.
+			- **Internal** (storage): defines how data is physically stored in files, how files are accessed; indexes can be added to speed retrieval--viewed as addition to internal schema.
+			- **External**: defines data required to support user processes. Viewed as subset or abstraction of schema at logical level.
+			- Separation between schema at *logical* and *internal* levels is known as **physical data independence**. Two schemas must be **mapped**; changes to physical storage means only mapping must be updated, with no effect on users (other than possible performance change, usually improvement).
+			- Similarly, **logical schema is mapped to external schema**, which provides **logical data independence**.
+	- TYPES OF DATABASE
+		- Navigational: hierarchical and network
+		- Relational: SQL
+		- Post-relational: object-oriented, NoSQL
+	- AN OVERVIEW OF THE DATABASE DEVELOPMENT PROCESS
+		- Info rqts > Rqts analysis > Conceptual data model <> DB creation scripts (physical design and implemented database not included)
+	- CONCEPTUAL DATA MODELLING (FROM A PROJECT-LEVEL PERSPECTIVE)
+		- Entities, attributes, relationships
+		- "Reading" of relationship definitions
+		- (finer points of ER modeling)
+		- Entity types and subtypes
+		- Exclusive arc concept
+	- RELATIONAL DATA ANALYSIS
+		- Data is recorded in a set of linked relations.
+		- The ‘relation’ used as the main concept of the model is not the same as the ‘relationship’ in a conceptual data model .
+		- A relation has two parts – a heading and a body.
+			- Heading: set of attributes.
+			- Body: set of elements called tuples.
+			- Tuples: set of attribute-name:attribute-value pairs.
+		- Relations visualized as a table.
+		- Normalization: for any piece of information there is only one place in the database where the data representing the information can be stored and that place is unambiguously recognized.
+			- First normal form, Second normal form, Third normal form, further normal forms.
+		- Relational data analysis and conceptual data modeling
+			- Relational data analysis is essentially a bottom-up approach.
+			- Conceptual data modeling is a top-down approach
+			- Two approaches yield similarities in content, but also differences. Discrepancies must be resolved.
+	- THE ROLES OF A DATA MODEL
+		- Conceptual data models can be developed to understand the information requirements of a business and to form the basis for a physical database design to support the business.
+		- Understanding information requirements
+			- The data model is used to document the information that is used by the business and the way that that information is grouped and related.
+			- The aim here is either to highlight inconsistencies in the information used by the business or, if the conceptual data model is being developed as a prelude to the development of an information system, to enable an expert in the business to agree that all the information requirements have been completely and faithfully documented. 
+			- It is the duty of the analyst to develop a model that can be meaningfully discussed with the business.
+			- The model must be easy to read and interpret.
+			- The model should be the result of pure analysis, untainted by design considerations.
+		- The basis for physical database design
+			- A conceptual data model may be used as a basis of physical database design, but it might be inappropriate. Physical design constructs and names may be alien to the business and hide business requirements.
+	- PHYSICAL DATABASE DESIGN
+	- SUMMARY: This chapter took a detailed look at databases and their development. First the **database concept** and the **three-level schema architecture** were introduced, and this was followed by a discussion of the different **types of database**. Having taken a brief look at the overall **process for database development**, we then looked in more detail at the **information requirements analysis phase**. We saw examples of **top-down development** of a **conceptual data model** and the **bottom-up relational data analysis process**. Finally we looked at the way that a conceptual data model is **translated into a physical database design**.

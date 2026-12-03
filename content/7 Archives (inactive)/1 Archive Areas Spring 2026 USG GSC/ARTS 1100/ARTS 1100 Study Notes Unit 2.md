@@ -1,0 +1,131 @@
+**Chapter Two: The Structure of Art**
+- 2.1 Learning Outcomes
+	- Distinguish between various **materials**, **processes**, and **methods** in the production of art objects.
+	- Identify the **characteristics** of different art **forms** and distinguish one from another.
+	- Explain the roles of **elements and principles of design** in creating **forms** and **compositions**.
+- 2.2 Introduction
+	- Art over the centuries share some basic elements. Artists and critics have developed terms to describe art objects and their design.
+	- The visual arts have traditionally been practiced and categorized in only a few broadly termed ways. The primary distinction in the visual arts is dimension.
+		- 2D: drawing, painting, printmaking
+		- 3D: sculpture, installation, kinetic
+		- "4D" (3D+time): video, performance, new media art
+		- Distinctions are blurring.
+- 2.3 Art Specific Vocabulary
+	- Jargon, non-English words
+- 2.4 Art Forms
+	- Because of the limits of nature, art objects are limited to the dimensions of space—and time. For this reason, art objects fall into three categories: **two-dimensional art**, **three-dimensional art**, and **four-dimensional art**. Each category has divisions deriving primarily from *differences between the materials and approaches used*. Throughout history, art objects generally fit clearly into a *discrete classification*. In the nineteenth century, however, artists began *exploring the limits of new materials as well as the boundaries of the categories into which they fell to see if they were real or arbitrary*.
+	- 2.4.1 Two-Dimensional Art
+		- 2D art occurs on flat surfaces like paper, canvas, and even cave walls.
+		- Further divided into drawing, painting, and printmaking. All 2D art is one or a combination of these.
+		- 2.4.1.1 Drawing
+			- Term describes both visual object and an activity.
+			- To draw an object is to observe its appearance and transfer that observation to a set of marks: a combination of observation and mark making.
+			- Usually but not always done with **monochromatic** media, e.g., **charcoal**, **conté crayon**, **metalpoint**, or graphite.
+				- From web: The primary difference between Conté crayons and soft pastels lies in their *hardness* and *binder composition*. Conté crayons are *firmer* and *waxier*, making them ideal for *detailed line work and underdrawings*, whereas *soft pastels* are *powdery* and better suited for *broad, painterly blending*.
+			- In addition to dry materials, *free-flowing ink* can be used.
+			- **Charcoal** is made from wood or other organic material that has been burned in the absence of oxygen. This process leaves a relatively pure black carbon powder. Artists compress this dry powder, or **pigment**, with a **binder**, a sticky substance like pine resin or glue made from the collagen of animal hides, to make hand-held charcoal blocks of various strengths and degrees of hardness.
+			- Charcoal also comes in a form called **willow** or **vine charcoal**. This form of drawing charcoal leaves a very light mark as it is simply *burned twigs*.
+			- Both compressed and vine charcoal drawings are easily smudged and should be protected by a *fixative* that adheres the charcoal to the drawing surface and *creates a barrier resistant to smudging*.
+			- **Conté crayon** is a hand-held drawing material similar to compressed charcoal. Conté crayons are *sticks of graphite or charcoal combined with wax or clay* that come in a *variety of colors*, from white to sanguine (deep red) to black, as well as a *range of hardness*.
+			- **Metalpoint** is the use of malleable metals like silver, pewter, and gold to make drawing marks on prepared surfaces. The surface must have a “tooth” or roughness to hold the marks.
+			- **Graphite** is a crystalline form of carbon. ...Because of its silvery color, it was originally thought to be a form of *lead*, though there is no actual lead in pencils. Today powdered graphite is *mixed with clay to control hardness*.
+			- **Pastels** are similar to compressed charcoal but, instead of finely powdered carbon, *finely ground colored pigment and a binder* are used to create handheld colored blocks. The powdery pigments *smudge easily*, so the image created must be *displayed under glass or covered with a fixative*.
+			- **Oil pastels** are *semi-solid sticks of high pigment oil paint* that are *used like crayons*. ...Oil pastels are a convenient way to apply and blend heavily textured oil-based pigment onto any surface *without using traditional brushes*. The colors are *vibrant*, and the marks are *gestural and immediate* so oil pastel drawings can show the “hand” of the artist in a direct way.
+			- **Ink** is the combination of a *colored pigment, usually black carbon or graphite*, and a *binder suspended in a liquid* and applied with a *pen or brush*.
+		- 2.4.1.2 Painting
+			- blah
+		- 2.4.1.3 Printmaking
+			- blah
+	- ==2.4.2 Three-Dimensional Art==
+		- ==blah==
+	- ==2.4.3 Four-Dimensional Art==
+		- ==blah==
+- 2.5 Form and Composition
+	- **Holistic** or **gestalt** approach to understanding art...as a place to *start*. Also, examine individual **parts**, **relationships of parts to whole**: look at ***design***.
+	- The **elements of design** are the *physical* parts of the artwork, or the ***form***.
+	- The **principles of design** are the ways in which those parts are *arranged* or *used*, or the **composition**.
+	- 2.5.1 Elements of Design
+		- A **design** is a *governing plan or approach* by which various parts of an artwork are *created and assembled*.
+		- Even an *intuitive* or *accidental* arrangement or work can reveal clues to the goals and beliefs of the artist, the **community** in which the artist has worked, and the **problems** the work of art was meant to address.
+		- There are six basic elements of design: **line, shape, mass/volume, perspective, texture, and color**. One way to think of these elements of design is to *“walk up the ladder” of dimension*: point, line, shape, volume.
+		- 2.5.1.1 **Line**
+			- Line is the **first order element of design**. A line is an infinite series of points that are arranged in a direction. The **direction** of a line may be **straight (unchanging)** or **curved (changing)**. All kinds of objects are linear, or predominantly formed by using lines.
+			- **Calligraphy**, or “beautiful writing,” is one popular use of line. The **character of line in writing** has two main functions. First, the linear figure or shape of a written symbol denotes its **meaning**. Second, the manner in which the figure is created can be seen as **expressive** in itself.
+			- One quality of line is **gesture**. Gesture is the line produced by the **movement of the artist’s hand, arm, or body**, of a kind of dance with the material.
+			- **Contour** is the line where differing areas meet and form edges.
+			- **Crosshatching** is the use of uniformly spaced intersecting lines that create the perception of value or light and dark.
+			- Some lines are not drawn at all. Instead, they are **implied or suggested** by an **intentional alignment of shapes**.
+			- A third example of a line that is not actually there is **psychic** line. Two people looking at one another in an artwork create a psychic line between them.
+			- Line has **expressive** content. By its nature, a line compels the viewer to follow along its path. The character of the line can control the direction, speed, and attention of the viewer. The movement of a line can be curved or angular. It can progress smoothly or with a staccato rhythm. A line can be thick or thin, pale or bold. These qualities are “read” rationally and emotionally; thus, line can have an expressive and emotional content that can often be found by viewer introspection.
+			- Line is not just a two-dimensional design element. For example, **wire** is a **linear** medium that can be extended into **three dimensions**.
+		- 2.5.1.2 **Shape**
+			- **Shape** has two dimensions, length and width. Shapes can be *regular* or *irregular*, *simple* or *complex*. Shapes can have *hard* or *soft edges*. **Hard-edged** shapes have clearly defined boundaries, while **soft-edged** shapes slowly fade into their backgrounds. There are two broad categories of shape: *geometric* and *organic*. **Geometric shapes** are regular and ordered shapes using straight lines and curves. **Organic shapes** are generally irregular and often chaotic.
+			- In two-dimensional artworks, shapes are figures placed on a two-dimensional surface that is known as a **ground**. This creates a relationship between foreground and background known as the **figure/ground relation**. The figure is the object that appears to be *in front of the ground*. In some artworks this relationship is intentionally unclear. In this case, an effect known as **figure/ground reversal** can occur. In figure/ground reversal, what was seen as the *positive shape of the figure* can also be seen as the *negative space of the ground*. This effect *disrupts the sense of space in an artwork and disorients the viewer*.
+		- 2.5.1.3 **Mass/Volume**
+			- Volume has three dimensions: length, width, and height. Volumes may have *interior* or *exterior contours*, and they may be *closed* or *open in form*. Mass is the *quantity of matter*, often meaning its *weight*. A closed form is a volume that is *not pierced or perforated*.
+			- *Empty space surrounds a closed form but does not move through it*. Conversely, *empty space surrounds but also moves through an open form*. Open form sculptures are closer in shape to the figures they represent and thus are more lifelike or “true” to the original reference.
+			- In three-dimensional art, **positive space** is the space *occupied by a given volume*, while **negative space** is the *empty space within that volume*.
+			- To convey the three dimensionality, mass and volume, of forms on a flat surface, artists use ***chiaroscuro*** (Italian: “clear-dark”) or *varying shades of light and dark*. As a form turns toward a light source it appears *brighter*, and as it turns away from the light source it appears *darker*; the shift in light and shadow *creates the illusion of volume in space*.
+		- 2.5.1.4 **Perspective**
+			- Perspective in art is the *illusion of space on a flat surface*. Before the discovery of the geometric system of linear perspective in fifteenth-century Italy, the illusion of space was created by using *three main visual cues to the recession of space*. These three cues are *height, scale, and overlap*. Objects that are higher on the drawing surface, objects that are smaller in scale, and objects that are partially obscured by other objects all appear further away in space.
+			- **Linear perspective** is based on the regular geometric recession of space. Linear perspective uses a vanishing point and horizon line. The **vanishing point** is the spot where *all receding lines seem to converge on the horizon line*. The **horizon line** is the set of *all possible eye-level vanishing points*. Orthogonal lines are the lines that appear to meet at the vanishing point and imply the regular recession of space. Horizon lines and vanishing points can provide *clues to the artist’s intent*.
+			- Before linear perspective was formulated as a coherent geometric system, painters used intuitive perspective to portray receding space. **Intuitive perspective** acknowledges that receding lines converge, but does not recognize that they converge at a single horizon line and vanishing point. Nonetheless, even when paintings lack a rigorously coherent geometric system of linear perspective, determining where the horizon would be can *inform us about how the artist views the subject*.
+			- There are different types of linear perspective. The main types are *one-, two-, and three-point perspective*. The distinction is in the *number of vanishing points used*. **One-point perspective** uses a *horizon line* and *one main vanishing point* and is normally used when simple views are depicted, such as a railway track disappearing into the distance directly in front of the spectator. **Two-point perspective** uses a *horizon line* and *two separated vanishing points* to present the illusion of a space that recedes in two directions. **Three-point perspective** incorporates the recession of space in a *third, vertical direction above or below the horizon line* as well as the *two horizontal directions in two-point perspective*.
+			- Many people make the mistake of thinking that linear perspective gives a completely accurate picture of the world. *It does not*.
+			- **Atmospheric perspective** is the way in which the illusion of distance is created on a flat surface through the use of *color and focus*. In a landscape that extends into the distance, the *haze* of the intervening air *alters the colors and clarity of objects*. The further away an object is from the viewer, the *more it approaches the color of air, which is a light blue-gray tone*. *Dark* objects become *lighter and more blue* as they recede from the viewer. Additionally, the *contrast* between light and dark colored objects and the perception of detail *decrease with increasing distance*.
+		- 2.5.1.5 **Texture**
+			- The term **texture** describes the *surface quality* of an artwork. Texture is an important element of design because it *engages the sense of touch as well as vision*. Objects can be *rough* or *smooth*, *wet* or *dry*, *sticky* or *slick*, *hard* or *soft*, *brittle* or *flexible*. The two main approaches to texture are *actual texture* and *implied or simulated texture*. Actual texture is primarily—though not exclusively—*sculptural*, while implied texture is primarily used in *two-dimensional works of art*.
+			- Rembrandt van Rijn (1606-1669, Netherlands) is well known for his use of **impasto**, or very thick application of paint, in order to heighten the sense of reality in many of his paintings by *adding actual texture*.
+		- 2.5.1.6 **Color**
+			- **Color** is *the most prominent element of design* and is *one of the most powerful and yet subjective elements in art*. Ideas about color can be grouped into three broad categories: the *history* of color, *physics* of color, and *perception* of color.
+			- The earliest use of color was limited to what kinds of pigments or coloring agents could be found in the *local environment*...
+			- (numerous examples of early associations with colors...)
+			- Modern ideas about color were greatly refined beginning in the fifteenth century by architect and art theorist Leon Battista Alberti (1404-1472, Italy). In his treatise *Della pittura (On Painting)*, published in 1435, Alberti stated: *Through the mixing of colors infinite other hues are born, but there are only four true colors from which more and more other kinds of colors may be thus created. Red is the color of fire, blue of the air, green of the water, and grey of the earth...white and black are not true colors but are alterations of other colors.*
+			- The term “color” describes the *sensation caused by variations in the wavelength and intensity of light as it interacts with the human eye*. **Visible light** is the small portion of the **electromagnetic spectrum** that can be seen by humans. When the white light of the sun is passed through a prism, it is **refracted** into the colors of the rainbow from red through orange, yellow, green, and blue to violet.
+			- Color as perceived by humans can be broken into three discrete parts: *hue, saturation, and brightness*. **Hue** is the wavelength of a given color. Longer wavelength colors appear on the red end of the spectrum, while shorter wavelength colors are on the violet end. *Hue is the color “name,”* e.g., red, yellow, blue, green, etc. Color can be either *subtractive* or *additive*. **Saturation** is the *purity* of a color and ranges from a neutral gray to the pure color while holding brightness as a constant. **Brightness** is the *lightness or darkness* of a color and ranges from *fully illuminated (the pure hue)* to *fully darkened (black)*. Each pure hue also has a *relative brightness*, for example, pure yellow has a greater brightness than pure blue.
+			- **Subtractive color**, or **reflective color**, occurs when white light is *reflected* off a surface, and all the colors of the spectrum are *absorbed* by that surface except for the color that is reflected back to the viewer. *Subtractive color mixing starts with the primary colors of red, yellow, and blue*. *When these colors are mixed, the secondary colors of green, orange, and purple, are created*. Mixing yellow and blue makes green, mixing red and yellow makes orange, and mixing red and blue makes purple.
+			- (Sir Isaac Newton, prism, white light into colors...)
+			- (Chevruel, primary colors of red, yellow, blue...)
+			- (20th century industrial chemists, printing inks, CMYK subtractive color model...)
+			- (TV, RGB + HSB--hue, saturation, brightness...)
+			- **Additive color**, or **transmission color**, occurs when light of different colors is *projected*. The *primary hues of additive color are red, green, and blue*. This is the RGB color model. When red and green lights overlap, yellow is seen. When red and blue lights overlap, magenta is seen, and when green and blue lights overlap, cyan appears. These are the secondary hues of additive color. When red, green, and blue lights all overlap, white light is seen.
+			- (RGB model, human eye, rods sense intensity, cones sense RGB...)
+			- (vision "trick", *afterimage*, *complement*...)
+				- (...used by artists during the Impressionist movement (c. 1870-1886), *Impression Sunrise* by Claude Monet (1840-1926, France), one of the first Impressionist paintings. ...Many Impressionist artists intentionally used this effect, and this is one reason why Impressionist paintings tend to look so vibrantly colored.)
+			- (Bauhaus artist Albers, relative perception of color, *Homage to the Square*, his book *Interaction of Color* (1963), perception of a single color can change depending on context...)
+			- Contemporary artists employ specific terms for different uses of color. Natural, or **local color**, describes the body color of a given object. **Observed color**, on the other hand, is how the perception of that local color changes as light shifts on an object.
+			- (Monet, series of paintings of the Rouen Cathedral...)
+			- The Fauves were a group of artists in the early twentieth century who used **intuitive color** as the basis of their approach to making art. They were more interested in the *expressive power of color* than robotically *reporting the local or observed color* of their subjects.
+			- (Matisse, portrait of his wife...)
+			- Another aspect of color used by artists is **color temperature**. Colors can be either *warm* or *cool*. The warm end of the spectrum includes *red, orange, and yellow*. The cool end of the visible spectrum contains *green, blue, and purple*.
+			- ...warm colors seem to “advance” while cool colors “recede” in space and consequently shapes represented in those colors *appear to be at different depths*.
+			- In organizing ideas about color, artists and art theorists have evolved a series of *color schemes*, or *ordered relations between different colors*. A **monochromatic** color scheme uses a single color.
+			- A **complementary** color scheme uses colors opposite to each other on the color wheel. ...Impressionist painters exploited the effect of complementary color schemes to heighten the brilliance of their color palettes.
+			- An **analogous** color scheme uses only one area of the color wheel.
+	- 2.5.2 Principles of Design
+		- The **elements of design** are the *visual components that artists use to make artworks*. The **principles of design** are the *various ways in which those elements or components are arranged to produce a desired effect*.
+		- (...many ways to approach the arrangement of the elements of art...; Each work of art is *unique* in its *conception, design, and execution*; ...*accidental* and *irrational* approaches to artmaking...*outcome* of the work of art is *not planned*; these works of art may be said to *lack conscious design*, sometimes they are *successful*. It is often possible to attribute the success of irrationally or accidentally produced works of art to *one or more operating principles of organization*. Becoming aware of the principles of design in a work of art allows the viewer to *add depth to the analysis of those works*.
+		- 2.5.2.1 Unity/Variety
+			- Unity is found in similarity, while variety is found in difference. A design that shows **unity** is one in which the elements of the work or relations between the elements are *similar or identical*. A design that shows **variety** is one in which the elements of the work are *varied in size, color, shape, or some other attribute*.
+			- One concern with the overuse of unity in design is *visual monotony*. Visual unity may occur on a **conceptual** level as well as a physical one. Elements that are chosen based on a theme can display conceptual unity and yet display a variety of form. A work of art that lacks variety may be monotonous and lack interest. Many artists introduce variety into their compositions by making sure that no two intervals are the same. An **interval** is the space between elements, figures, or objects in a work of art.
+		- 2.5.2.2 Scale/Proportion
+			- The design principle of **scale** and **proportion** is the issue of *size* of elements both *individually* and in *relation to other elements*. (...example of Michelangelo's *Pietà*.) Another use of scale and proportion is the use of forced perspective. **Forced perspective** is the *arrangement of figure and ground that distorts the scale of objects*, making small objects appear large or large objects appear small by *juxtaposing them with opposites*. Forced perspective is most convincing when done photographically.
+		- 2.5.2.3 Balance
+			- The design principle of **balance** is the issue of visual “weight.” ...*Compositional balance* is achieved when these *competing visual weights are roughly equivalent*. There are two kinds of compositional balance: *symmetrical* and *asymmetrical*.
+			- The lines and shapes in a composition that uses the principle of **symmetrical** balance are usually equally arranged around an **axis**, or central line. ...*Vertical* and *horizontal* axes are generally reserved for *very stable compositions*, and this strategy is often used in a religious context to *imply unchanging truth*.
+			- **Asymmetrical** balance is achieved when *visual weights do not correspond to one another in shape, size, or placement*; they are *not distributed equally* in a composition. ...Within the two-dimensional space of the work, however, we “read” each *blank area* as *having a visual weight that counterbalances the forms in the remainder of the compositional space*.
+			- It is not always necessary for an artwork to be balanced. An obvious imbalance can produce the effect of *unsteadiness*, *disorientation* or *distress*, which can become a *useful part of the larger idea* within the work of art.
+		- 2.5.2.4 Emphasis/Movement
+			- The design principle of **emphasis** or **movement** is the *intentional use of directional forces to move the viewer’s attention through a work of art*. When we see a *color shift* within a shape, this *implies movement*. And, when we see a *line* in a work of art, we are *compelled to follow it*.
+		- 2.5.2.5 Rhythm/Repetition 
+			- The design principle of **rhythm** is the *repetition* of visual elements to *establish a pattern*. This pattern can then be used to *provide a stage for a special object*, or the pattern can be *interrupted to direct attention to the change*.
+- 2.6 Before You Move On
+	* Key Concepts
+		* Visual art can be divided into dimensional categories: *two-dimensional, three-dimensional, and four-dimensional* art. Each category has *unique and specific approaches and materials*. Two-dimensional art consists of *drawing, painting, and printmaking*. Three-dimensional art consists of *sculpture, including installation, and kinetic art*. Four-dimensional or time-based art includes *video and performance* and depends on the *use of technology* and the *passage of time* for its effect. Time-based art has grown today to encompass *digital art, computer animation, interactive art, video games, virtual reality, robotics, and 3D printing*.
+		* The *elements and principles of design* are the *components* and their *organization* within visual art. *Line, shape, mass/volume, perspective, texture, and color* are the *primary elements of design*. *Time* is a recently recognized *additional element of design*. *Principles of design* include *unity and variety, scale and proportion, balance, emphasis and movement, and rhythm and repetition*.
+		* In this chapter we have also outlined many of the *materials and processes* used in creating art.
+- 2.7 Key Terms
+	- (not listed here...check if Anki cards exist...)
+
+SIMPLE MARKDOWN IMAGE EMBEDDING EXAMPLE
+![Embedded image description](ExampleEmbeddedImage.png)

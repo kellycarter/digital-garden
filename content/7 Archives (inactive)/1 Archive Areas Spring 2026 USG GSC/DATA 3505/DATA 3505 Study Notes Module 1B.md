@@ -1,0 +1,123 @@
+1 DATA AND THE ENTERPRISE
+*This chapter introduces the concepts of information and data and discusses why they are important business resources within the enterprise. We start to examine some of the problems caused by data that is of poor quality and/or is inconsistent.*
+- INFORMATION IS A KEY BUSINESS RESOURCE
+	- Information, then, is a resource that is used in every aspect of a business: it **supports the day-to-day operational tasks and activities**; it **enables the routine administration and management of the business**; and it **supports strategic decision making and future planning**. 
+- THE RELATIONSHIP BETWEEN INFORMATION AND DATA
+	- Better to start with the definition of information rather than data.
+	- Figure 1-1: Knowledge of the World > Information > Representation of Information > Data > Storage and Processing > Data > Interpretation of Data > Information > Understanding of Information 
+- THE DATA LANDSCAPE
+	- Data as stored in a database
+		- Structured (e.g., relational database tables)
+		- Unstructured (e.g., multimedia)
+		- Semi-structured (e.g., XML, JSON)
+		- Master data (reference data, transaction structure data, enterprise structure data)
+		- Metadata (data about data ,or data that describes other data)
+		- Big Data (large, variety, velocity)
+	- Figure 1-2: Levels of data types
+		- Master data at bottom
+		- Big Data in middle, from structured to semi-structured to unstructured
+		- Metadata at top
+- THE IMPORTANCE OF THE QUALITY OF DATA
+	- Up to date, complete, sufficiently accurate for the purpose it is required for, unambiguously understood, consistent and available when it is required.
+- THE COMMON PROBLEMS WITH DATA
+	- Generally caused by a combination of the proliferation of duplicate, and often inconsistent, occurrences of data and the misinterpretation and misunderstanding of the data caused by a lack of a cohesive, enterprise-wide regime of data definition.
+	- Numerous reasons for sharing information. Data transferred between systems can be misinterpreted.
+	- The proliferation of departmental or function-specific information systems, each with its own database designed without recognition of wider data requirements, has led to widespread problems with duplication and misinterpretation.
+- AN ENTERPRISE-WIDE VIEW OF DATA
+	- Understanding the data that provides information.
+	- Understanding the problems associated with that data.
+	- Understand business information needs.
+	- Making the required data available cost-effectively, flexibly, and timely.
+	- Need a clear and unambiguous definition of all data used, a common view, accepted and agreed by all business areas.
+	- Problems with data cross departmental boundaries with solutions that are both technical and organizational.
+	- Data problems are affected by types of computer systems used.
+	- A central team must bridge the gap between different departmental views, requiring patience, tact, authority, access, and cooperation.
+	- Enterprise Resource Planning (ERP) software is supposed to meet an organization's entire data needs.
+	- Organization probably needs to change business processes to conform to processes supported by the ERP software.
+- MANAGING DATA IS A BUSINESS ISSUE
+	- Key resources of a business include money, people, buildings, equipment, and DATA!
+	- Each business department has special responsibilities, including managing of data: collection, validation, verification, storage, handling, legal requirements, etc.
+	- A degree of faith is required by management that the end results of data management will justify its costs.
+	- Benefits: business-oriented and systems-oriented.
+	- Business-oriented benefits  include cost reduction through reduction in duplication and improved customer service.
+	- Systems-oriented benefits include reduced time to develop new apps, which saves money.
+	- Business benefits usually drive system benefits, but the reverse isn't always true.
+	- There is a sound business case for the establishment of a data management function.
+- SUMMARY
+	- In this chapter we saw that information, an often neglected key business resource that needs to be shared across an enterprise, is developed from data. To provide high-quality information, data, in all its various forms, must be properly managed. There needs to be an enterprise-wide view of data, and the business, not the IT or IS function, has to take the lead in the management of data.
+3 WHAT IS DATA MANAGEMENT
+*This chapter starts by looking at what can happen if data is not adequately managed. It then looks at the responsibilities of a data management function and the separate roles within that function. It finishes by looking at the benefits that data management can bring to an enterprise and the relationship between data management and enterprise architecture.*
+- THE PROBLEMS ENCOUNTERED WITHOUT DATA MANAGEMENT
+	- Data is information represented in a formalized manner suitable for communication, interpretation, or processing, or ...
+	- Data management is a corporate service which helps with the provision of information services by controlling or coordinating the definitions and usage of reliable and relevant data.
+	- Data definition, sharing between systems, reliability, availability.
+	- Data management can be compared to other corporate business functions.
+	- Data is managed by different functional departments, but the data management function provides the essential quality control of the enterprise's data.
+	- The majority of organizations do not effectively manage their corporate data. Costs are incurred by the development of narrow needs without a view of the larger need for integration of systems and sharing of data.
+	-  Without effective enterprise-wide data management...
+		- The information systems within the enterprise cannot be interfaced.
+		- Data is not shared between the information systems.
+		- Communication breaks down and information gets lost.
+		- Data is unnecessarily transcribed and rekeyed.
+		- The wheel keeps being reinvented.
+		- The organization’s competitive edge is reduced.
+		- Frustration sets in.
+- DATA MANAGEMENT RESPONSIBILITIES
+	- Data management:
+		- Strategically supports the corporate definition, management, and use of business data.
+		- Operationally supports the development and maintenance of technology-based information systems.
+	- The key areas of responsibility for data management are:
+		- Recognizing that data is an enterprise-wide valuable resource.
+		- Improving the quality of enterprise data and having procedures to maintain its quality.
+		- Facilitating the sharing of information across the enterprise by providing corporate data definitions, and supporting the teams that use them to ensure those definitions are used.
+		- Holding various levels of management accountable for development and ownership of data definitions.
+		- Achieving a single source of reference and master data.
+- DATA MANAGEMENT ACTIVITIES
+	- Education: about importance of data, about roles played, about requirements to follow and use products of data management, about adherence to data quality standards.
+	- Data Management Policy and Strategy: develop policy and strategy, how business managers, end-users, and IT/IS staff interact with data management staff.
+	- Data Definition (models, standards, ownership): develop data model(s), derive data definitions from model(s), ownership of data definitions, data standards / formats / names.
+	- Data Management Tools: develop or procure tools, develop procedures for using tools consistently, ensure data is available where and when it is required.
+	- System Development Support: support how new and replacement systems define and handle data, interact with developers in a manner that is seen as positive benefit.
+	- Information Service: Serve both business and IT/IS staff with knowledge of data and its use.
+	- There must be adequate resources in place to coordinate and facilitate data management processes. Activities must be planned and prioritized appropriately.
+	- The IT/IS staff should not be case as the sole responsible organization for data management. The business as a whole must drive data management.
+- ROLES WITHIN DATA MANAGEMENT
+	- Distinct roles in data management:
+		- Data administration: concerned with mechanisms for the definition, quality control, and accessibility of an enterprise’s data; a policy-making role; the least technical of the roles.
+		- Database administration: concerned with the management and control of the software used to access physical data, day-to-day administration of the various databases and their associated database management systems, provide expertise on physical database design to projects that are developing IT systems, assure the quality of physical database designs to ensure that they conform to corporate standards.
+		- Repository administration: concerned with the management and control of the software in which information about information is stored, manipulated and defined; most technical of the roles.
+- THE BENEFITS OF DATA MANAGEMENT
+	- Not all benefits of data management can be related to direct cost savings. It requires a degree of faith on the part of senior management that the end result justifies the cost and the effort.
+	- Benefits can relate to:
+		- The business:
+			- Increased availability of information through sharing of data.
+			- Improvement in data quality, which leads to an improvement in the overall efficiency and effectiveness of the enterprise, which leads to an enhanced level of customer service, improving the competitive edge of the enterprise.
+			- Financial return on investment
+		- IT/IS:
+			- Increased productivity in systems development, leading to cost savings
+			- Savings in the cost of the maintenance of applications 
+- THE RELATIONSHIP BETWEEN DATA MANAGEMENT AND ENTERPRISE ARCHITECTURE
+	- Enterprise architecture is about understanding the different elements that make up the enterprise, including the people, the information, the processes, the communications and, very importantly, how those elements interrelate.
+	- There are a number of enterprise architecture frameworks publicly available.
+	- All of these enterprise architecture frameworks involve the specification of information or data, or both, at a number of different levels.
+	- The columns of the Framework for Enterprise Architecture represent the classes of artefacts within the enterprise:
+		- the what – the ‘inventory sets’ of the enterprise – this is the perspective that looks at the information, and its representation as data, used by the enterprise;
+		- the how – the ‘process flows’ of the enterprise;
+		- the where – the ‘distribution networks’ of the enterprise;
+		- the who – the ‘responsibility assignments’ of the enterprise;
+		- the when – the ‘timing cycles’ of the enterprise;
+		- the why – the ‘motivation intentions’ of the enterprise.
+	- The rows of the framework represent the perspectives of different ‘audiences’, as follows:
+		- the executive perspective – the view of the business context planners with models for each column that document the scope of the enterprise;
+		- the business management perspective – the view of the business concept owners with models for each column that document the business concepts within the enterprise;
+		- the architect perspective – the view of the business logic designers with models for each column that document the system logic within the enterprise;
+		- the engineer perspective – the view of the business physics builders with models for each column that document the technology of the enterprise;
+		- the technician perspective – the view of the business component implementers with models for each column that document the tools of the enterprise;
+		- the enterprise perspective – the functioning enterprise, the operations and the instances that enable the enterprise to carry out its purpose.
+- SUMMARY
+	- This chapter started by looking at the problems encountered when there is no data management. A formal definition of data management was presented, followed by the responsibilities of a data management function and the activities and deliverables associated with those responsibilities. The three roles within data management (data administration, database administration and repository administration) were then introduced. The business-related and systems-related benefits of data management were discussed, and the chapter concluded by looking at the relationship between data management and enterprise architecture.
+
+
+
+
+

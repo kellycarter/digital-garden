@@ -1,0 +1,20 @@
+- Finally got registered in all my eCore and eMajor classes, and they're accessible in GoView! Need to get started catching up on work.
+- DATA 3505
+	- Skimming GoView course material, calendar, etc... Noting imminent deadlines...
+		- Instructor: Charles Ezell
+		- Jan 15: Introduction discussion post and replies. START HERE module (what, exactly?)
+		- Jan 18: Complete Mandatory Attendance Quiz. Complete Introductions.
+		- Jan 19: Module 1 activities (several)
+	- Learning objectives
+		- LO1: Recognize different types of data, and describe the importance of evaluating, and using metadata.
+		- LO2: Describe the concepts of databases and the software used to manage them.
+		- LO3: Determine responsibilities for data management and apply the FAIR (findable accessible interoperable and reusable) principles.
+		- LO4: Formulate a data management plan and engage with data management planning tools, support, and guidance.
+		- LO5: Describe what is meant by data integrity, and explain its importance.
+		- LO6: Explain data ethical principles and data privacy.
+		- LO7: Identify data infrastructure and data factories.
+		- LO8: Recognize data compliance and certification.
+	- Completed Introductions post and replies.
+	- Completed Mandatory Attendance Quiz.
+	- Began Module 1...read introductory web page
+	- Looks like I've met Jan 15 deadlines and am ready for Module 1, whose deadline isn't until Jan 19.

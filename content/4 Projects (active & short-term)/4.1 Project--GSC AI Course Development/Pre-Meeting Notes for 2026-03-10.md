@@ -1,0 +1,59 @@
+- Timeline to date:
+	- 2026-02-1?: Casual conversation with President Green (two-course sequence idea)
+	- 2026-02-17: Phone call from President Green (AI agents)
+	- 2026-02-26: Lunch meeting with Provost Ardovini and (later) President Green
+	- 2026-02-27: Email from Ardovini with attached blank and sample contract forms
+	- 2026-03-06: Executive Summary of my proposal for course sequence development emailed, see "C:\Users\kelly\OneDrive\Documents\Continuing Education and Consulting\Projects--Consulting\01 Project--GSC AI Course Development\AI Course Development EXECUTIVE SUMMARY 2026-03-06.docx"
+	- 2026-03-10: Today's planned meeting at Ardovini's office to discuss my proposal and ???
+
+- Thoughts on today's meeting
+	- Need a concise proposal document (maybe PPT slide deck printout?) to leave (copies for Ardovini and Green, at minimum).
+		- Develop draft Agenda
+		- Develop draft PPTs or handout; collect and develop supporting documentation
+			- Maybe include blurbs intended for APC form, but don't even start APC form (since will get paid to do that)
+		- Refine PPTs or handout
+		- Refine Agenda
+		- Final organization of supporting documentation
+		- Print copies for meeting
+	- What do I want to accomplish at this meeting (topic selection depends on time allocated to meeting)?
+		- If possible, reach an agreement on sufficient details about a contract that we can sign.
+		- Establish the President's and Provost's goals and objectives for this course sequence.
+		- Determine criteria for success of course development.
+		- Discuss how courses might be "rolled out", and how courses might undergo continuing improvement.
+		- Establish a timeline and definitions for milestones and deliverables.
+		- Establish a working agreement, such as Contractor, PT Faculty/Staff, etc.
+		- Payment for:
+			- Development of APC forms, and any attendance at APC meetings.
+			- Development of D2L courses content.
+		- Opportunities: discuss possibilities...
+			- Teach? What format(s)? On what basis (e.g., continual, short-term)?
+			- Train faculty? Preliminary plan to accomplish?
+			- Parallel development: Train staff on basic use of AI at work?
+			- Parallel development: Develop some AI-assisted workflows for staff and/or faculty?
+		- Discuss and get feedback on course approach, principles, specific methods, etc.
+	- Proposal for New Academic Course, content to draft:
+		- Course Title
+		- Subject (ex. ENGL), Number (ex. 1101), CIP code
+		- Lecture Hours Laboratory/Practicum Hours Credit Hours Contact Hours
+		- Course Description (for catalog)
+		- Course Prerequisites
+		- Learning support student eligibility to take the course.
+		- Course Objectives
+		- Course Content
+		- Explain the rationale for adding the new course.
+		- How often is the course to be offered?
+		- Who will teach the course?
+		- Will the course require extra faculty members?
+		- Are any courses being dropped as a result of this course?
+		- Will this course increase the total semester hours a student must complete for the proposing academic unit’s major?
+		- What is the number of students who have expressed interest in or requested that the course be offered?
+		- What is the source of idea for the course?
+		- Which Area F programs in your academic unit will this course affect?
+		- Will Area F programs outside of your academic unit be affected by this course?
+		- Will this course affect Areas A-E? Please note that courses affecting Area A-E will also need to be approved by the USG Council on General Education.
+		- Will this course require support in the form of additional library or other resources?
+		- Course Content
+		- Related Program Outcomes
+		- Related General Education Outcomes
+		- Any supporting documentation for this proposed change, including outside accreditation requirements and similar program requirements at other USG institutions.
+

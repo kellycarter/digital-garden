@@ -1,0 +1,77 @@
+- Learning Objectives
+	- Articulate the distinctions between **qualitative** and **quantitative** data, and understand how each type informs various analytical processes.
+	- Develop the skills to **determine the data requirements** for specific decision-making scenarios, including the **identification of relevant data sources**.
+	- Obtain **fluency in Python syntax and control structures** as they apply to data analysis tasks.
+
+- Introduction Summary
+	- Python and Jupyter Notebooks
+- Learning Materials
+	- MO2 Article | THE ADVANTAGES OF DATA-DRIVEN DECISION-MAKING
+		- Source: https://online.hbs.edu/blog/post/data-driven-decision-making, Harvard Business School Online, Business Insights, The Advantages of Data-Driven Decision-Making.
+		- Intuitive vs data-driven decision-making.
+		- Through data  you verify, understand, and quantify.
+		- What is Data-Driven Decision-Making
+			- Data-driven decision-making (DDDM) is the process of using data to inform your decisioni-making process and validate a course of action before committing it. Examples:
+				- Collect survey responses.
+				- Conduct user testing.
+				- Launch a new product or service in a test market.
+				- Analyze shifts in demographic data.
+			- Examples of DDDM
+				- Leadership Development at Google: performance reviews and employee retention > training programs to develop competencies > boost in manager favorability scores.
+				- Real Estate Decisions at Starbucks: demographics and traffic patterns > likelihood of success for a particular location.
+				- Driving Sales at Amazon: purchase and search patterns > recommendations > purchases resulting from recommendations.
+			- Benefits of DDDM
+				- Make more confident decisions: benchmark the present > better understand impact of decisions; remove subjective elements from decisions > more confidence in vision and strategy decisions.
+				- Become more proactive: data can tell a story; identify opportunities before competition, detect threats before they grow too serious.
+				- Realize cost savings: use data to decrease expenses, improve operational efficiency.
+		- How to become more data-driven
+			- Look for patterns everywhere: find patterns or correlations, draw insights and conclusions; make a conscious decision to be more analytical; look for patterns continually, practice extrapolating insights, try to draw conclusions.
+			- Tie every decision back to the data: avoid relying on gut instinct or past behavior, make a conscious effort to apply an analytical mindset; identify available data useful to inform your decision, if no data consider ways to collect it on your own, analyze data and use any insights to aid in your decision.
+			- Visualize the meaning behind the data: Visuals help quick identification of trends and make conclusions; learn popular visualization techniques and tools, practice creating visualizations and using them.
+			- Consider furthering your education: seek education/training to develop data science skills; base your learning approach on personal and professioonal goals.
+		- Using data to answer critical questions
+			- Need not take all-or-nothing approach, rather start small, benchmark your performance, document everything, adjust as you go.
+	- MO2 Video | How to Set up Jupyter & Python (9:31)
+		- Install Python, use built-in environment manager to install Jupyter (one of many ways to accomplish same thing).
+		- Step 1. Download and install Python, add to PATH (already done).
+		- Step 2. Create virtual environment (multiple steps from video). NOTE: video directions didn't work, so had to Google search and try something else...
+			- Open PowerShell as Administrator: Search for "PowerShell," right-click it, and select "Run as administrator".
+			- Check Current Policy: Type Get-ExecutionPolicy and press Enter to see if it's Restricted.
+			- Set Policy, for Current User (More Permanent): Set-ExecutionPolicy RemoteSigned or Set-ExecutionPolicy Unrestricted (requires confirmation).
+			- Re-run the activation command: Now try running your activate.ps1 script again (e.g., .\.venv\Scripts\Activate.ps1). 
+			- WORKED! Although unlike in video, if I run python -m pip freeze, I *do* see a ton of stuff installed, so maybe an indication that virtual environment is not independent of non-virtual environment. What to do???
+		- Step 3. Install Jupyter
+			- pip install jupyter
+			- jupyter notebook
+			- (copied and pasted URL into web browser tab from installation output:  http://localhost:8888/tree?token=a324d3fd0bc1aa78fadc43f2ff9a80985124bfb042cfc417).
+			- In browser tab, create a new notebook and run a print Hello World statement.
+			- All this Step 3 stuff seemed to work OK.
+	- Chapter 2 Jupyter (5 pages)
+		- Extremely basic intro to Jupyter notebooks.
+	- Chapter 3 Three Kinds of Atomic Data (13 pages)
+		- Atomic => indivisible (and no internal structure)
+		- Environment => all data currently in view and accessible by a computer program
+		- Environment variables
+		- Atomic data types
+			- Whole numbers, or integers
+			- Real (fractional) numbers
+			- Text (non-numeric)
+		- Atomic data kinds (conceptual)
+			- Naming variables: any length, upper/lower case letters, digits, underscores; can't start with a digit; case-sensitive.
+			- Variables have a name, value, and type.
+			- Can interrogate a variable type with command: type(*variable_name*)
+			- Kind: int
+			- Kind: float (must use decimal point)
+			- Kind: str (must use single- or double-quotes)
+				- len(*string_name*)
+			- print(*numeric_variable_name*) or print(*text_variable_name*) or print(*a_literal_string*)
+			- .format() method concatenated with string variable name; used with {*variable_name*} 
+			- Example code:
+				- name = "Kelly Carter"
+				- age = 71
+				- net_worth = 1000000000
+				- print("My friend {}, who is age {}, is worth ${}.".format(name, age, net_worth))
+	- Chapter 4 Memory Pictures (7 pages)
+		- *The code itself is only a means to an end. The purpose of the code is to read or write what's in memory.*
+		- Memory is where the "environment" (defined above) lives.
+		- Variable names & atomic data versus Aggregate data (names remain the same, values can change)

@@ -1,0 +1,77 @@
+- Finally got registered in all my eCore and eMajor classes, and they're accessible in GoView! Need to get started catching up on work.
+- DATA 3508
+	- Skimming GoView course material, calendar, etc... Noting imminent deadlines...
+		- Instructor: Charles Ezell (also for DATA 3505)
+		- Jan 15: START HERE module tasks. Module 1 (yikes!)
+		- Jan 18: Complete Mandatory Attendance Quiz. Complete Introductions.
+		- Jan 24: Module 2 activities (several)
+	- Reviewing syllabus...		- 
+		- Course intent:
+			- Introduces students to the critical role of data architects and managers
+			- Hands-on approach
+			- Explore the fundamentals of data collection, delve into sophisticated techniques for data analysis, and master the art of drawing actionable insights
+			- Emphasize practical applications in real-world scenarios
+		- Instructor: Charles Ezell
+		- Learning objectives:
+			- LO1: Understand the importance and roles of different types of data.
+			- LO2: Identify and select data that should be collected.
+			- LO3: Use statistical analysis tools and techniques to analyze and interpret data.
+			- LO4: Select and utilize the appropriate format for the presentation of findings.
+		- Copied and printed course calendar from syllabus.
+	- Completed the Mandatory Attendance Quiz.
+	- Completed the Introduction post and replies.
+	- Completed all START HERE activities.
+	- Began Module 1...
+		- Module Learning Objectives
+			- Articulate the distinctions between qualitative and quantitative data and understand how each type informs various analytical processes.
+			- Develop the skills to determine the data requirements for specific decision-making scenarios, including the identification of relevant data sources.
+		- There are 1 chapter to read and 3 videos to view...
+		- Chapter 1 has a broken link! Will need to find it another way...found it online here: https://open.umn.edu/opentextbooks/textbooks/the-crystal-ball-instruction-manual-volume-one-introduction-to-data-science. Chapter 1 is only about 8 pages.
+		- I will quickly read Chapter 1 but not take detailed notes on it yet due to time constraint.
+			- Data-to-Wisdom hierarchy (nice diagram and terminology)
+			- Data is less important than the real-world phenomenon it measures.
+			- Data is meaningless without context and interpretation. Data needs organization.
+			- Information gives meaning to data.
+			- Knowledge consists of generalizable truths.
+			- Wisdom represents what we do with our knowledge.
+			- Data scientists can help with predictions of what will happen when knowledge is used in a certain way.
+			- Data-based decisions are more believable, so its uncertainty must be understood and disclosed.
+		- Chapter 2 will be about Python, Jupyter, and more.
+		- Video 1 is 7:50 long. What is Data Science?
+			- Noisy data > Knowledge and insights > Actions
+			- Venn diagram: Computer Science, Mathematics, and Business Expertise.
+			- Different methods
+				- Complexity vs Value
+				- Descriptive analytics: what's happening?
+				- Diagnostic analytics: why did it happen?
+				- Predictive analytics: what is likely to happen next?
+				- Prescriptive analytics: what do I need to do next?
+			- Data science lifecycle
+				- Business understanding: asking the right questions
+				- Data mining: procuring data needed for analysis
+				- Data cleaning: make data ready for analysis
+				- Exploration: using analytical tools to answer questions
+				- Machine learning: predictions and prescriptions
+				- Visualization: see insights and outcomes of analysis
+			- Roles (collaborative) in data science
+				- Business analysts: formulate questions, business understanding, visualizing insights in useful manner
+				- Data engineers: find data, clean data, explore data
+				- Data scientists: explore data, ML techniques, visualization
+		- Video 2 is 4:13 long. Types of Data
+			- Types of Data vs Measurement Levels
+				- Categorical data: categories or qualitative groups, yes/no answers
+				- Numerical data: quantitative, represented by numbers
+					- Discrete: counted in a finite matter
+					- Continuous: measurements, possible infinite range, usually approximated
+		- Video 3 is 7:03 long. Structured and Unstructured Data
+			- Structured data: values, tables
+			- Unstructured data: email, images, videos, social media posts, ~90% of all data
+			- Example, survey data:
+				- Multiple choice questions: structured
+				- Open questions: unstructured
+			- Understanding content, mood, sentiment, objects (in media) in unstructured data.
+			- Semi-structured data: blend of structured and unstructured. Examples: email with words plus meta data; photograph with imagery plus meta data.
+			- Storage of structured data: relational databases or similar
+			- Storage of unstructured data: data lakes or similar (e.g., iCloud gallery)
+		- Module 1 Activities: will have to be a day late on this, due to having only 15 minutes to do a 500-word discussion after researching a topic.
+		- Emailed Professor Ezell that I'll complete Module 1 Activities tomorrow, one day after deadline.

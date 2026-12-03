@@ -1,0 +1,37 @@
+- Finally got registered in all my eCore and eMajor classes, and they're accessible in GoView! Need to get started catching up on work.
+- DATA 1501
+	- Skimming GoView course material, calendar, etc... Noting imminent deadlines...
+		- Instructor: Sean Mullins
+		- Jan 18: Complete Mandatory Attendance Quiz. Complete Introductions.
+	- Reviewing syllabus...PROBLEMS WITH BROWSER ACCESSING PDF SYLLABUS. eCore Help couldn't fix, so they emailed me syllabi for DATA 1501 and DATA 3508.
+		- Course intent:
+			- Intro to field of Data Science
+			- Develop skills in appropriate technology and basic statistical methods
+			- Hands-on projects focused on real-world data
+			- Address social consequences of data analysis and application
+		- Instructor: Sean Mullins (CV not accessible)
+		- Learning objectives:
+			- LO1: Explain the importance of and be able to ==formulate a data analysis problem statement== that is clear, concise, and measurable.
+			- LO2: ==Identify and appropriately acknowledge sources of data==.
+			- LO3: Be able to ==apply basic data cleaning techniques== to prepare data for analysis
+			- LO4: Be able to ==identify the categorical and/or numerical data types== in a given data set
+			- LO5: ==Apply appropriate descriptive and inferential methods to summarize data and identify associations and relationships==.
+			- LO6: ==Use appropriate tools and technology to collect, process, transform, summarize, and visualize data==
+			- LO7: Be able to ==draw accurate and useful conclusions== from a data analysis
+			- LO8: Effectively ==communicate methods and findings== in a variety of modes
+			- LO9: ==Differentiate between ethical and unethical uses of data science==.
+			- LO10: ==Identify goals and methods of testing hypotheses==.
+			- LO11: ==Explain the bootstrap methods==.
+			- LO12: ==Identify legal issues surrounding the use of data==.
+			- LO13: ==Mine data to develop predictive models and evaluation==.
+		- Need to create a **Google Colaboratory Account** (free) for running Python code on web.
+		- Need optional **calculator**: Non-graphing calculator OR Graphing calculator: TI-83 or TI-83+ or TI-84 or TI-84+ or TI-84+ CE.
+		- Need to print **course calendar** from syllabus and setup a means of following it consistently.
+		- Need to access, browse, maybe read thoroughly, maybe print copy of **course bibliography** readings listed in syllabus.
+	- Downloading and installing Respondus Lockdown Browser...tested...DONE.
+	- Downloaded course textbook PDF.
+	- Completed Mandatory Attendance Quiz. Required use of Lockdown Browser, and it worked perfectly.
+	- Completed Introductions post and replies.
+	- Browsed first few pages of course textbook...looks great!
+	- Printed essentials of course calendar from syllabus.
+	- Looks like I've met Jan 18 deadlines and am ready for Unit 1, whose deadline isn't until Jan 24.

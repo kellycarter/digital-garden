@@ -1,0 +1,29 @@
+- DATA 3505 Data Management
+	- Used Perplexity AI to analyze Module 1 assignment and to recommend strategy to complete.
+		- Step 1: Choose domain and angle, write one-sentence working thesis
+			- In law enforcement, data analytics can be used to guide policing strategies to reduce crime, but raise issues of bias, fairness, and privacy.
+		- Step 2: Do targeted research, identify named organizations/projects, data used, measured outcomes
+			- Data-Driven Approaches to Crime and Traffic Safety (DDACTS) [DDACTS Training](https://www.iadlest.org/training/ddacts/training#:~:text=Data%2DDriven%20Approaches%20to%20Crime,and%20at%20the%20right%20time.&text=For%20Resource%20Materials%2C%20go%20to,the%20DDACTS%20Agency%20Workshop%20page)
+				- Crime and crash data
+				- Tactical and strategic decisions of law enforcement agencies
+				- Reductions in traffic crashes, specific target crimes, social harm. Changes in traffic violations, enforcement activity, community perceptions of safety and police presence.
+			- Computer Statistics (CompStat) [NYPD CompStat](https://compstat.nypdonline.org/)
+				- Crime data
+				- Reductions in crime, including homicides, burglaries, assaults, robberies, and vehicle thefts.
+		- Step 3: Draft the 500-word post
+	- Completed the Discussion post.
+	- Completed replying to peer posts.
+	- Module 1 Lessons
+		- Video: Intro to Data Management
+		- Video: Intro to Data Management (different one)
+			- Data management refers to the development and execution of architectures, policies, practices, and procedures, in order to manage the information lifecycle of an enterprise in an effective manner.
+			- People, Process, Technology
+			- DM Framework (8 lessons?)
+				- Metadata Mgt
+				- Data Quality Mgt
+				- Data Governance
+				- Master and Reference Data Mgt
+				- Data Integration
+				- Analytics
+				- Data Privacy
+				- Data Architecture

@@ -1,0 +1,339 @@
+- **Module 7 Introduction, Learning Outcomes**
+	- LO1: Explain the importance of and be able to formulate a data analysis **problem statement** that is **clear, concise, and measurable**.
+	- LO2: Identify and appropriately acknowledge **sources of data**.
+	- LO5: Apply appropriate descriptive and inferential **methods** to **summarize** data and **identify associations and relationships**.
+	- LO6: Use appropriate tools and technology to **collect**, **process**, **transform**, **summarize**, and **visualize** data.
+	- LO7: Be able to draw accurate and useful **conclusions** from a data analysis
+
+- **Module 7 introductory video, From Model Truths to Powerful Reports (3:22)**
+	- ==THIS LIST IS IMPORTANT TO USE AND REVIEW REPORT FOR COURSE FINAL PROJECT !!!==
+	- Validate before you report
+		- Check assumptions: data, distributions, cleaning/collection
+		- Assess fit: error metrics (R2, accuracy)
+		- Test robustness: cross-validation, overfitting vs underfitting
+		- Best transparent: limitations, missing data, potential bias
+	- Writing a report
+		- Know your audience (technical vs non-technical...)
+		- Document everything (data sources, cleaning, processing, models, algorithms, assumptions, method justification)
+		- Use visuals effectively (make findings clear not confusing, support key points visually)
+	- Effective executive summaries
+		- Make a strong first impression
+		- Include:
+			- The problem or research question
+			- Document every step
+			- Highlight key findings
+			- Call to action / recommendations
+	- Key Takeaways
+		- Validation (not optional)
+		- Transparent reporting (builds trust & reproducibility)
+		- Executive summary (strong summary = findings get read & used)
+
+NOTE: Not clear why Lesson **7.1** is textbook chapter **7.2** and Lesson **7.2** is chapter **7.1**. Why a reversal of order?
+
+---
+**<<<<<<<< Lesson 7. 1 title (Part 1--ONE TEXTBOOK CHAPTER--of 2-lesson set--THREE TEXTBOOK CHAPTERS--for Module 7) >>>>>>>>**
+
+- **10.2 Validating Your Model**
+	- **Lesson 10.2 Learning Outcomes**
+		- 10.2.1 Identify **meaningful assumptions**, state how they are used in the modeling process, and provide justifications for each assumption.
+		- 10.2.2 Discuss various **error measures** in the context of a modeling problem.
+		- 10.2.3 Perform **sensitivity analysis** on models and interpret the results to determine how different variables and assumptions impact the outcomes of a model.
+		- 10.2.4 Write informative summaries of **strengths and weaknesses** of a model.
+	- Modeling is the process of creating a **mathematical representation of real-world phenomena** to allow for **predictions** and **insights** based on data. Modeling involves **selecting appropriate algorithms**, **training the model on historical data**, and **validating its performance** to ensure it **generalizes well to new, unseen data**. Prior to developing models, it is critical to **identify and clearly state assumptions** and **provide justifications for the data collection and analysis strategies used**.
+
+	- **Stating Assumptions and Justifications**
+		- In general, an **assumption** is a statement that is **thought to be true without being verified or proven**. Assumptions often stem from one’s experience, accumulated knowledge, or even intuition.
+		- For data scientists, assumptions have a very specific meaning: they are **foundational hypotheses or beliefs** about the **structure, relationships, or distribution of data** that **guide the analytical approach and model selection for a project**.
+		- These assumptions play an important role in **steering the decision-making process** and **shaping the solution's development**. However, it is important to note that **assumptions come with their own risks**. If the assumptions turn out to be false or inaccurate, they can lead to **bias, errors, delays, or outright failures** in the project. Therefore, **documenting assumptions in a clear and explicit manner is of utmost importance**.
+		- **Providing justifications for each assumption is equally crucial**.
+		- **Assumptions vs. Constraints**
+			- Assumptions should be documented within the **methodology section** of the report. When it comes to writing the assumptions section, several **best practices** should be followed:
+				- First, it is important to **distinguish between assumptions and constraints**. Assumptions are things we believe to be true but have not yet confirmed, while **constraints** are **limitations or restrictions that are imposed on a project or its solution**. A **common data science–related assumption** is the belief that the **historical data used to train a predictive model is representative of future conditions, implying that patterns observed in the past will persist in the future**. ...
+				- By contrast, a **common constraint** encountered is the **limited availability of high-quality, relevant data**, which can significantly restrict the depth and accuracy of analyses. ....
+				- Using **precise and unambiguous language** and avoiding any vagueness or generalities helps in **accurately stating the assumptions**. Assumptions should be **verifiable statements**, meaning they should be capable of being evaluated or validated with evidence or data.
+		- **Nonconstant Assumptions**
+			- It is essential to **include relevant time frames for the validity of the assumptions**. This involves specifying **when the assumptions are applicable** and noting **any changes or updates that might impact them**.
+			- Providing **rationales** or **context**—that is, explaining the **basis for each assumption** and **how it relates to the project**'s objectives, requirements, or scope—is also crucial.
+			- For **each assumption made**, the technical writer should offer a **justification supported by evidence, data, or logical reasoning**.
+			- To assess whether technical and data science–related assumptions are being met, **rigorous validation techniques such as cross-validation and sensitivity analysis** are often employed.
+			- Additionally, **continuous monitoring and updating of models with new data** help in adjusting to changes that were not anticipated by the initial assumptions, **ensuring models remain accurate and relevant over time**.
+		- **Implicit Bias**
+			- it is necessary to **examine and challenge assumptions**, employ **diverse** and **representative** datasets, and **implement techniques to detect and mitigate bias**.
+			- By thoroughly **documenting** these assumptions and their **justifications**, technical writers can ensure that the **assumptions align with the project's scope and requirements**. Additionally, this documentation provides a framework for these assumptions to be **validated or revised** as necessary throughout the project lifecycle.
+
+	- **Interpreting Measures of Fit**
+		- As we saw in (previous sections) models need to be evaluated using **appropriate measures of fit**—that is, the **metrics that assess how well a model's predictions align with the actual observed data**. Metrics such as **R-squared in regression** or **accuracy in classification** are integral in this process. However, it is not sufficient to merely state these values; **a comprehensive technical report must explore their meanings and limitations within the context of the specific problem being addressed**. High values for measures of fit **are not always indicative** of a good model. Conversely, low error values **may not always mean** that the model will do a good job on future data. There are further considerations to explore, such as the **bias-variance trade-off**, the **impact of outliers** on the results, and potential for **small changes in input to produce relatively large deviations in output** (**sensitivity**). When reporting on the metrics for model fit, it is vital to **put these values into their proper context**, include **accounting for the model's significance**, **avoiding overfitting**, and **ensuring robustness**.
+		- **Validation Assessment**
+			- To maintain and convey integrity in the work, it is essential to **report the results in an honest and accurate manner**, even when those results are not favorable.
+			- Recall from Correlation and Linear Regression Analysis that, r2, or **R-squared**, also known as the **coefficient of determination**, measures the **proportion of the variance in the dependent variable that is predictable from the independent variables**. (example with R-squared = 0.75)... It does not mean that the model predicts ... with 75% accuracy. Instead, it suggests that a significant portion **(75%) of the variance in (predicted) is captured by the model**.
+			- Additionally, R-squared **cannot determine whether the coefficient estimates and predictions are unbiased**, which is why we must also **assess other diagnostic measures** and look at residuals to check for patterns that might indicate issues with the model. Perhaps there are **interactions between variables** that should be included in the model, implying that **a quadratic model might be more appropriate than a linear one**, for example. Moreover, the features might explain some of the remaining variability in the response; however, **this estimate may be impacted by the sample size, presence of outliers, and the extent to which model assumptions are met**.
+			- If the analysis had used a **different set of features** or a **different kind of model** (e.g., decision tree), the results may have ended up with a **different degree of accuracy**. **Comparing different models for the same set of data** can help in **appreciating the impact of different features** on the prediction accuracy. ... However, recognizing (a model's) limitations and the factors it **does not account for** is crucial in **avoiding overreliance on the model** for ... prediction. Future improvements could include **adding more relevant features**, **using different modeling techniques**, and/or **collecting more data** to improve the model's accuracy and reliability.
+			- (Example 10.3...)
+		- **Validation Techniques****
+			- ...how (to) choose between (multiple) models? This is where validation plays a role. **Validation** is a broad term for the **evaluation of multiple predictive models** and/or **fine-tuning of certain constants that affect the performance of a model (hyperparameter tuning)**. These techniques provide a means to rigorously **test the model's performance on unseen data**, thereby **reducing overfitting**...
+			- Validation typically involves **setting aside a portion of the data that is used to test multiple different models after training**. This is **different** than splitting the data into a **training set and testing set** ..., in which the model is trained only once on the training set and then evaluated on the test set. **When *validation* is used, the dataset is split into *three* parts, training, validation, and testing sets.** **After a few rounds of training and validation**, the **best model is chosen**, and then **finally the testing set is used on the best model to find a measure of fit**. Thorough validation processes are **crucial** for **building robust models that perform well in real-world applications**, as they allow for **model selection** and **fine-tuning** before deployment, ultimately leading to **more reliable and effective predictive analytics**.
+			- **Cross-validation**, a variation on validation, **divides the training set into multiple subsets and iteratively trains and evaluates the model on different combinations of these subsets**, offering a more comprehensive evaluation by **leveraging all available data**. ...cross-validation ...may take considerable time and resources to accomplish...helps to prevent fitting to random effects in the data. One simple way to do cross-validation is the **bootstrap method**.... Bootstrapping is a powerful statistical technique used to **estimate the distribution of a sample** by **repeatedly resampling with replacement**. In the context of model evaluation, the bootstrap method involves **creating multiple new datasets, or bootstrap samples**, by **randomly sampling from the original dataset, allowing duplicates**. Each bootstrap sample is used to train and evaluate the model, and the **performance metrics are averaged over all samples** to provide **an estimate of model accuracy and variability**. ...
+			- Additionally, there are two common cross-validation strategies called **k-fold cross-validation** and **leave-one-out cross-validation**.
+			- **k-fold cross-validation** works by dividing the dataset into **equally sized subsets, or folds**. The model is **trained on k-1 of the folds and tested on the remaining fold**, a process that is **repeated k time**s with **each fold serving as the test set once**. This approach **ensures that every data point is used for both training and validation, providing a more comprehensive assessment of the model's generalizability**. This method is particularly advantageous when the dataset is **limited in size**, as it **maximizes the use of available data** for both training and testing.
+			- **Leave-one-out cross-validation (LOOCV)** is a **special case** of k-fold cross-validation where **k is set to the number of data points in the dataset**, meaning that **each fold contains only one observation**. In LOOCV, **the model is trained on all data points except one**, which is **used as the validation set**, and this process is **repeated for each data point in the dataset**. This method provides an **exhaustive validation mechanism**, ensuring that **every single data point is used for testing exactly once**, thus offering an **unbiased evaluation of the model's performance**. However, LOOCV can be **computationally expensive**, especially for large datasets, because it **requires training the model as many times as there are data points**. Despite its computational intensity, LOOCV is **particularly useful for small datasets** where retaining as much training data as possible for each iteration is crucial for model accuracy.
+	
+	- **Accuracy and Error**
+		- **Classification Accuracy**
+			- ...accuracy is calculated as the proportion of correctly predicted instances out of the total instances in a classification task.
+			- \[NOTE: Corrections were made to mistakes in the textbook for descriptions and formulas for "recall". The correct info was found in the textbook chapter on *What is Machine Learning?*\] To gain a more nuanced understanding of the model's performance, additional measures like **precision**, **recall**, and the **F1 score** are considered. We saw in *What Is Machine Learning?* (not covered in this course!) that **precision measures the proportion of correctly identified positive instances (true positives) among all instances that the model predicts as positive**—that is, **TP / (TP + FP)**. On the other hand, **recall measures the proportion of true positives among all positives plus false negatives in dataset**—that is, **TP / (TP + FN)**. Finally, the **F-score provides a balance between precision and recall**, offering a single metric to assess the model's accuracy in cases where there is a trade-off between the two. F1 = (2 x precision x recall) / (precision + recall).
+			- For example, a **high precision with a low recall** might indicate that the model is **too conservative**, only labeling an email as spam if it is very sure and leading to much spam being missed.
+			- It is also vital to examine the **confusion matrix**, which provides a detailed breakdown of the model's predictions, **showing the number of true positives, false positives, true negatives, and false negatives** (see *Classification Using Machine Learning*--not covered in this course!). **The confusion matrix helps to explain the nature of errors the model is making**. ...Therefore, while accuracy gives an initial indication of the model's performance, a comprehensive evaluation requires analyzing additional metrics and understanding their implications in the specific context of the data and the problem at hand. This approach **ensures that decisions based on the model's predictions are informed and reliable**, considering **not just the overall accuracy but also the nature and implications of the errors it makes**.
+		- **Regression Error Measures**
+			- \[Some references are made to chapters not covered in this course!\] For regression models, measures of error are used to evaluate model performance, including those discussed in *Time Series and Forecasting* and *Decision-Making Using Machine Learning Basics*: **mean absolute error (MAE)**, **mean square error (MSE)**, **mean absolute percentage error (MAPE)**, and **root mean square error (RMSE)**, in addition to statistical measures of fit such as **R-squared** or the **Pearson correlation coefficient (r)**, which are detailed in *Statistical Inference and Confidence Intervals*. Adding one more measure to this list, consider the **mean percentage error (MPE)**, which is a metric used to assess the accuracy of predictions in a regression model by calculating the average of the percentage errors between predicted and actual values.
+			- (see formula in textbook)
+			- (...more detail on MPE, MAPE...)
+		- **AIC and BIC**
+			- There are two related measures that are often used in validation, the Akaike Information Criterion (AIC) and Bayesian Information Criterion (BIC). Most statistical software packages will compute AIC and BIC, but it is helpful to see the formulas. Let be the number of data points, the number of parameters (or degrees of freedom), and the maximum likelihood of the model (see Classification Using Machine Learning). Both AIC and BIC are criteria used for model selection and validation in the context of statistical models. They help in choosing the best model among a set of candidate models by balancing goodness of fit and model complexity. BIC imposes a harsher penalty on the number of parameters compared to AIC and so will select simpler models overall. During the model selection process, various candidate models are fitted to the data. AIC and BIC values are computed for each model, and the model with the lowest criterion value is selected:
+			- (...Python code, unlabeled example?...see Positron notebook to see what code does...)
+			- The goal of BIC is to **balance the fit of the model with its complexity**, helping to **avoid overfitting**. A **lower BIC score indicates a better model**, as it suggests that the model has a good fit to the data while being relatively simple. ...
+	
+	- **Sensitivity Analysis**
+		- **Sensitivity analysis** is an analytical technique used to determine **how different sources of uncertainty in the inputs of a model or system affect its output**. Generally speaking, sensitivity analysis is accomplished by **varying inputs or parameters slightly**—by **up to 5%**, for example—and then examining **how the output changes**. If the output varies **too much** under **small changes of input**, then **the model may be unstable,** requiring different modeling techniques to improve stability.
+		- Particularly in data science, where complex models with numerous variables and sources of uncertainty are common, **sensitivity analysis is invaluable**. For instance, it **quantifies the relationship between dataset size and model performance in a specific prediction problem**, aiding in determining the **requisite data volume for achieving desired accuracy levels**. Additionally, it **identifies key input variables that significantly influence the model output**, thereby **focusing attention on the most pertinent features and parameters** for the problem domain.
+		- Sensitivity analysis in data science serves multiple purposes such as **identifying influential input variables**, **assessing the model's robustness against input variations**, and **uncovering potential biases**. Various methods are employed for conducting sensitivity analysis, tailored to the model's complexity and the required detail level. Below are a few examples of commonly used sensitivity analysis techniques.
+		- **One-way sensitivity analysis** examines how **changes in one input parameter at a time affect the outcome of a model**. It is useful for **identifying the impact of individual variables on the result**, allowing decision-makers to understand **which single factors are most critical**.
+		- **Multi-way sensitivity analysis** explores the effects of **simultaneous changes in multiple input parameters on the outcome**. This approach helps in understanding the i**nteractions between different variables** and how they **collectively influence the model's results**.
+		- **Scenario analysis** evaluates the outcomes under **different predefined sets of input parameters**, representing **possible future states or scenarios**. It aids in **assessing the resilience of a model's outcomes under various hypothetical conditions**, offering insights into **potential risks and opportunities**.
+		- **Monte Carlo simulation** uses **random sampling and statistical modeling** to estimate the **probability of different outcomes under uncertainty**. This method provides a **comprehensive view of the potential variability in results**, helping decision-makers **gauge the range of possible outcomes and the likelihood of various scenarios**.
+		- (...Example 10.4...)
+	
+	- **Documenting Strengths and Weaknesses**
+		- Every model has **strengths *and* weaknesses**. When documenting strengths or weaknesses within the results and discussion portion of a data science report, **it is crucial to be clear about the results in a manner that is supported by the data or information that led to the conclusion**. The documentation should be in a **standalone section** in the technical report to **draw attention to the matter**.
+		- **Strengths**
+			- Strengths should be **specific and meaningful**. ... If you want to highlight part of the modeling process that emphasizes accuracy, robustness, etc., you might write “Implementing a random forest model consisting of 1,000 decision trees. A 10-fold cross-validation approach was employed to **validate the model performance**, ensuring that the **results are not overfitted to the training data**.”
+			- **Overemphasizing or fabricating strengths** should be **avoided at all costs**. ...l.
+		- **Weaknesses**
+			- No one likes to admit weaknesses; however, in the context of a data science project, **listing real or potential weaknesses is an essential part of writing an effective and informative report**. Weakness statements should be **as specific as possible** and should **indicate steps taken to address the weaknesses** as well as **suggest ways in which future work might avoid the weakness**. Weaknesses may arise from having **limited or biased data**, datasets that are **missing many values**, reliance on **models that are prone to either underfitting or overfitting**, **limited scope**, or **assumptions and simplifications** made that could potentially introduce **bias and inaccuracy** of the model.
+			- An example of an informative weakness statement is: ...provides detailed information ... actions taken to try to address the problem...an implied suggestion that if a more complete dataset could be found, then this weakness could be mitigated.
+		- **Using Peer Feedback**
+			- **Peer feedback** for data science reports can **strengthen the deliverable** by offering **diverse perspectives and expert insights**, identifying **potential weaknesses, biases, or areas for improvement** that the original author might have overlooked. ... In addition, peers can help ensure that the report's **language and structure are clear and accessible**, .... ...
+			- (...Example 10.5...)
+
+- **Video: How To Read Statistical Results (5:25)**
+	- How to make sense of the results section of a research article...
+	- Key mindset shift: don't memorize the math, but understand the story the data is telling.
+	- Interpretation comes later
+	- What was measured, what changed or didn't change, how meaningful was that change?
+	- What was measured?
+		- Original research questions or hypothesis
+		- Results should focus on that
+		- Variables being reported...
+	- What changed?
+		- Core findings?
+		- Spot a basic trend...
+		- Patterns?
+		- What direction was the data moving?
+		- How meaningful was the change? e.g., statistical significance
+		- How big is the effect?
+		- Researcher should TELL you whether the results are significant or meaningful!
+		- Well-designed visuals can make the data easier to understand.
+		- CAVEAT: Results are NOT recommendations. Discussion section covers that. 
+
+- **Video: How Do I Interpret Statistical Tests (26:51)**
+	- Describing and summarizing data
+	- Learning objectives
+		- Recognize different types of data
+		- Understand and interpret data summaries
+		- Choose the right sort of graph, according to data type
+		- Distinguish between normally and non-normally distributed data
+		- Summarizing categorical data
+		- Summarizing numerical data
+		- Associations between variables
+		- Categorical and numerical data
+	- Types of data	
+		- Examples...
+			- Binary, nominal (> two categories, not ordered), ordinal
+			- Discrete and continuous data
+			- Counts and/or percentages
+				- Frequency tables
+				- Cross-tabulation tables
+				- Bar charts
+				- Pie charts
+	- Summarizing numerical data
+		- Measures of central tendency: mean, median, mode
+		- Measures of spread: SD  / variance=SD squared, IQR / percentiles / range
+	- Graphical display using quartiles
+		- Box and whisker plot: middle line=median, box=IQR, whiskers=range
+	- Histograms normally distributed or skewed
+	- Implications of data distributions
+		- Normally distributed: describe with mean and SD
+		- Non-normally distributed: describe with median and IQR
+	- Scatter plots
+	- Associations between variables
+		- Exposure
+			- x-variable
+			- independent variable
+			- treatment variable
+			- explanatory variable
+			- risk factor
+		- Outcome
+			- y-variable
+			- dependent variable
+			- response variable	
+
+- **Web page: Tips to interpret statistical results**
+	- Key concepts:
+		- Understand the context
+			- Research question
+			- Data & methods
+		- Key numbers to look for
+			- p-value
+			- Confidence interval
+			- Range
+			- Meaning
+		- Putting it together
+			- Summarize your findings
+			- Relate to the question
+			- Consider limitations
+			- Avoid common pitfalls
+		- In simple terms: Think of it like this: the p**-value helps you decide if something important happened**, and the **confidence interval shows you how sure you can be about the size of that important thing**. By looking at these numbers together, along with the study's details, you can **create a meaningful story from your data**.
+	- Common mistakes in interpreting statistical result (there is a table with much more detail...)
+		- 1. Ignoring Context / Research Question
+		- 2. Misinterpreting Small P-value
+		- 3. Misinterpreting Large P-value
+		- 4. Ignoring Confidence Intervals
+		- 5. Overstating Significance (Statistical vs Practical)
+		- 6. Ignoring Study Limitations
+		- 7. Focusing Only on Numbers Without Story
+		- 8. Misinterpreting Confidence Interval Width
+		- 9. Ignoring Multiple Comparisons
+		- 10. Mixing Statistical and Practical Significance
+---
+**<<<<<<<< Lesson 7.2 title (Part 2--TWO TEXTBOOK CHAPTERS--of 2-lesson  set for Module 7) >>>>>>>>**
+
+- **10.1 Writing an Informative Report**
+	- Lesson 10.1 Learning Outcomes
+		- 10.1.1 Identify the **audience** for a technical report and tailor word choice and style appropriately.
+		- 10.1.2 Document and describe the **methods** used in a data science project.
+		- 10.1.3 Determine the most **effective** way to present data, analysis, and results.
+	- The main elements of a data science report include the following:
+		- **Title page**, providing the title of the report, the names of the team members who worked on it, their affiliations, and the current date
+		- **Executive summary**, including a brief overview of the report, the team’s key findings, and main conclusions and recommendations
+		- **Methodology**, which discusses the data sources, data collection and cleaning methods, algorithms and models used, and assumptions made during the analysis
+		- **Data exploration and analysis**, detailing the whole analysis process, including descriptive statistics of the data; visualizations; model building; training, validation, and testing of models; hyperparameter tuning; and model comparison and evaluation using performance metrics
+		- **Results and discussion**, conveying the finding and their interpretation, along with strengths and weaknesses of the models, potential biases (and how they were addressed), and areas for further exploration
+		- **Conclusion**, containing a summary of key findings, final thoughts, and recommendations
+	- **Writing to Your Audience**
+		- Writing an informative data science report requires, first and foremost, a full understanding of the **audience** for which you are writing—that is, the individuals who will be reading the report.
+			- **Experts**: advanced understanding of the subject matter...
+			- **Technicians**: practical users of information...
+			- Executives: decision-makers, may not have detailed technical knowledge but need an understanding of the implications of the information for strategic decision-making.
+			- The **executive (or data) dashboard** is a visual representation tool designed to provide a **quick, real-time overview of an organization's key data points and metrics**, often **updated in real time or at regular intervals**.
+			- The key metrics, often referred to as **key performance indicators (KPIs)**, allow the audience to view **consolidated data from various sources** in an **intuitive and visually engaging format**.
+			- **Non-specialists**: do not have specialized knowledge of the subject but **might be interested in the topic or need to understand the basics for a particular reason**.
+	- **Writing for a Diverse Audience**
+		- One can build connections by **tailoring** communication to a **specific audience category** while ensuring that the **explanations are clear enough to resonate with others**.
+		- Writers and presenters of technical reports should also consider issues related to audience **neurodiversity**, ... cognitive and neurological differences among readers or other consumers of the report can significantly impact their comprehension and engagement with the material.
+	- **Explaining Your Methods**
+		- One strategy used when there may be audiences of different levels or interests is a **layered approach**, in which the report is organized into sections or appendices that provide **different levels of detail and complexity** for different audiences.
+		- Some reports may require the development of a **codebook** or **data dictionary** to detail the variables, their units, values, and labels within the data or datasets used in the project. This codebook must align with the final report and the code used during the project to maintain consistency. In addition, it may be important to implement a **version control system**, such as **Git** or **SVN**, to help keep track of changes to code or any digital content over time, especially if the project is complex and there are many team members working on it.
+		- These **information repositories** are beneficial for tracking and **managing changes to code and data** throughout the lifecycle of a project. Such a system documents the project's history, assists in **resolving conflicts or errors**, and **facilitates collaboration** among researchers. Crucially, it **promotes reproducibility**, enabling others to access and execute the same code and data utilized in the project.	
+	- **Should That Be a Graph or a Table?**
+		- ...each visual aid should be **paired with succinct, clear explanations** that clarify the **purpose of the visual aid**, its **content**, and possible **limitations**.
+		- (...Table 10.1 lists types of graphs/charts/plots/tables and which informational purpose they best server...)
+
+- **Video: How To Write A Statistical Report (2:52)**
+	- Results sections
+		- Descriptive stats: text, graphs, tables
+		- Inferential stats: hypothesis, confidence intervals
+			- Kind of test
+			- Test statistic
+			- Degrees of freedom
+			- p-value
+			- direction of test (one- or two-tailed test)
+			- APA style
+				- (how to express stats...)
+
+- **Video: How To Write An Introduction For A Statistical Report (8:13)**
+	- Save introduction for LAST
+	- Presenter's formula for The Introduction
+		- Why are we having this discussion?
+		- Describe the gap:
+			- What has previous research found?
+			- What do we already know?
+			- What do we still need to know?
+		- Your study: what are you going to do to close the gap?
+		- Sometimes you will need to expand and give context.
+		- Define key ideas, terms, and concepts.
+		- About 90% of your success comes down to getting the right research question.
+	- Recap
+		- Part 1: Why is it so important?
+		- Part 2: The gap
+		- Part 3: Your winning idea
+
+**10.3 Effective Executive Summaries**
+- Lesson 10.3 Learning Outcomes
+	- 10.3.1 Define executive summaries, noting their important features.
+	- 10.3.2 Determine which details of the modeling process would be most important to include in an effectively written executive summary.
+	- 10.3.3 Write an executive summary that includes actionable advice based on the results of the model.
+- The executive summary serves as **an essential first impression**, **succinctly transforming complex technical analyses into an accessible and engaging synopsis** for **an audience of varied backgrounds**. The summary should **begin** with a **clear introduction to the business problem or research question** that the project addresses. This **introduction** must be crafted in a manner that is **comprehensible to a nontechnical audience**, aiming to capture their interest by **emphasizing the potential impact of the findings**.
+- An executive summary should provide **an overview of the data sources utilized and the methodologies applied**, focusing on the **novelty or relevance of the approach**. In the case of a technical data science report, the use of advanced machine learning **techniques** or unique data-gathering **methods** should be **highlighted**, **avoiding overly technical language**. The **core** of the summary is the **presentation of key findings and insights**, articulated in a manner that is both **lucid and actionable**. Instead of merely presenting statistics, **the emphasis should be on their interpretation**, **relevance to the initial query**, and their **practical implications** in the business or research domain. **The conclusion should be a persuasive call to action**, suggesting **further research** or the **practical application** of the model, designed to **encourage the reader to engage with the full report** and **explore the depth of the project's contributions.**
+
+- **What Details Need to Be Included?**
+	- An **executive summary** is a **concise, standalone document** that encapsulates the **essence of a data science report**. This summary is the **first element that readers encounter**, and it plays a **critical part in setting the tone for the entire document**. The **structure** of the executive summary is designed to **guide the reader through a logical progression of ideas**. It typically begins with a **clear statement of the problem or research question**, setting the **context** for the report. This is followed by a **brief description of the data sources** and **methodologies** used, highlighting any **innovative or advanced techniques** employed in the analysis. The summary then **succinctly** presents the **key findings and insights** derived from the data, focusing on those that are **most relevant and impactful**. Complex data and technical details are **distilled into understandable terms**, ensuring that the summary remains **engaging and informative** without being **overwhelming**.
+	- The executive summary **concludes** with **recommendations or conclusions drawn from the analysis**. These recommendations need to be presented **clearly and persuasively**, emphasizing their **relevance and potential impact**. The summary is also characterized by its **brevity and clarity**, typically spanning no more than **a page or two**, ensuring that it can be **quickly read and understood**. The language used must be **straightforward and jargon-free**, catering to the **diverse backgrounds of the report's readership**. Overall, the executive summary serves as an effective tool for communicating the value and implications of a data science report, **bridging the gap between technical analysis and strategic decision-making**.
+
+- **Presenting Actionable Advice**
+	- **Actionable advice** in an executive summary provides **specific recommendations and guidance** to practitioners related to how the results can be used to share information to **build knowledge or support decisions**. The actionable advice **should not be directive** but presented as **concepts to consider** or even **venues to share the information**. Depending upon the objective(s), topic(s), and level of detail, one may recommend specific divisions, departments, or units in the organization where the report **may be best utilized**; the advice should be **clearly linked to the data and analysis**, offering concrete steps that can be implemented to **achieve desired outcomes**. Consider the **order** of the suggestions based on their **perceived impact and feasibility** within the organizational landscape (e.g., culture, politics, priorities).
+	- ... By providing well-founded, practical suggestions, **the executive summary not only informs but also empowers individuals to make informed decisions**.
+
+- **Executive Summary Example**
+	- (see Python code in Positron notebook...)
+
+- **Video: Writing an Executive Summary (3:38)**
+	- What to include:
+		- Introduction to the report
+		- Supportive data or statistics
+		- Key findings or recommendations
+	- What not to include:
+		- Unnecessary details
+		- Background information
+		- Tangential points
+		- Lengthy discussions
+	- Editing
+		- Clear, concise, effective
+	- Polishing
+		- Clear and engaging
+		- Readable by diverse audiences
+
+- **Web page: Tips to write an executive report**
+	- Understand the context
+	- Focus on key insights
+	- Structure your report clearly
+	- Consider limitations
+	- Avoid common pitfalls
+	- In simple terms: Think of an executive report like **a story about your analysis**: the **goal** (research question) is the **plot**, the **key findings** are the **main events**, and the **business implications** are the **lesson**. **By connecting the data to practical decisions and presenting it concisely, your executive report becomes a tool that helps leaders act confidently**.
+	- Common mistakes in writing an executive report (table has much more detail)
+		- 1. Too Much Technical Detail
+		- 2. Vague Conclusions
+		- 3. Missing Business Context
+		- 4. Conflicting or Unclear Recommendations
+		- 5. Overly Long / Wordy
+		- 6. Ignoring Actionable Insights / Missing Recommendations
+		- 7. Raw Statistics Without Interpretation
+		- 8. Overloaded with Methodology
+		- 9. Lack of Focus
+		- 10. Poor or Misleading Visuals
+---
+
+---
+
+- **Practice: ...
+	- (Khan Academy practice problems...)
+
+- **Video: ... (0:00)**
+	- Blah
+
+- **n.n HEADING
+	- Lesson n.n Learning Outcomes
+
+- **n.n HEADING
+	- Blah
+
+- **Practice: ...
+	- (Khan Academy practice problems...)

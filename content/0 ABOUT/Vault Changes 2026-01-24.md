@@ -1,0 +1,17 @@
+- I began my use of Obsidian in earnest by trying a combination of the "productivity" and "organization" (PARA) approaches. Using Inbox / Daily Task List / Weekly Agenda continues to feel awkward. I do like planning out my day's work in advance, and to a lesser degree a week's work in advance, but that's where my interest in this approach ends.
+- My displeasure with the productivity approach comes while I'm doing college course work, not necessarily my project to explore Learning and Study Workflow using Advanced Software--I'm undecided about using the productivity approach for that, but I wouldn't be surprised if I don't end up feeling the same.
+- Here's an idea to consider:
+	- Continue starting notes in Inbox until they're finished.
+	- Don't title new notes by the day they're begun, but the Area or Project they'll be filed in.
+	- This would allow me to start a note on one day and finish it the next day or beyond, which seems like a likely scenario on occasion.
+	- It seems that the advantage of this change will be to keep "Active" notes in one place, to be "filed" in the best place only when substantially complete.
+	- For college course work, it seems I'd do better to name my files like (note the alphabetical ordering and grouping):
+		- DATA 1501 Study Notes Module 1
+		- DATA 1501 Study Notes Module 2
+		- DATA 1501 Study Notes Module 3-4
+		- DATA 1501 Study Notes Module 5A
+		- DATA 1501 Study Notes Module 5B
+		- DATA 3505 Discussion Module 1
+		- DATA 3505 Discussion Module 2
+		- DATA 3505 Discussion Module 3
+

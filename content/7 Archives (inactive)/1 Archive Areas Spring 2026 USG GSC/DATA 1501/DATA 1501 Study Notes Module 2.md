@@ -1,0 +1,342 @@
+- Module 2 Introduction, Learning Outcomes
+	- LO3: Be able to **apply basic data cleaning techniques** to prepare data for analysis.
+	- LO4: Be able to **identify the categorical (qualitative) and/or numerical (quantitative) data types** in a given data set.
+	- LO5: **Apply appropriate descriptive and inferential methods** to summarize data and identify associations and relationships.
+	- LO6: Use appropriate tools and technology to **collect, process, transform, summarize, and visualize data**.
+
+- **Lesson 2.1 Collecting and Preparing Data** (Unit 2 Part 1 of 2--don't confuse with textbook chapter numbers at next level of indentation)
+	- 2.1 Overview of Data Collection Methods
+		- Learning Outcomes
+			- 2.1.1 Define **data collection** and its role in data science.
+			- 2.1.2 Describe different **data collection methods** commonly used in data science, such as surveys and experiments.
+			- 2.1.3 **Recognize scenarios** where specific data collection methods are most appropriate.
+		- Data collection refers to the systematic and well-organized process of **gathering** and **accurately conveying** important information and aspects related to a specific phenomenon or event.
+		- Data collection can be carried out through various **methods**, depending on the **nature** of the research or project and the **type of data** being collected.
+		- This chapter will focus on the use of **surveys** and **experiments** to collect data.
+		- Before collecting data, it is essential for a data scientist to have a clear understanding of the **project's objectives**, which involves identifying the **research question or problem** and defining the **target population or sample**.
+		- Types of Data
+			- **Observational data**, often used in qualitative research, is collected by systematically observing and recording behavior *without the active participation of the researcher*.
+			- **Transactional data** refers to any type of information related to *transactions or interactions between individuals, businesses, or systems*, and it is more often used in quantitative research.
+				- Transactional data is collected by **directly recording transactions** that occur in a particular setting.
+				- Transactional data can be used to **understand patterns and trends**, **make predictions and recommendations**, and **identify potential opportunities or areas for improvement.**.
+			- While observational data provides **detailed descriptions of behavior**, transactional data provides **numerical data** for statistical analysis.
+		- Collecting Data Through Experiments
+			- Collecting data through scientific experiments requires a **well-designed experimental scheme**, describing the research **objectives**, **variables**, and **procedures**.
+			- The establishment of a **control specimen** is crucial, and data is obtained through systematic **properties**, **measurements**, or **characteristics**.
+			- It is crucial to follow **ethical guidelines** for the proper documentation and ethical utilization of the collected data.
+	
+	- Video: Numerical vs. Categorical Data | Represent Your Dataset Correctly! (2:21)
+		- Numerical: quantities that can be measured and written a numbers.
+			- Continuous: can have any number including fractions and decimals
+			- Discrete: whole numbers, often counting things.
+		- Categorical: categories or groups without a numerical value.
+			- Ordinal: ordered.
+			- Nominal: unordered.
+		- Text can be encoded into numbers, e.g., binary coding.
+		- One-hot encoding: (encoding in tables of rows and columns with binary values, so, vectors of 0s and 1s).	- 
+	- Video: Exploring Categorical Data (4:59)
+		- Contingency tables and bar plots
+			- Contingency tables summarize table for two categorical variables.
+			- A table for a single categorical variable is called a frequency table.
+			- Bar plot is a common way to visualize a single categorical variable.
+		- Row and column proportions
+			- Row proportions are computed as the cell counts divided by their row totals.
+			- (Column proportions not explicitly mentioned!)
+		- Comparing numerical data across groups
+			- Box plots and hollow histograms...
+			- (Examples discussed briefly but nothing instructional!)
+	
+	- Video: Identifying individuals, variables and categorical variables in a data set (2:40)
+		- (Example, apparently from Kahn Academy...) (How to interpret a table of individuals versus multiple variables--some categorical, some numerical)
+	
+	- 2.2 Survey Design and Implementation
+		- Learning Outcomes
+			- 2.2.1 Describe the elements of **survey design** and identify the steps data scientists take to ensure the **reliability of survey results**.
+			- 2.2.2 Describe methods for **avoiding bias** in survey questions.
+			- 2.2.3 Describe various **sampling techniques** and the advantages of each.
+		- **Sampling** is the process of selecting a **subset** of a larger population to **represent and analyze** information about that population.
+		- Designing the Survey
+			- The first step is to **clearly define the research objectives** and **determine the appropriate target population**. This will help you structure the **survey and identify the specific questions** that need to be included.
+			- A survey should **begin with simple and easy-to-answer questions** and **progress to more complex or sensitive ones**.
+			- Consider **mixing up the response options** for multiple-choice questions to **avoid response bias**.
+			- The survey questionnaire should undergo a **pilot test** with a small group of individuals from the target population. This allows the researcher to **identify any potential issues or confusion with the questions** and make necessary **adjustments** before administering the survey to the larger population.
+			- Open-Ended Versus Closed-Ended Questions
+				- Surveys should generally contain a **mix of closed-ended and open-ended questions** to gather both **quantitative** and **qualitative** data.
+				- Open-ended questions allow for **more in-depth responses** and provide the opportunity for **unexpected insights**. They also allow respondents to elaborate on their thoughts and provide detailed and personal responses.
+				- Closed-ended questions have **predetermined answer choices** and are effective in gathering **quantitative data**. They are quick and easy to answer, and their clear and structured format allows for quantifiable results.
+			- Avoiding Bias in Survey Questions
+				- Unbiased sampling and unbiased survey methodology are essential for ensuring accurate and reliable results.
+		- Sampling
+			- Sampling is necessary in a wide range of data science projects to make data collection more **manageable** and **cost-effective** while still drawing **meaningful** conclusions. The choice of a sampling technique depends upon the **nature and features of the population** being studied as well as the **objectives** of the research.
+			- **Simple random selection**: randomly choosing individuals or items from the population, ensuring that each selected member of the population has an identical chance of being contained in the sample.
+			- **Stratified sampling**: splitting the population into subgroups based on specified factors, such as age, area, income, or education level, and taking a random sample from each stratum in proportion to its size in the population.
+			- **Cluster sampling**: population is divided into natural groups or clusters with a random sample of these clusters picked and all members within the chosen clusters included in the sample.
+			- **Convenience sampling**: selecting people or items for the sample based on their availability and convenience to the data science research.
+			- **Systematic sampling**: starting at a random location in the dataset and then selecting every nth member from a population to be contained in the sample.
+			- **Purposive sampling**: one or more specific criteria are used to select participants who are likely to provide the most relevant and useful information for the research study.
+			- **Snowball sampling**: used in situations where it is difficult to access a particular population; it relies on the assumption that people with similar characteristics or experiences tend to associate with each other and can provide valuable referrals.
+			- **Quota sampling**: a non-probability sampling technique in which experimenters select participants based on predetermined quotas to guarantee that a certain number or percentage of the population of interest is represented in the sample.
+			- **Volunteer sampling**: participants are not picked at random by the researcher, but instead volunteer themselves to be a part of the study.
+			- **Sampling Error**
+				- Sampling error is the difference between the results obtained from a sample and the true value of the population parameter it is intended to represent. To avoid sampling error, researchers can increase sample size, use probability sampling methods, control for extraneous variables, use multiple modes of data collection, and pay careful attention to question formulation.
+			- **Sampling Bias**
+				- Sampling bias occurs when the sample used in a study isn’t representative of the population it intends to generalize to, leading to skewed or inaccurate conclusions. This bias can take many forms, such as *selection bias*, where certain groups are systematically over- or underrepresented, or *volunteer bias*, where only a specific subset of the population participates.
+			- **Measurement Error**
+				- Measurement errors are inaccuracies or discrepancies that surface during the process of collecting, recording, or analyzing data. *Random error*, which arises unpredictably, can affect the precision of measurements, and *systematic error* may consistently bias measurements in a particular direction. Techniques for mitigating measurement error include improving data collection methods, calibrating instruments, conducting validation studies, and employing statistical methods like error modeling or sensitivity analysis to account for and minimize the impact of measurement inaccuracies on the analysis outcomes.
+		- A Sampling Case Study
+			- (details edited out...)
+			- Types of sampling error:
+				- **Sampling bias**: One potential source of bias in this study is self-selection bias. There may be under-coverage bias.
+				- **Measurement error**: Participants may not accurately report, leading to inaccurate data.
+				- **Non-response bias**: Some participants in the study may choose not to participate or may drop out before the study is completed.
+				- **Sampling variability**: There may be sampling variability, meaning that the characteristics and outcomes of the participants may differ from those of the larger population simply due to chance.
+				- **Sampling error in random assignment**: There is always a possibility of sampling error in the random assignment process, meaning that the groups may not be perfectly balanced in terms of their characteristics.
+	
+	- 2.3 Web Scraping and Social Media Data Collection (SKIPPED BY INSTRUCTOR)
+		- ***(Skimmed this section just to see what's there...)***
+		- 7 methods of web scraping...
+		- Social listening vs Network analysis: monitoring conversations vs examination of relationships/connections...
+		- Using Python to scrape data from the web: pandas, read_html(), DataFrame, converting strings to numbers...
+		- 5 libraries and methods for parsing and extracting data from text using Python...
+		- Regular expressions in Python...
+		- Parsing and extracting data...
+		- Processing and storing data... 
+	
+	- 2.4 Data Cleaning and Preprocessing
+		- Learning Outcomes
+			- 2.4.1 Apply methods to deal with missing data and outliers.
+			- 2.4.2 Explain data standardization techniques, such as normalization, transformation, and aggregation.
+			- 2.4.3 Identify sources of noise in data and apply various data preprocessing methods to reduce noise.
+		- **Data cleaning and preprocessing** refers to the technique of **organizing and converting raw data into usable structures** for further analysis. It involves **extracting irrelevant or duplicate data**, **handling missing values**, and **correcting errors or inconsistencies**. This ensures that the data is **accurate**, **comprehensive**, and **ready** for analysis. Data cleaning and preprocessing typically involve the following steps:
+			- **Data integration**. Data integration refers to merging data from multiple sources into a single dataset.
+			- **Data cleaning**. In this step, data is assessed for any errors or inconsistencies, and appropriate actions are taken to correct them. This may include removing duplicate values, handling missing data, and correcting formatting misconceptions.
+			- **Data transformation**. This step prepares the data for the next step by transforming the data into a format that is suitable for further analysis. This may involve converting data types, scaling or normalizing numerical data, or encoding categorical variables.
+			- **Data reduction**. If the dataset contains a large number of columns or features, data reduction techniques may be used to select only the most appropriate ones for analysis.
+			- **Data discretization**. Data discretization involves grouping continuous data into categories or ranges, which can help facilitate analysis.
+			- **Data sampling**. In some cases, the data may be too large to analyze in its entirety. In such cases, a sample of the data can be taken for analysis while still maintaining the overall characteristics of the original dataset.
+		- Handling Missing Data and Outliers
+			- **Missing data** refers to **any data points or values that are not present in a dataset**. This could be due to data collection errors, data corruption, or nonresponse from participants in a study.
+			- An **outlier** is a data point that **differs significantly from other data points in a given dataset**. This can be due to human error, measurement error, or a true outlier value in the data. Outliers can skew statistical analysis and bias results, which is why it is important to identify and handle them properly before analysis.
+			- Measures typically used to handle missing data and outliers in a data science project:
+				- Data StandMAR (missing at random) data: missing data related to other variables but not to any unknown or unmeasured variables.
+				- MNAR (missing not at random): the absence of data depends on observed data but not on unobserved data.
+				- Determine the reasons behind missing data and outliers.
+				- Determine how to solve missing data issues.
+				- Consider the influence of outliers.
+				- Use robust statistical methods.
+				- Validate the results.
+		- Data Standardization, Transformation, and Validation
+			- **Data standardization** is the process of systematically transforming collected information into a consistent and manageable format. This procedure involves the elimination of inconsistencies, errors, and duplicates as well as converting data from various sources into a unified format, often termed a normal form.
+			- **Data transformation** involves modifying the data to make it more suitable for the analysis that is planned.
+			- **Data validation** ensures that the data is accurate and consistent and meets certain criteria or standards.
+			- **Data Normalization**
+				- A **normal form (NF)** is a guideline or set of rules used in database design to ensure that a database is well-structured, organized, and free from certain types of data irregularities, such as redundancy and inconsistency. The most commonly used normal forms are 1NF, 2NF, 3NF (First, Second, and Third Normal Form), and BCNF (Boyce-Codd Normal Form).
+				- **Normalization** is the process of applying these rules to a database. The data must be organized and cleaned, which involves removing duplicates and erroneous data, filling in missing values, and logically arranging the data.
+				- Data normalization ensures that data is maintainable regardless of its source.
+				- (example...)
+				- The normalization formula is a statistical formula utilized to scale down a dataset, typically to between one and zero. The largest data would have a normalized value of one, and the smallest data point would be zero. Note that the presence of outliers can significantly impact the calculated values of minimum/maximum. As such, it is important to first remove any outliers from the dataset before performing normalization. This ensures more accurate and representative results.
+				- The normalization formula:  𝑥norm = 𝑥 − min / max − min
+			- **Data Transformation**
+				- **Data transformation** is a statistical technique used to modify the original structure of the data in order to make it more suitable for analysis. Data transformation can involve various mathematical operations such as logarithmic, square root, or exponential transformations.
+					- **Log transformation** is often used when the data is highly skewed, meaning most of the data points **fall toward one end of the distribution**. This can cause problems in data analysis as the data may not follow a normal distribution. By taking the logarithm of the values, the distribution can be shifted toward a more symmetrical shape, making it easier to analyze.
+					- **Square root transformation** is often used to address issues with skewness and make the data more normally distributed. Useful when the data contains values **close to zero**, as taking the square root of these values can bring them closer to the rest of the data and reduce the impact of extreme values.
+					- **Exponential transformations** involve taking the exponent of the data values.
+			- Dealing with **Noisy Data**
+				- **Noisy data** refers to data that retains errors, outliers, or irrelevant information that can conceal true patterns and relationships within the dataset.
+					- **Data cleaning**: Removing duplicate or irrelevant data from a dataset.
+					- **Data smoothing**: Removing outliers or noise from a dataset in order to reveal underlying patterns or trends.
+					- **Imputation**: Estimating missing data.
+					- **Binning**: Grouping the data (for separate analysis of each group).
+					- **Data transformation**: Transforming data using logarithmic, square root, exponential, (or other?) methods.
+					- **Dimensionality reduction**: Applying principal component analysis (or other methods?) can reduce the dimensionality of the dataset to a few principal components that represent overall trends and patterns in the data.
+					- **Ensemble methods**: An example of an ensemble method is the random forest algorithm. It combines multiple decision trees, each trained on a random subset of the data, to make a more accurate prediction. This helps reduce overfitting and increase the overall performance of the model. The final prediction is made by aggregating the predictions of each individual tree.
+			- **Data Validation**
+				- **Data validation** is the process of ensuring the accuracy and quality of data examined against defined rules and standards.
+				- Data validation can be performed through a variety of techniques, including manual checks, automated scripts, and statistical analysis. Some common inspections in data validation include checking for duplicates, checking for mislaid values, and verifying data against external sources or references.
+				- Another method to assess the data is to cross-reference it with reliable sources to identify any discrepancies or errors in the collected data.
+				- Reasonability checks involve using common sense to check if the data is logical and makes sense.
+				- If possible, data should be verified with the source to ensure its accuracy.
+				- **Documentation of the validation process, including the steps taken and any issues identified, is important in future data audits or for reference purposes.**
+				- **Data validation is a continuous process**, and data should be monitored and updated to ensure its accuracy and validity.
+		- **Data Aggregation**
+			- **Data aggregation** is the process by which information from multiple origins is gathered and merged into a single set that provides insights and meaningful conclusions.
+			- Some standard types of data aggregation are **spatial** aggregation, **statistical** aggregation, **attribute** aggregation, and **temporal** aggregation.
+		- **Text Preprocessing**
+			- **Text preprocessing** is a technique of preparing data in text format for further analysis and natural language processing tasks. It involves transforming unstructured text data into a more structured format to be interpreted by algorithms and models.
+				- **Tokenization**: Breaking text data into individual words or phrases (tokens)
+				- **Lowercasing**: Converting all text to lowercase to avoid multiple representations of the identical word
+				- **Lemmatization and stemming:** Reducing words to their root forms to reduce complexity and improve model performance
+				- **Part-of-speech tagging**: Identifying the grammatical components of each word where each word in a sentence is assigned a specific part-of-speech tag (e.g., noun, verb, or adjective)
+				- **Named entity recognition**: Recognizing and categorizing named entities such as people, places, and organizations
+				- **Sentiment analysis**: Identifying and categorizing the emotions expressed in text
+				- **Spell-checking and correction**: Correcting spelling errors to improve accuracy
+				- **Encoding**: Converting text into a numerical representation for machine learning algorithms to process
+				- **Removing special characters and punctuation**: Simplifying the text for analysis
+			- Text preprocessing is crucial to effectively use text data for tasks such as text classification and information extraction.
+			- Text preprocessing is especially important in artificial intelligence, as it can lay the foundation for effective text analysis, classification, information retrieval, sentiment analysis, and many other natural language processing tasks.
+	
+	- 2.5 Handling Large Datasets
+		- Learning Outcomes
+			- 2.5.1 Recognize the challenges associated with large data, including **storage**, **processing**, and **analysis limitations**.
+			- 2.5.2 Implement **techniques** for **efficient storage and retrieval** of large datasets, including **compression**, **indexing**, and **chunking**.
+			- 2.5.3 Discuss **database management systems** and **cloud computing** and their key characteristics with regard to large datasets.
+		- Large datasets, also known as **big data**, are extremely large and complex sets of data that traditional data processing methods and tools are unable to handle. These datasets typically include sizeable **volumes**, **variety**, and **velocity** of data, making it challenging to process, manage, and analyze them using traditional methods. Generally possess a high degree of complexity and may have **structured**, **unstructured**, or **semi-structured** data.		- 
+		- Data Compression
+			- **Data compression** is a method of reducing file size while retaining essential information; it can be applied to many types of databases. Data compression is classified into two categories, lossy and lossless:
+				- **Lossy compression** reduces the size of data by permanently extracting particular data that is considered irrelevant or redundant. This method can significantly decrease file sizes, but it also results in a loss of some data. Lossy compression is often utilized for multimedia files and images, where slight modifications in quality may not be noticeable to the human eye. Examples of lossy compression include MP3 and JPEG.
+				- **Lossless compression** aims to reduce file size without removing any data. This method achieves compression by finding patterns and redundancies in the data and representing them more efficiently. This allows for the reconstruction of the original data without any loss in quality. Lossless compression is commonly used for text and numerical data, where every piece of information is crucial. Examples of lossless compression include ZIP, RAR, and PNG.
+					- **Huffman coding** works by assigning shorter binary codes to the most frequently used characters or symbols in a given dataset and longer codes to less frequently used characters.
+		- Data Storage
+			- Big data requires storage solutions that can handle large volumes of diverse data types, offer high performance for data access and processing, guarantee scalability for growing datasets, and are thoroughly reliable. Some common types of storage solutions used for big data include:
+				- **Relational databases**: Relational databases. organize data in tables and uses structured query language (SQL) for data retrieval and management.
+				- **NoSQL databases**: These databases are designed to handle unstructured data, such as social media content or data from sensors, and use non-relational data models.
+				- **Data warehouses**: A data warehouse is a centralized repository of data that combines data from multiple sources and allows for complex queries and analysis. It is commonly used for business intelligence and reporting intentions.
+				- **Cloud storage**: Cloud storage involves storing data in remote servers accessed over the internet. It offers scalability, cost-effectiveness, and remote accessibility.
+				- **Object storage**: With object storage, data are stored as objects that consist of both data and metadata. This method is often used for storing large volumes of unstructured data, such as images and videos.
+		- Data Indexing
+			- **Data indexing** refers to the process of managing and saving the collected and generated data in a database or other data storage system in a way that allows for efficient and fast return of specific data.
+			- B-tree indexing: organizes data in a tree-like structure with a root node and branches.
+			- Hashes indexing: uses a hash function to map data to a specific index in a table, allows for direct access to the data based on its hashed value.
+			- Bitmap indexing: creates a bitmap for each different value in a dataset, the bitmaps are then combined to quickly identify records that match a specific set of values.
+		- Data Chunking
+			- Data chunking, also known as data segmentation or data partitioning, is a technique used to break down large datasets into smaller, more manageable chunks and make them easier to manage, process, analyze, and store.
+			- By dividing the data into smaller chunks, various processing tasks can be distributed across multiple computing nodes or processing units.
+			- Data chunking is used in data storage systems and data transmission over networks, and it is especially useful when working with large datasets that exceed the capacity of a single machine or when transferring data over a network with limited bandwidth.
+			- The process of data chunking also involves adding metadata (data that provides information about other data), such as the chunk number and the total number of chunks, to each chunk. This metadata allows the chunks to be reassembled into the original dataset after being transmitted or stored separately. Data chunking has several advantages, including the following:
+				- **Increased speed**. By dividing a large dataset into smaller chunks, data processing and transmission can be performed more quickly, reducing the overall processing time.
+				- **Better utilization of resources**. Data chunking enables data to be distributed and processed across multiple machines, making better use of available computing resources.
+				- **Increased fault tolerance**. In case of data corruption or loss, data chunking allows for the retrieval of only the affected chunk rather than the entire dataset.
+				- **Flexibility**. Data chunking allows for the transfer and processing of only the required chunks rather than the entire dataset, providing flexibility in managing large datasets.
+		- Database Management Systems
+			- Database management is a crucial aspect of data science projects as it involves organizing, storing, retrieving, and managing large volumes of data. In a data science project, a database management system (DBMS) is used to ensure the efficient storage and retrieval of data. Database management systems are software tools used for managing data in a structured format.
+				- Data storage: Provides a centralized warehouse for storing different types of data in a structured format
+				- Data retrieval: Allows for efficient and fast retrieval of data from the database using queries and filters
+				- Data organization: Helps to manage data in a structured format
+				- Data security: Provides strong security measures to protect sensitive data from unauthorized access
+				- Data integration: Permits the integration of data from multiple sources
+		- Cloud Computing
+			- Cloud computing delivers a cost-effective solution for storing vast amounts of data, enabling seamless collaboration and data transfer among remote groups.
+			- This technology comprises remote-access tools for storage, processing, and analytics, facilitating multiple users' access regardless of their physical location.
+			- Cloud computing boasts a diverse range of data collection tools, including machine learning, and data warehouses, streamlining the data assembly operation and improving overall efficiency.
+			- Cloud computing equips data scientists with the necessary resources and flexibility to effectively collect, manage, and analyze data for their projects. Some examples of cloud storage are **Amazon AWS, Microsoft Azure, and Google Cloud**.
+
+- Practice: Individuals, variables, and categorical & quantitative data (Kahn Academy quiz)
+
+- **Lesson 2.2 Visualizing Data** (Unit 2 Part 2 of 2--don't confuse with textbook chapter numbers at next level of indentation)
+	- 9.1 Encoding Univariate Data
+		- Learning Outcomes
+			- 9.1.1 Visualize data with properly labeled **boxplots**, **histograms**, and **Pareto charts**.
+			- 9.1.2 Use Python to generate various **data visualizations for univariate data**.
+		- **Univariate data** includes observations or measurements on a **single characteristic or attribute**, and the data need to be converted in a structured format that is suitable for analysis and visualization.
+		- **Bivariate data** refers to data collected on **two (possibly related) variables** such as “years of experience” and “salary.”
+		- The data visualization method chosen will depend on whether the data is univariate or bivariate.
+		- Boxplots
+			- A **boxplot** or **box-and-whisker plot** is a graph used to display a **distribution of a dataset based on the quartiles, minimum, and maximum** of the data. This is called the **five-number summary**, and thus a boxplot displays the **minimum, 𝑄1 (first quartile), median, 𝑄3 (third quartile), and the maximum** of a dataset. Note that a boxplot can be created using a **horizontal format or vertical format**. A boxplot can also be created with multiple plots, and this is helpful to **compare two or more variables side by side**. A boxplot is also useful to **identify outliers** and **investigate skewness** of a dataset.
+			- The following guidelines may be useful in determining the shape of a distribution in a boxplot:
+				- **Variability**: Recall that the length of the box represents the interquartile range, IQR. Both the IQR and the length of the whiskers can provide information about the spread and variability of the data. A narrower box and shorter whiskers indicate lower variability, while a wider box and longer whiskers indicate higher variability.
+				- **Outliers**: Boxplots can provide a visual representation of outliers in the data. Outliers are data points that can be plotted outside the whiskers of the boxplot. Identifying outliers can provide insights into the tails of the distribution and help determine whether the distribution is skewed.
+				- **Skewness**: Boxplots can help identify skewness in the distribution. Recall from Collecting and Preparing Data that skewness refers to the lack of symmetry in a distribution of data. If one whisker (either the left or right whisker) is longer than the other, it indicates skewness toward that side. For instance, if the left whisker is longer, the distribution may be left-skewed, whereas if the right whisker is longer, the distribution may be right-skewed.
+				- **Symmetry**: The symmetry of the distribution can be determined by examining the position of the median line (the line inside the rectangle). If the median line is closer to one end of the box, the distribution may be skewed in that direction. If the median line is positioned close to the center of the box, the distribution is likely symmetric.
+		- Using Python to Create Boxplots
+			- **Matplotlib** is a library containing a variety of plotting routines used for creating high-quality visualizations and graphs to generate visualizations and plots for data exploration, analysis, and presentation.
+			- (textbook provides an examples with coded solution...) (see my Positron Jupyter notebook...)
+		- Histograms
+			- A **histogram** is a graphical representation of the **distribution of numerical data**. Histograms are particularly useful for displaying the distribution of **continuous** data; they provide the visualization of a **frequency (or relative frequency) distribution table**.
+			- Histograms are widely used in **exploratory data analysis** and **descriptive statistics** to gain insights into the **distribution of numerical data, identify patterns, detect outliers, and make comparisons between different datasets**.
+			- A histogram is similar to a bar chart except that **a histogram will not have any gaps between the bars** whereas a bar chart typically has gaps between the bars.
+			- The range of values in the dataset is divided into intervals, also known as **bins**. These bins are usually of **equal width** and are created **after an examination of the minimum and maximum of a dataset**. There is no standard rule as to how many bins should be used, but **a rule of thumb is to set up the number of bins to approximate the square root of the number of data points**.
+			- The width of each bin can be determined using a simple formula based on the maximum and minimum of the dataset:
+				- Width of Each Bin = max − min / number of bins
+			- If the histogram shows **taller bars on the left side or taller bars on the right side**, this is indicative of a **skewed distribution**. Taller bars on the left side implies **a longer tail on the right side** of the histogram, which then indicates a **skewed right distribution**, whereas taller bars on the right side of the histogram implies **a longer tail on the left side** of the histogram, which then indicates a **skewed left distribution**. (NOTE: the "skew" direction is named for the LONG TAIL direction!)
+			- Determining a Skewed or Symmetric Distribution with the Mean and Median
+				- Another method to determine skewed versus bell-shaped (symmetric) distributions is through the use of the mean and median. **In a symmetric distribution, we expect the mean and median to be approximately the same.** In a **right skewed** distribution, **the mean is typically greater than the median**. In a **left skewed** distribution, **the mean is typically less than the median**.
+			- A histogram with **multiple peaks** is indicative of a **bimodal** or **multimodal distribution**—**which indicates the possibility of subpopulations within the dataset**.
+			- A histogram showing bars that are **all at the same approximate height** is indicative of a **uniform distribution**, where the data points are evenly distributed across the range of values.
+			- To create a histogram, follow these steps:
+				- Decide on the **number of bins**.
+				- Calculate the **width of each bin**.
+				- Set up a **frequency distribution table with two columns**: the **first** column shows the **interval for each bin** and the **second** column is the **frequency for that interval**, which is the **count of the number of data values that fall within the given interval for each row in the table**.
+				- Create the histogram by **plotting the bin intervals on the x-axis** and creating bars whose **heights are determined by the frequency for each row in the table**.
+		- Using Python to Create Histograms
+			- (example problem...)
+		- Pareto Charts
+			- A **Pareto chart** is a bar graph for **categorical data** where the **taller bars are on the left side** of the chart and the **bars are placed in a descending height from the left side of the chart to the right side** of the chart.
+			- A Pareto chart is unique in that it **combines both bar and line graphs** to represent data in **descending order of frequency or importance**, along with the **cumulative percentage of the total**.
+			- When creating a Pareto chart, **two vertical scales** are typically employed. The **left vertical scale is based on frequency**, whereas the **right vertical scale is based on cumulative percentage**.
+			- A **line chart** allows the reader to quickly determine **which categories contribute significantly to the overall percentage**.
+			- (example problem...)
+
+	- 9.2 Encoding Data That Change Over Time
+		- Learning Outcomes
+			- 9.2.1 Create and interpret labeled graphs to **visually identify trends in data over time**.
+			- 9.2.2 Use Python to generate various **data visualizations** for **time series data**.
+		- A time series graph allows data scientists to **visually identify trends in data over time**.
+		- 
+		- Line Charts and Trend Curves
+			- To construct a time series graph, the **horizontal axis** is used to plot the **time increments**, and the **vertical axis** is used to plot the values of the **variable that we are measuring**. The points on the graph are typically connected by straight lines in the order in which they occur. Once the chart is created, a researcher can identify trends or patterns in the data to help guide decision-making.
+		- Using Python for Times Series Data Visualization
+			- **matplotlib**
+			- **import matplotlib.pyplot as plt**
+			- **plt.plot(x, y)**
+			- (example...)
+		- Guidelines for Creating Effective Visualizations
+			- The first rule is to ensure your graph or chart is **clear and easy to understand**. You may be familiar with the type of data collected, but your audience may not be**. Provide a title and label each axis, including units** where appropriate. **Provide a data source** where appropriate. **Use scales for the axes** and avoid distortion (i.e., **don’t intentionally adjust the scale to produce a desired effect in the graph**).
+			- The use of **colors to differentiate data** can be an important part of graphs and displays. Overall, the use of color can make the visualization **more appealing and engaging** for the viewer. However, there are some important things to keep in mind when using color. Be sure to **apply color consistently to represent the same categories**. Ensure that there is **contrast** between different colors to make them **easily distinguishable**.
+			- Keep in mind that some viewers may be **color-blind**, so it’s a good rule of thumb to use color palettes that are accessible to color-blind individuals. The most basic rule for a color-blind palette is to **avoid combining green and red**.
+			- You should also be aware that colors can have different meanings in different cultures. Keep the number of colors used in your visual to a minimum. One rule of thumb is to **limit the number of colors to three to five** to avoid a color palette that is too confusing.
+			- Create the graph with your **audience in mind**. If the graph is intended for a **general** audience, then the graph should be as simple as possible and easy to interpret, perhaps with **pie charts or bar charts**.
+			- If the graph is intended for a more **technical** audience or for more complicated types of analyses, then a more detailed display such as a **scatterplot with regression line and confidence bounds** may be appropriate.
+		- Selecting the Best Type of Visualization
+			- Recall that data can be divided into the broad categories of **qualitative** data (describes categories or groups) and **quantitative** data (numeric data) and that quantitative data is further classified as **discrete** (usually counts) and **continuous** (usually measurements that can take on any value within a range). **You first need to be clear about the type of data being illustrated**.
+			- Then, carefully consider the **goal** of the visualization—that is, what are you trying to **accomplish** with the graph or display? **What is your data telling you?** How is it **distributed**, and what **patterns** or **relationships** do you want to highlight?
+			- Goal of Visualization..................................................................Type of Data...............................**Visualization Methods to Consider**
+			- Show a comparison of different groups or categories...Qualitative or Quantitative...**Bar charts** for comparing different groups of categories; **Column chart**
+			- Show correlations or relationships between quantitative variables...Quantitative...**Scatterplot; Time series graph; Heatmap**
+			- Show how a whole is divided into parts...Quantitative...**Pie chart**
+			- Show how data is distributed over some interval...Quantitative...**Histogram; Boxplot**
+
+	- Video: Python Pandas Tutorial : DataFrame Basics (20:58)
+		- **DataFrame** is a main object in Pandas. Used to represent data with **rows** and **columns** (**tabular data**)
+		- Using **Jupyter** notebook...
+		- Topics of video:
+			- Creating DataFrame
+			- Dealing with rows and columns
+			- Operations: min, max, std, describe
+			- Conditional selection
+			- set_index
+		- (See Jupyter notebook titled, "DATA1501_Pandas_DataFrame_Basics" for notes/code.)
+
+	- Video: Python - Import Libraries and Data in Google Colab - with Examples (4:55)
+		- (Started a Jupyter notebook on Google Colab, but the video didn't have enough content to justify it.)
+		- To make  up for the poor video, here's a tidbit from the web on .loc() and .iloc():
+			- In pandas, **.loc[]** and **.iloc[]** are powerful indexers **used for selecting data from a DataFrame or Series**, differing primarily by whether they use **labels** or **integer** positions. 
+			- **loc** (*Label-based*)
+				- What it uses: *Row and column labels* (names).
+				- Slicing: df.loc['A':'C'] includes both label 'A' and label 'C'.
+				- Best for: *Clear, meaningful labels; readability; boolean indexing*.
+			- **iloc** (*Integer-based*)
+				- What it uses: *Integer position*s (0, 1, 2...).
+				- Slicing: df.iloc[0:3] selects positions 0, 1, and 2 (excludes position 3).
+				- Best for: *Position control; messy/numeric labels; when you need strict positional access*.
+
+	- Video: Pandas for Data Science in 20 Minutes | Python Crash Course (23:06)
+		- (see Jupyter notebook with name from shortened video title...)
+
+	- Video: Selecting Data with Pandas: loc vs iloc (4:48)
+		- **Noteworthy**: When selecting rows and columns using loc() and iloc(), and using slicing (e.g., row-start-index : row-end-index, column-start-index : column-end-index):
+			- loc()'s end-index is *inclusive*
+			- iloc()'s end-index is *exclusive*
+
+	- Video: How to use Matplotlib in 4 minutes (3:54)
+		- Code expressions or snippets, and noters, from video...
+			- from matplotlib import pyplot as plt
+			- **Line plot**: plt.plot(x_values, y_values)
+			- plt.show()
+			- When running a Python script in Terminal, plotted figure window has controls to move forward/backward in plots, pan axes, zoom, configure subplots, save plot to file.
+			- **Scatter plot**: plt.scatter(x_values, y_values)
+			- plt.title()
+			- plt.xlabel()
+			- plt.ylabel()
+			- Can add color parameter to plot functions.
+
+

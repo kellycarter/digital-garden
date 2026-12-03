@@ -1,0 +1,92 @@
+- Module 4 Introduction, Learning Objectives
+	- Obtain fluency in **Python syntax and control structures** as they apply to data analysis tasks.
+	- Demonstrate the ability to manipulate data using **Python’s standard libraries like NumPy and pandas**, performing operations such as **sorting, filtering, and aggregating** data.
+
+- **Arrays in Python (1 of 2)**
+	- 8.1	Packages
+		- In Python, a **package** is a repository of **useful functions and methods** that someone else has written. By **importing** a package into your program, you’re making all those useful things available to you.
+		- Example: NumPy (Numerical Python)
+			- import numpy as np
+	- 8.2	The NumPy ndarray
+		- **ndarray** => n-dimensional array (1-D array used in this "course")
+		- Creating ndarrays
+		1. **np.array(\[\])**
+		2. **np.array(zeros)**
+		3. **np.arange()**
+		4. **np.loadtxt()**
+	- 8.3	Arrays in memory pictures
+		- (figure shows "pointers" and memory stack)
+
+- **Arrays in Python (2 of 2)**
+	- 9.1	Getting the array size
+		- **len()**
+		- Example: num_players = len(roster)
+	- 9.2	Accessing individual elements (see examples in text)
+		- Retrieving an element
+			- Uses array index in brackets. Negative indexes mean count from the end toward the beginning.
+		- Changing an element
+			- Uses equal sign to assign new 
+		- Slices
+			- Uses colons.
+	- 9.3	“Vectorized” arithmetic operators
+		- Used to perform operations on arrays in aggregate versus atomic.
+		- Operating on an array and a single value
+			- (simple example of adding an integer to an array--all elements at once)
+		- Operating on two arrays
+			- (example of using two arrays in one aggregate operation at once)
+	- 9.4	Copying – and not copying – arrays
+		- Assigning one array to another does not create a new array, simply sets the receiving array to point to the existing array: two pointers, one array.
+		- Actually copying
+	- 9.5	Sorting arrays
+		- (examples of sorting, albeit very limited in scope)
+	- 9.6	More exotic array modifications
+		- (examples of append, insert, delete, flip)
+	- 9.7	Postlude: characters within a string
+		- Accessing characters in string like as done with arrays..
+	- 9.8	Summary
+		- (table of NumPy methods...)
+
+- **Interpreting Data**
+	- Drawing conclusions from collected data.
+	- 10.1	Independent and dependent variables
+		- When we claim that **A *causes* B**, we don’t normally mean that it *exclusively* causes it, or even that it *reliably* causes it. We simply mean that *A is a contributing factor to B*, and that *the value of the A variable exerts some, but not total, influence over the value of the B variable*.
+		- We use “variable” here to mean *a specific aspect of the objects of a study that can differ, or “vary.”* 
+		- (elaboration on the possibility that dependent and independent variables can be various data types...)		- 
+	- 10.2	Association and causality
+		- An *association* between variables merely means that they are *correlated in some way statistically*.
+			- Causality, possibilities:
+				- “A → B,” pronounced “A causes B”: causation.
+				- “B → A,” pronounced “B causes A”: reverse causation.
+				- “C → A, B,” pronounced “C causes A and B”: external causation (confounding factor).
+				- (many more possibilities shown in Figure 10.1...)
+	- 10.3	Confounding factors
+		- **Confounding factor** (or **confounding variable**): causes us to interpret the meaning behind the data in an incorrect way. 		- 
+		- Paranoia and overparanoia
+			- A confounding factor is not simply any other factor that affects the dependent variable. Instead, *for a variable to be confounding it must affect **both** the independent and the dependent variable*.
+	- 10.4	Dealing with confounding factors
+		- Controlling for a confounding factor
+			- Confounding factors must be **controlled** for.
+			- Simplest method is **stratification**.
+			- Controlling for a confounding variable through stratification is done by considering the objects of the study in *groups*, comparing *only those who have the same (or similar) value for the confounding variable*.
+			- (example of hair length and Pinterest logins...)
+				- If it is confirmed that there is an association between variables, that association might translate into a B → A phenomenon (rather than the previously hypothesized A → B).
+				- We can’t confirm the direction just by stratifying.
+				- Just because we got rid of one confounding variable doesn’t mean there aren’t others.
+				- The whole “control for a variable” approach requires us to anticipate in advance what the possible con-founding factors would be.
+		- Running a controlled experiment
+			- The other way to deal with confounding variables is to **run a controlled experiment** instead of an **observational study**. 
+			- An observational study is one in which data is produced by naturally occurring processes (we’ll call them **data-generating processes**, or **DGP**s) and then collected by the researcher. Crucially, the experimenter plays no role in influencing what any of the variable values are, whether that be the i.v. , the d.v. , other related variables, or even possible confounders. Everything just is what it is, and the researcher is simply observing.
+			- Every observational study has potential confounding factors and there’s simply no foolproof way to account for them all. If you knew them all, you could potentially account for them. But in general we don’t know.
+			- A controlled experiment, on the other hand, is one in which the researcher decides what the value of the i.v. will be for each object of study. She normally does this randomly, which is why this technique is called **randomization**.
+			- A controlled experiment automatically eliminates *every* possible confounding factor, whether you thought of it or not.
+			- The catch is that controlled experiments can be *very expensive to run*, and in many cases *can’t be run at all*.
+			- Bottom line: if you can afford to gather data from a controlled experiment rather than an observational study, *always choose to do so*. Unfortunately, it won’t always be possible, and we’ll have to rest on the *uneasy assumption* that we *successfully predicted in advance all the important confounding variables and controlled for them*.
+	- 10.5	Spurious associations
+		- Measures of association can be **spurious** (mistaken). Written as “A →~ B,” (note: rendering differs from DOCX file and Obsidian) with the arrow crossed out.
+		- We can never know for absolute certainty (whether associations truly exist), unless we can poll the entire population.
+		- What we have to do is essentially “*set a bar*” somewhere, and then determine whether we got over it. 
+		- Setting α
+			- Some things that influence the placement of the bar include the *sample size* and *how variable the data is*. The thing we specify in the bar equation, however, is *how often we’re willing to draw a false conclusion*. That quantity is called “**α**” (pronounced “alpha”) and is **a small number between 0 and 1**. **Normally we’ll set α = .05**, which means: ...(I’m willing to be wrong 5% of the time).
+			- **α = .05** is the most common value for **social sciences**. **α = .01** is commonly used in the **physical sciences**.
+			- (Even though the A and B variables aren’t really associated at all – if we gathered some more As and some more Bs, we’d probably detect no association – you were fooled into thinking there was one because our random sample was a bit weird. There’s really no way around this other than *being aware it can happen*, and possibly *repeating our study with a different data set to be sure of our conclusions*.)
+
